@@ -845,6 +845,116 @@ details.plegable .ru-fuentes{margin-top:10px}
 .cam-mini{grid-column:2/4;height:4px;border-radius:var(--r-full);background:rgba(var(--fg),.1);overflow:hidden}
 .cam-mini i{display:block;height:100%;background:var(--gold)}
 @media (prefers-reduced-motion:reduce){.cam-tip,.cam-n.act:not(.on)::before,.cam-pop,.cam-fin .cam-medal{animation:none}}
+/* ---------- Camino 18 cursos + aceleradores de aprendizaje (dic 2026) ---------- */
+.cam-bar{display:flex;flex-direction:column;gap:10px;padding:16px 18px}
+.cam-bar-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cam-bar-stats{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cam-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:var(--r-full);background:var(--surface-2);border:1px solid var(--line);font-size:var(--fs-xs);font-weight:700;font-variant-numeric:tabular-nums}
+.cam-pill svg{width:15px;height:15px}
+.cam-repbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px;border-radius:var(--r-m);background:rgba(var(--acc),.1);border:1.5px dashed rgba(var(--acc),.55)}
+.cam-repbar .grow b{display:block;font-size:var(--fs-sm)}
+.cam-repbar .grow span{font-size:var(--fs-xs);color:var(--muted)}
+.cam-band{position:relative;overflow:hidden;background:var(--surface-2);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--r-m);padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.cam-band.sec-calc{border-left-color:var(--red)}
+.cam-band-p{height:5px;border-radius:var(--r-full);background:rgba(var(--fg),.1);overflow:hidden}
+.cam-band-p i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold-l));border-radius:var(--r-full);transition:width .5s var(--ease)}
+details.cam-guia{border-top:1px solid var(--line);padding-top:8px}
+details.cam-guia>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:var(--fs-sm);font-weight:700;color:var(--accent)}
+details.cam-guia>summary::-webkit-details-marker{display:none}
+details.cam-guia>summary svg{width:18px;height:18px}
+.cam-guia-body{display:flex;flex-direction:column;gap:10px;padding:6px 0 4px}
+.cam-guia-u{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.cam-guia-u b{font-size:var(--fs-sm);color:var(--ink)}
+.cam-guia-u small{font-size:var(--fs-xs);color:var(--muted);line-height:1.4}
+.cam-guia-k{margin:4px 0 0;padding-left:16px;display:flex;flex-direction:column;gap:4px;font-size:var(--fs-xs);color:var(--ink-2)}
+.cam-n::after{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px solid rgba(255,255,255,.16);pointer-events:none}
+.cam-n.lock::after,.cam-n.grieta::after{border-color:transparent}
+.cam-n.calc-n{background:linear-gradient(155deg,var(--wine-2),var(--wine));box-shadow:0 6px 0 var(--wine-d)}
+.cam-n.full{background:linear-gradient(155deg,var(--gold-l),var(--gold));color:var(--on-gold);box-shadow:0 6px 0 var(--gold-d)}
+.cam-n.cofre:not(.lock):not(.full){background:linear-gradient(155deg,#a9243c,var(--wine));color:var(--ivory);box-shadow:0 6px 0 var(--wine-d)}
+.cam-list .cam-gbadge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:var(--r-full);background:var(--bad-bg);color:var(--bad-t);font-size:var(--fs-xs);font-weight:700;margin-left:6px}
+.cam-filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+.cam-filtros .seg{flex-wrap:nowrap}
+.cam-filtros .seg button{white-space:nowrap}
+.ciego-box{max-width:760px;border-radius:var(--r-m);padding:20px;display:flex;flex-direction:column;gap:12px;border:1.5px dashed rgba(var(--acc),.55);background:radial-gradient(circle at 1px 1px,rgba(var(--fg),.06) 1px,transparent 0) 0 0/16px 16px,var(--surface)}
+.ciego-head{display:flex;align-items:center;gap:10px}
+.ciego-ic{flex:none;width:40px;height:40px;border-radius:var(--r-s);display:grid;place-items:center;background:rgba(var(--acc),.14);color:var(--accent)}
+.ciego-ic svg{width:22px;height:22px}
+.ciego-box b{display:block;font-size:var(--fs-md);line-height:1.25}
+.ciego-box p{font-size:var(--fs-sm);color:var(--ink-2);line-height:1.45}
+.ojo-pill,.mix-pill{display:inline-flex;align-items:center;gap:5px;font-size:var(--fs-xs);font-weight:700;border-radius:var(--r-full);padding:3px 10px;white-space:nowrap}
+.ojo-pill{background:rgba(var(--acc),.16);color:var(--accent);border:1px solid rgba(var(--acc),.45)}
+.mix-pill{background:var(--surface-2);color:var(--ink-2);border:1px solid var(--line-2)}
+.fb-ilusion{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:var(--r-s);background:var(--surface);border:1.5px solid var(--bad-t);color:var(--ink);font-size:var(--fs-sm);margin-top:4px}
+.fb-ilusion b{color:var(--bad-t);display:block}
+.mi-regla{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border-radius:var(--r-s);border-left:3.5px solid var(--gold);background:var(--surface);margin-top:4px}
+.mi-regla small{font-size:var(--fs-xs);font-weight:700;color:var(--accent)}
+.mi-regla span{font-size:var(--fs-sm);color:var(--ink)}
+.nota-wrap{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.nota-in{width:100%;font-weight:500}
+.err-hi{border:1.5px solid var(--bad-t);background:linear-gradient(180deg,var(--bad-bg),transparent 75%),var(--surface)}
+.nota-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.nota-item:first-child{border-top:0}
+.nota-item b{display:block;font-size:var(--fs-sm);line-height:1.35}
+.nota-item small{display:block;font-size:var(--fs-xs);color:var(--muted);margin-top:2px}
+.nota-del{min-width:44px;min-height:44px;border-radius:var(--r-s);border:1px solid var(--line);background:transparent;color:var(--muted);display:grid;place-items:center}
+.nota-del:hover{background:var(--bad-bg);color:var(--bad-t);border-color:var(--bad-t)}
+@media (prefers-reduced-motion:reduce){.cam-band-p i{transition:none}}
+
+/* ---------- Duolingo: lección, animaciones y escalas (8 dic 2026) ---------- */
+.opt{box-shadow:0 3px 0 rgba(var(--fg),.10)}
+.opt:active:not([disabled]){transform:translateY(3px);box-shadow:0 0 0 transparent}
+.opt.sel{box-shadow:0 3px 0 var(--gold-d)}
+.opt.ok{box-shadow:0 3px 0 var(--ok-d)}.opt.bad{box-shadow:0 3px 0 var(--bad-d)}
+.opt.ok,.opt.bad,.fb{animation:none}
+#app.fb-in .opt.ok{animation:okpulse .6s var(--ease)}#app.fb-in .opt.bad{animation:shake .45s}
+#app.fb-in .fb{animation:pop .35s var(--ease)}
+#app.q-in>:not(.lesson-top):not(.dock){animation:qin .38s var(--ease) both}
+@keyframes qin{from{opacity:0;transform:translateX(18px)}}
+.prog>i{position:relative}
+.prog>i::after{content:"";position:absolute;left:8px;right:8px;top:3px;height:3px;border-radius:var(--r-full);background:rgba(255,255,255,.35)}
+.combo-top{display:inline-flex;align-items:center;gap:3px;font-weight:800;color:#e8743b;font-size:var(--fs-sm);font-variant-numeric:tabular-nums;animation:popin .4s var(--ease)}
+.combo-top svg{width:18px;height:18px}
+.dock.res{z-index:3;flex-wrap:wrap;gap:10px;border-top:2px solid transparent;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+.dock.res.ok{background:linear-gradient(var(--ok-bg),var(--ok-bg)) var(--bg);border-top-color:var(--ok-t)}
+.dock.res.bad{background:linear-gradient(var(--bad-bg),var(--bad-bg)) var(--bg);border-top-color:var(--bad-t)}
+.dock.res.bl{background:var(--surface-2);border-top-color:var(--line-2)}
+.dock.res .btn{flex:1 1 100%}
+.dock.res.ok .btn{background:var(--ok);color:#fff;box-shadow:0 4px 0 var(--ok-d)}
+.dock.res.bad .btn{background:var(--bad);color:#fff;box-shadow:0 4px 0 var(--bad-d)}
+.dock-msg{display:flex;align-items:center;gap:12px;width:100%}
+.dock-ic{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.dock.ok .dock-ic{background:var(--ok)}.dock.bad .dock-ic,.dock.bl .dock-ic{background:var(--bad)}
+.dock-ic svg{width:20px;height:20px}
+.dock-msg b{display:block;font-size:var(--fs-lg);font-weight:800;line-height:1.2}
+.dock.ok .dock-msg b{color:var(--ok-t)}.dock.bad .dock-msg b{color:var(--bad-t)}
+.dock-msg small{display:block;font-size:var(--fs-xs);color:var(--ink-2)}
+.dock-msg .combo{display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:var(--fs-sm);color:#e8743b;white-space:nowrap}
+.dock-msg .combo svg{width:18px;height:18px}
+#app.fb-in .dock.res{animation:dockup .3s var(--ease)}
+@keyframes dockup{from{transform:translateY(40%);opacity:.3}}
+@media (min-width:900px){.dock.res{margin-left:0;margin-right:0;border-radius:var(--r-m) var(--r-m) 0 0}}
+.ciego-head{align-items:flex-start}
+.ciego-box .row .btn.wide{flex:1 1 100%}
+@media (max-width:480px){.ciego-box{padding:16px}.ciego-ic{width:34px;height:34px}}
+/* Inicio: tarjeta del camino */
+.cam-bar h2{font-size:var(--fs-lg)}
+.cam-sts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cam-sts>div{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:var(--r-s);background:var(--surface-2);text-align:center}
+.cam-sts svg{width:22px;height:22px}
+.cam-sts b{font-size:var(--fs-lg);font-variant-numeric:tabular-nums;line-height:1.1}
+.cam-sts small{font-size:var(--fs-xs);color:var(--muted);line-height:1.2}
+.cam-ok{display:inline-flex;align-items:center;gap:4px;font-size:var(--fs-xs);font-weight:700;color:var(--ok-t)}.cam-ok svg{width:14px;height:14px}
+/* Camino: entrada escalonada y nodo recién ganado */
+#app.enter .cam-row{animation:camin .45s var(--ease) both;animation-delay:calc(var(--i,0) * 45ms)}
+@keyframes camin{from{opacity:0;transform:translateX(calc(var(--z) * 38px)) translateY(14px) scale(.9)}}
+@media (min-width:700px){@keyframes camin{from{opacity:0;transform:translateX(calc(var(--z) * 60px)) translateY(14px) scale(.9)}}}
+.cam-row.recien .cam-n{animation:camwin 1.1s var(--ease) .25s both}
+.cam-row.recien .cam-lb span{animation:popin .6s var(--ease) .6s both}
+@keyframes camwin{0%{transform:scale(1)}30%{transform:scale(1.18) rotate(-4deg)}55%{transform:scale(.95) rotate(3deg)}100%{transform:scale(1)}}
+.cam-tiles{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.cam-tiles .tile span{font-size:var(--fs-xs);line-height:1.25}
+@media (prefers-reduced-motion:reduce){#app.q-in>*,#app.fb-in .dock.res,#app.enter .cam-row,.cam-row.recien .cam-n,.cam-row.recien .cam-lb span,.combo-top{animation:none!important}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -3494,7 +3604,7 @@ const I={
 const VISTAS=[["inicio","Inicio"],["tarjetas","Tarjetas"],["cursos","Cursos"],["progreso","Progreso"],["banco","Banco"]];
 
 // ---- estado (misma clave de siempre: no se pierde el progreso). v2 agrega log, cfg y FSRS sin borrar nada.
-const BASE=()=>({xp:0,racha:0,dia:"",r:{},hechas:{},hist:[],dias:{},metaDia:20,log:[],cfg:{fecha:"",min:45,t:0},diags:[],diag:null,diagT:0,res:[],plan:null,borrado:0,fi:{},un:{},ruta:null,cam:{},xpd:{},v:2});
+const BASE=()=>({xp:0,racha:0,dia:"",r:{},hechas:{},hist:[],dias:{},metaDia:20,log:[],cfg:{fecha:"",min:45,t:0},diags:[],diag:null,diagT:0,res:[],plan:null,borrado:0,fi:{},un:{},ruta:null,cam:{},xpd:{},notas:{},v:2});
 let DEV=""; try{DEV=localStorage.getItem(DKEY)||""; if(!DEV){DEV=Math.random().toString(36).slice(2,8); localStorage.setItem(DKEY,DEV)}}catch(e){DEV="x"}
 let S=BASE();
 // un estado guardado sin "v" es de la versión 1 (antes del 16 nov): hay que migrarlo
@@ -3506,7 +3616,7 @@ function migrar(o){
   if(!Array.isArray(o.log)) o.log=[]; if(!Array.isArray(o.diags)) o.diags=[]; if(!Array.isArray(o.res)) o.res=[];
   if(!o.cfg||typeof o.cfg!=="object") o.cfg={fecha:"",min:45,t:0};
   if(!o.fi||typeof o.fi!=="object") o.fi={};
-  if(!o.cam||typeof o.cam!=="object") o.cam={}; if(!o.xpd||typeof o.xpd!=="object") o.xpd={};
+  if(!o.cam||typeof o.cam!=="object") o.cam={}; if(!o.xpd||typeof o.xpd!=="object") o.xpd={}; if(!o.notas||typeof o.notas!=="object") o.notas={};
   if((o.v||1)<2){ // Leitner → FSRS: la estabilidad arranca en el intervalo que tenía cada pregunta
     const st=[.4,1,3,7,14];
     Object.values(o.r).forEach(r=>{const b=r.box||0; r.s=st[b]; r.d=5; r.lr=r.due?r.due-DIAS[b]*DIA:Date.now()-DIA; r.t=r.t||r.lr; r.g=r.ok?3:1;
@@ -3737,18 +3847,17 @@ function minSel(){return `<div class="seg" role="group" aria-label="Minutos disp
 // ---- vistas
 function vInicio(){const e=estimado(), pl=plan(), mins=minutosHoy(), dx=diasAlExamen(), meta=S.cfg.min||45;
   const its=pl.it.map(x=>({...x,done:x.k==="nota"?false:hechoHoy(x)})), ix=its.findIndex(s=>s.act&&!s.done);
-  const total=its.filter(x=>x.act).reduce((a,x)=>a+minsItem(x),0), sig=ix<0?null:its[ix];
+  const sig=ix<0?null:its[ix];
   const cta=ix<0?`<button class="btn wide" data-act="flash" data-deck="mezcla">Repasar una mezcla extra</button>`
     :`<button class="btn wide" ${attrs(sig)}>${ix===0?"Empezar":"Seguir"}</button>`;
   const falta=Math.max(0,META-e.pts);
-  // continuar: la última lección que dejaste a medias (si no es ya el siguiente paso)
   const cont=(()=>{let best=null; Object.entries(S.fi||{}).forEach(([k,v])=>{if(v&&!v.ok&&v.p>0&&(!best||v.t>best.v.t)) best={k,v}}); if(!best) return "";
     for(const f of Object.values(FT)){const i=f.bloques.findIndex(x=>x.key===best.k); if(i<0) continue; const bl=f.bloques[i];
       if(sig&&sig.act==="ficha"&&sig.id===f.tid) return "";
       return `<section class="card cont"><div class="row"><div class="grow"><div class="kicker">Continuar</div><b>${esc(bl.t)}</b><div class="muted small">${esc(f.n)} · paso ${Math.min(best.v.p+1,7)} de 7</div></div><button class="btn sm" data-act="ficha" data-id="${f.tid}" data-b="${i}">Seguir</button></div></section>`}
     return ""})();
   const cursos=DATA.cursos.map(c=>{const x=nivel(idsCurso(c.id)), p=x.nF?Math.round(x.hab*100):null, k=p===null?0:p/100;
-    return `<a class="cr" href="#c-${c.id}" title="${esc(c.n)}"><span class="cr-r lvl l${x.l}"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle class="f" cx="18" cy="18" r="15" stroke-dasharray="94.25" stroke-dashoffset="${(94.25*(1-k)).toFixed(1)}"/></svg><b>${p===null?"—":p}</b></span><span class="cr-n">${esc(c.n)}</span></a>`}).join("");
+    return `<a class="cr" href="#p-${c.id}" title="${esc(c.n)}"><span class="cr-r lvl l${x.l}"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle class="f" cx="18" cy="18" r="15" stroke-dasharray="94.25" stroke-dashoffset="${(94.25*(1-k)).toFixed(1)}"/></svg><b>${p===null?"—":p}</b></span><span class="cr-n">${esc(c.n)}</span></a>`}).join("");
   const ud=(S.diags||[]).slice(-1)[0];
   const diag=diagEnCurso()?diagCard().replace(/class="btn( gold)?(?= |")/g,'class="btn ghost')
     :`<section class="card cont"><div class="row"><div class="grow"><div class="kicker">Simulacro diagnóstico</div><span class="small muted">${ud?`Último: <b>${fmt(ptsD(ud))}</b> de ${fmt(MAXP)} (${esc(ud.f)})`:"90 preguntas como el examen, en 3 bloques de 1 hora"}</span></div><a class="btn sm" href="#progreso">Ver</a></div></section>`;
@@ -3762,6 +3871,7 @@ function vInicio(){const e=estimado(), pl=plan(), mins=minutosHoy(), dx=diasAlEx
       ${sig?`<h2 id="sig-t">${esc(sig.t)}</h2><p class="small" style="color:var(--ink-2)">${esc(sig.s)}</p>`:`<h2 id="sig-t">Hiciste todo lo de hoy</h2><p class="small" style="color:var(--ink-2)">Si te queda tiempo, una mezcla de tarjetas refuerza lo que ya viste.</p>`}
       ${cta}
     </section>
+    ${camBarInicio()}
     ${cont}
     <section class="card">
       <div class="row"><h2 class="grow">Plan de hoy</h2><span class="muted small">${mins} de ${meta} min</span></div>
@@ -3780,7 +3890,7 @@ function vInicio(){const e=estimado(), pl=plan(), mins=minutosHoy(), dx=diasAlEx
     ${diag}
   </div>
   </div>
-  <section class="card"><div class="row"><h2 class="grow">Cursos</h2><a class="small" href="#cursos">Ver todos</a></div>
+  <section class="card"><div class="row"><h2 class="grow">Camino por curso</h2><a class="small" href="#cursos">Ver todos</a></div>
     <div class="cursos-row" aria-label="Acierto en preguntas nuevas por curso">${cursos}</div></section>`}
 function attrs(s){return s.act==="rdx"?`data-act="rdx" data-id="${s.id}"`:s.act==="ficha"?`data-act="ficha" data-id="${s.id}"`:s.act==="temaq"?`data-act="temaq" data-id="${s.id}"`:s.act==="flash"?`data-act="flash" data-deck="${s.deck}"`:s.act==="dg-go"?`data-act="dg-go" data-b="${s.b}"`:`data-act="${s.act}"`}
 
@@ -3893,7 +4003,7 @@ function vProgreso(){let g="";const e=estimado(), sem=semanas(), errs={}; S.log.
   <section class="card"><div class="row"><div class="grow"><h2>Ajustes</h2><p class="muted small">Fecha del examen, minutos por día, actitudinales, apariencia, sincronización y respaldo.</p></div><a class="btn ghost sm" href="#ajustes">Abrir</a></div></section>`;
   return h}
 
-function vAjustes(){const tp=temaPref();
+function vAjustes(){const tp=temaPref(), cm=ciegoModo();
   return head("Ajustes","Tu examen, tu tiempo y tus datos")+`
   <section class="card"><h2>Apariencia</h2><p class="muted small">Automático sigue el modo de tu teléfono o PC. Se guarda en este dispositivo.</p>
     <div class="seg" role="group" aria-label="Apariencia">${[["auto","Automático"],["claro","Claro"],["oscuro","Oscuro"]].map(([k,n])=>`<button data-act="tema" data-v="${k}" class="${tp===k?"on":""}" aria-pressed="${tp===k}">${n}</button>`).join("")}</div></section>
@@ -3901,25 +4011,29 @@ function vAjustes(){const tp=temaPref();
     <p class="small">Fecha del examen${S.cfg.fecha?"":` (ahora ${EXAMEN.fechaNota})`}:</p>
     <div class="row"><input type="date" class="cfg" id="cfg-fecha" value="${esc(fechaExamen())}" aria-label="Fecha del examen"><button class="btn sm" data-act="cfg-fecha">Guardar fecha</button></div>
     <p class="small">Minutos que puedes estudiar por día (el plan se ajusta, tu progreso no cambia):</p>${minSel()}
+    <p class="small">Cuaderno primero (ocultar alternativas al inicio para plantear sin tantear):</p>
+    <div class="seg" role="group" aria-label="Modo cuaderno primero">${[["calc","HLM, Mate y Ciencias"],["si","Todos los cursos"],["no","Desactivado"]].map(([k,n])=>`<button data-act="cfg-ciego" data-v="${k}" class="${cm===k?"on":""}" aria-pressed="${cm===k}">${n}</button>`).join("")}</div>
     <p class="small">Actitudinales que esperas acertar (de ${EXAMEN.actitudinales}):</p><div class="seg" role="group" aria-label="Actitudinales">${[6,7,8,9,10].map(m=>`<button data-act="cfg-act" data-m="${m}" class="${actOk()===m?"on":""}">${m}</button>`).join("")}</div>
     <p class="muted small">Regla usada: +${EXAMEN.ok} correcta, ${dec(EXAMEN.mal,3)} incorrecta, 0 en blanco en las ${EXAMEN.conPuntaje} preguntas de conocimientos y habilidades (máximo ${fmt(MAXC)}); las ${EXAMEN.actitudinales} actitudinales valen hasta ${EXAMEN.actPuntos} cada una y no restan. Total ${fmt(MAXP)}. Las actitudinales no se pueden medir aquí: el estimado asume ${actOk()} de ${EXAMEN.actitudinales}.</p></section>
-
   ${syncCard()}
   ${respaldoCard()}
   <section class="card"><h3>Borrar mi progreso</h3><p class="muted small">Borra el progreso en este navegador${SYNC.tok?" y en tus otros dispositivos sincronizados":""}. No se puede recuperar.</p><button class="btn ghost" data-act="reset">${resetArmed?"Toca otra vez para confirmar":"Borrar progreso"}</button></section>`;}
-
 // ---- mis errores: preguntas falladas que aún no aciertas, por tipo de error y por tema
 function gruposErrores(){const ids=errores(), ult={}, tipo={}, tema={}; S.log.forEach(e=>{if(e.er) ult[e.id]=e.er});
   ids.forEach(id=>{const k=ult[id]||"sin"; (tipo[k]=tipo[k]||[]).push(id); const t=Q[id].tm; if(t) (tema[t]=tema[t]||[]).push(id)}); return {ids,tipo,tema}}
-function vErrores(){const g=gruposErrores(), n=g.ids.length;
-  if(!n) return head("Mis errores","Lo que fallaste y aún no corriges")+`<section class="card"><p>No tienes errores pendientes.</p><p class="muted small">Cuando falles una pregunta, aparece aquí hasta que la aciertes en un repaso. Al fallar, marca qué pasó (concepto, procedimiento, cálculo…): así se agrupan abajo.</p></section>`;
+function vErrores(){const g=gruposErrores(), n=g.ids.length, segs=erroresSeguros(), nids=notasIds();
+  const libreta=nids.length?`<section class="card"><div class="row"><div class="grow"><h2>Tu libreta de reglas</h2><p class="small muted">Las reglas en 1 línea que escribiste al fallar. Reaparecen cuando repases esas preguntas.</p></div><button class="btn sm" data-act="err-notas">Practicar (${Math.min(10,nids.length)})</button></div>
+    <div>${nids.slice(0,12).map(id=>{const p=Q[id], v=S.notas[id]; return `<div class="nota-item"><div><b>${esc(v.txt)}</b><small>${esc(C[p.c].n)} · ${esc(p.t)}</small></div><button class="nota-del" data-act="nota-del" data-id="${id}" aria-label="Quitar regla">${I.x}</button></div>`}).join("")}</div></section>`:"";
+  if(!n) return head("Mis errores","Lo que fallaste y aún no corriges")+`<section class="card"><p>No tienes errores pendientes.</p><p class="muted small">Cuando falles una pregunta, aparece aquí hasta que la aciertes en un repaso. Al fallar, marca qué pasó (concepto, procedimiento, cálculo…) y anota tu regla en 1 línea.</p></section>${libreta}`;
   const tipos=[...ERRORES,["sin","Sin marcar"]].filter(([k])=>g.tipo[k]);
   const temas=Object.entries(g.tema).sort((a,b)=>b[1].length-a[1].length).slice(0,12);
   return head("Mis errores","Lo que fallaste y aún no corriges")+`
   <section class="card wine"><div class="row"><div class="grow"><b style="font-size:var(--fs-xl);font-family:var(--serif)">${n}</b> <span>${plural(n,"pregunta fallada","preguntas falladas")} que aún no aciertas</span><p class="small" style="color:var(--ink-2)">Corregir un error pronto evita que se vuelva costumbre. Al acertarla en un repaso, sale de esta lista.</p></div></div>
     <button class="btn" data-act="errq">Practicar ${Math.min(10,n)} ahora</button></section>
+  ${segs.length?`<section class="card err-hi"><div class="row"><div class="grow"><div class="kicker">Prioridad máxima · ilusión de competencia</div><h2>${segs.length} ${plural(segs.length,"pregunta")} que creías saber</h2><p class="small muted">Marcaste «Seguro» y fallaste. Corregir estas falsas certezas es lo que más rápido sube tu puntaje.</p></div><button class="btn sm gold" data-act="err-seg">Corregir ahora</button></div></section>`:""}
   <section class="card"><h2>Por tipo de error</h2>${tipos.map(([k,t])=>`<div class="er2"><div><b>${esc(t)}</b><span class="small muted">${k==="sin"?"Al fallar, marca qué pasó: el plan lo usa.":esc(CONSEJO[k])}</span></div><span class="pct">${g.tipo[k].length}</span><button class="btn sm" data-act="errk" data-k="${k}">Practicar</button></div>`).join("")}</section>
-  <section class="card"><h2>Por tema</h2><div>${temas.map(([t,ids])=>`<div class="er2"><div><b>${esc(TM[t].n)}</b><span class="small muted">${esc(C[TM[t].c].n)}</span></div><span class="pct">${ids.length}</span><button class="btn sm" data-act="errt" data-t="${t}">Practicar</button></div>`).join("")}</div></section>`}
+  <section class="card"><h2>Por tema</h2><div>${temas.map(([t,ids])=>`<div class="er2"><div><b>${esc(TM[t].n)}</b><span class="small muted">${esc(C[TM[t].c].n)}</span></div><span class="pct">${ids.length}</span><button class="btn sm" data-act="errt" data-t="${t}">Practicar</button></div>`).join("")}</div></section>
+  ${libreta}`}
 function vBanco(){const ex=BANCO.examenes, car=ex.filter(x=>x.estado==="cargado");
   const fig=car.reduce((a,x)=>a+(x.fig||0),0);
   const pill={cargado:'<span class="pill on">En la app</span>',pendiente:'<span class="pill wait">Por convertir</span>',falta:'<span class="pill off">Falta</span>'};
@@ -3941,24 +4055,48 @@ function vBanco(){const ex=BANCO.examenes, car=ex.filter(x=>x.estado==="cargado"
 // ---- sesión de preguntas (lección, repaso, práctica espaciada o simulacro rápido)
 let ses=null, fl=null, resetArmed=false;
 const MODO={leccion:"l",repaso:"r",esp:"r",sim:"s",prueba:"l"};
+const ELOGIO=["¡Bien!","¡Correcto!","¡Excelente!","¡Así se hace!","¡Muy bien!","¡Exacto!"];
+const NUM_CIEGO=new Set(["hlm","ari","geo","alg","tri","fis","qui"]);
+const ciegoModo=()=>(S.cfg&&S.cfg.ciego)||"calc";
+const usaCiego=p=>!!(ses&&!ses.done&&!ses.verAlt&&ses.tipo!=="sim"&&ses.tipo!=="rdx"&&(ciegoModo()==="si"||(ciegoModo()==="calc"&&NUM_CIEGO.has(p.c))));
+function guardarNota(id,txt){txt=(txt||"").trim().slice(0,180); S.notas=S.notas||{};
+  if(txt) S.notas[id]={txt,t:Date.now()}; else delete S.notas[id]; save()}
+function erroresSeguros(){const set=new Set(errores()), ult={};
+  S.log.forEach(e=>{if(set.has(e.id)&&e.ok===0) ult[e.id]=e.cf||""});
+  return [...set].filter(id=>ult[id]==="s")}
+function notasIds(){return Object.entries(S.notas||{}).filter(([id,v])=>Q[id]&&v&&v.txt).sort((a,b)=>(b[1].t||0)-(a[1].t||0)).map(([id])=>id)}
 function start(tipo,ids,titulo,lid,proxy){fl=null; if(!ids.length) return;
-  ses={ini:Date.now(),tipo,cola:ids.slice(),total:ids.length,hechas:0,ok:0,bad:0,blank:0,sel:null,done:false,titulo,lid,first:{},xp:0,proxy:proxy||{},t0:Date.now(),pend:null,cf:"",er:""};
+  ses={ini:Date.now(),tipo,cola:ids.slice(),total:ids.length,hechas:0,ok:0,bad:0,blank:0,sel:null,done:false,titulo,lid,first:{},xp:0,proxy:proxy||{},t0:Date.now(),pend:null,cf:"",er:"",verAlt:false,nota:""};
   draw(); window.scrollTo(0,0)}
 function qaPanel(){if(!ses.pend||ses.tipo==="sim") return "";
   if(ses.pend.ok&&ses.cfPre) return "";
   if(ses.pend.ok) return `<div class="qa"><span class="small muted">¿Cómo la respondiste?</span><div class="seg"><button data-act="cf" data-v="s" class="${ses.cf!=="d"?"on":""}">Segura</button><button data-act="cf" data-v="d" class="${ses.cf==="d"?"on":""}">Dudé o adiviné</button></div></div>`;
-  if(ses.pend.ok===false) return `<div class="qa"><span class="small muted">¿Qué pasó? (ayuda a tu plan)</span><div class="seg">${ERRORES.map(([k,t])=>`<button data-act="er" data-v="${k}" class="${ses.er===k?"on":""}">${t}</button>`).join("")}</div></div>`;
+  if(ses.pend.ok===false){const prev=ses.nota||((S.notas||{})[ses.pend.id]||{}).txt||"";
+    return `<div class="qa"><span class="small muted">¿Qué pasó? (ayuda a tu plan)</span><div class="seg">${ERRORES.map(([k,t])=>`<button data-act="er" data-v="${k}" class="${ses.er===k?"on":""}">${t}</button>`).join("")}</div>
+    <div class="nota-wrap"><label class="small muted" for="err-nota">Tu regla en 1 línea (opcional · reaparece al repasar)</label>
+    <input id="err-nota" class="cfg nota-in" type="text" maxlength="180" value="${esc(prev)}" placeholder="Ej.: En certezas sumar +1 · convertir unidades antes"></div></div>`}
   return ""}
-function vSesion(){const id=ses.cola[0], p=Q[id], tx=p.x?DATA.textos[p.x]:null;
-  let h=`<div class="lesson-top"><button class="x" data-act="exit" aria-label="Salir">${I.x}</button><div class="prog"><i style="width:${ses.hechas/ses.total*100}%"></i></div><span class="count">${Math.min(ses.hechas+1,ses.total)}/${ses.total}</span>${ses.lim?`<span class="reloj-cam" id="cam-reloj" role="timer" aria-label="Tiempo restante">${relojTxt()}</span>`:""}</div>
-  <div class="row"><span class="tag">${esc(C[p.c].n)}</span>${difTag(DIF[id])}<span class="muted small">${esc(p.t)} · ${p.deco?esc(p.deco):`pregunta ${esc(p.n)} del ${esc(p.ex)}`}${ses.proxy[id]?" · en lugar de una que tocaba repasar":""}${difPersonal(id)&&ses.tipo!=="sim"?" · "+difPersonal(id):""}</span></div>`;
+function vSesion(){const id=ses.cola[0], p=Q[id], tx=p.x?DATA.textos[p.x]:null, ciego=usaCiego(p), ojo=!!ses.ojo&&!ses.done;
+  const mix=ses.mix&&ses.mix.has(id), nota=(S.notas||{})[id];
+  let h=`<div class="lesson-top"><button class="x" data-act="exit" aria-label="Salir">${I.x}</button><div class="prog"><i style="width:${ses.hechas/ses.total*100}%"></i></div>${ses.combo>=2&&ses.tipo!=="sim"?`<span class="combo-top" aria-label="${ses.combo} seguidas al primer intento">${IC.fuego}${ses.combo}</span>`:""}<span class="count">${Math.min(ses.hechas+1,ses.total)}/${ses.total}</span>${ses.lim?`<span class="reloj-cam" id="cam-reloj" role="timer" aria-label="Tiempo restante">${relojTxt()}</span>`:""}</div>
+  <div class="row"><span class="tag">${esc(C[p.c].n)}</span>${ojo?`<span class="ojo-pill">Ojo clínico · reconoce el tema</span>`:difTag(DIF[id])}${mix?`<span class="mix-pill">Repaso mezclado</span>`:""}${ojo?"":`<span class="muted small">${esc(p.t)} · ${p.deco?esc(p.deco):`pregunta ${esc(p.n)} del ${esc(p.ex)}`}${ses.proxy[id]?" · en lugar de una que tocaba repasar":""}${difPersonal(id)&&ses.tipo!=="sim"?" · "+difPersonal(id):""}</span>`}</div>`;
   if(tx) h+=`<details class="ctx" ${ses.ctxOpen===p.x?"":"open"}><summary>${esc(tx.titulo)}</summary>${figura(tx.f)}<p>${esc(tx.cuerpo)}</p></details>`;
   const ord=orden(id);
-  h+=`${enun(p)}<div class="opts">`+ord.map((i,k)=>{let cls=""; if(ses.done){if(i===p.a) cls="ok"; else if(i===ses.sel) cls="bad"} else if(i===ses.sel) cls="sel";
+  h+=enun(p);
+  if(ciego){
+    h+=`<div class="ciego-box"><div class="ciego-head"><span class="ciego-ic" aria-hidden="true">${IC.libro}</span><div><b>Primero en cuaderno o en tu cabeza</b><p>Plantea el método o llega a tu resultado antes de ver las alternativas. Así no dependes del descarte.</p></div></div>
+      <div class="row"><button class="btn wide" data-act="ver-alt">Ya tengo mi idea · ver alternativas</button><button class="btn ghost sm" data-act="ciego-off">No ocultar más</button></div></div>`;
+    return h}
+  h+=`<div class="opts">`+ord.map((i,k)=>{let cls=""; if(ses.done){if(i===p.a) cls="ok"; else if(i===ses.sel) cls="bad"} else if(i===ses.sel) cls="sel";
     return `<button class="opt ${cls}" data-act="pick" data-i="${i}" ${ses.done?"disabled":""}><span class="l">${L[k]}</span><span class="t">${esc(p.o[i])}</span></button>`}).join("")+`</div>`;
-  if(ses.done){const ok=ses.sel===p.a, bl=ses.sel===null;
-    h+=`<div class="fb ${ok?"ok":"bad"}"><h3>${ok?"¡Correcto!":bl?"En blanco":"Respuesta: "+L[ord.indexOf(p.a)]}${ses.tipo==="sim"?(ok?" · +20":bl?" · 0":" · −1,125"):""}</h3>${ok?"":`<p><b>${L[ord.indexOf(p.a)]}.</b> ${esc(p.o[p.a])}</p>`}${resol(p)}${p.nota?`<p class="muted small">${esc(p.nota)}</p>`:""}${bl&&ses.tipo==="sim"?`<p class="small muted">En blanco vale 0. Marcar al azar vale +${dec(EVAZAR)} en promedio: casi siempre conviene marcar.</p>`:""}${!ok&&ses.tipo!=="sim"&&ses.tipo!=="rdx"&&ses.tipo!=="prueba"&&!bl?`<p class="small muted">Esta pregunta vuelve al final de la lección.</p>`:""}${qaPanel()}</div>
-    <div class="dock"><button class="btn" data-act="next">Continuar</button></div>`}
+  if(ses.done){const ok=ses.sel===p.a, bl=ses.sel===null, ilusion=!ok&&!bl&&ses.cfPre&&ses.cf==="s";
+    h+=`<div class="fb ${ok?"ok":"bad"}"><h3>${ok?"¡Correcto!":bl?"En blanco":"Respuesta: "+L[ord.indexOf(p.a)]}${ses.tipo==="sim"?(ok?" · +20":bl?" · 0":" · −1,125"):""}</h3>
+    ${ses.ojo?`<p class="small muted"><b>Tema real:</b> ${esc(p.t)}</p>`:""}
+    ${ilusion?`<div class="fb-ilusion"><span>⚡</span><div><b>Estabas seguro y fallaste</b>Justo aquí es donde más aprende tu cerebro. Anota abajo qué detalle o trampa se te escapó.</div></div>`:""}
+    ${ok?"":`<p><b>${L[ord.indexOf(p.a)]}.</b> ${esc(p.o[p.a])}</p>`}${resol(p)}
+    ${nota&&(ok||nota.t<ses.ini)?`<div class="mi-regla"><small>Tu regla guardada</small><span>${esc(nota.txt)}</span></div>`:""}
+    ${p.nota?`<p class="muted small">${esc(p.nota)}</p>`:""}${bl&&ses.tipo==="sim"?`<p class="small muted">En blanco vale 0. Marcar al azar vale +${dec(EVAZAR)} en promedio: casi siempre conviene marcar.</p>`:""}${qaPanel()}</div>
+    <div class="dock res ${ok?"ok":bl?"bl":"bad"}">${ses.tipo==="sim"?"":`<div class="dock-msg" role="status"><span class="dock-ic" aria-hidden="true">${ok?IC.check:I.x}</span><div class="grow"><b>${ok?ELOGIO[hash(id)%ELOGIO.length]:bl?"En blanco":"La correcta es la "+L[ord.indexOf(p.a)]}</b>${ok?"":`<small>${ses.tipo==="prueba"?"Sigue: cuenta para tu resultado.":"Vuelve al final de la lección."}</small>`}</div>${ok&&ses.combo>=2?`<span class="combo">${IC.fuego}${ses.combo} seguidas</span>`:""}</div>`}<button class="btn" data-act="next">Continuar</button></div>`}
   else {if(ses.tipo!=="sim"&&ses.sel!==null) h+=`<div class="qa pre"><span class="small muted">Antes de comprobar: ¿qué tan seguro estás?</span><div class="seg"><button data-act="cf" data-v="s" class="${ses.cf==="s"?"on":""}" aria-pressed="${ses.cf==="s"}">Seguro</button><button data-act="cf" data-v="d" class="${ses.cf==="d"?"on":""}" aria-pressed="${ses.cf==="d"}">Dudo</button></div></div>`;
     h+=`<p class="kb muted small">Teclado: A–E o 1–5 para elegir · Enter para comprobar</p><div class="dock">${ses.tipo==="sim"?`<button class="btn dash" data-act="blank">En blanco</button>`:""}<button class="btn" data-act="check" ${ses.sel===null?"disabled":""}>Comprobar</button></div>`}
   return h}
@@ -3971,16 +4109,19 @@ function vFin(){if(ses.cam&&ses.camR) return vFinCam(); if(ses.tipo==="rdx"&&ses
   <button class="btn gold wide" data-act="home">Listo</button></section>`}
 // guarda el intento pendiente (se espera a "Continuar" para registrar confianza o tipo de error)
 function cerrarIntento(){const x=ses&&ses.pend; if(!x) return; ses.pend=null;
+  const el=document.getElementById("err-nota"), txt=el?el.value:ses.nota;
+  if(x.ok===false&&txt&&txt.trim()) guardarNota(x.id,txt);
   const e=intento(x.id,{m:MODO[ses.tipo]||"l",ok:x.ok,ms:x.ms,cf:x.ok?(ses.cf||"s"):(ses.cfPre?ses.cf:""),er:x.ok===false?ses.er:"",px:ses.proxy[x.id]||""});
   if(ses.proxy[x.id]) reprogramar(ses.proxy[x.id],e.ok?(e.cf==="d"?2:3):1);
-  tocarRacha(); save(); ses.cf=""; ses.er=""; ses.cfPre=false}
+  tocarRacha(); save(); ses.cf=""; ses.er=""; ses.cfPre=false; ses.nota=""}
 function responder(sel){if(ses.lim&&!ses.done) ses.used=(ses.used||0)+(Date.now()-ses.t0); const id=ses.cola[0], p=Q[id]; ses.sel=sel; ses.done=true; const ok=sel===p.a; ses.cfPre=!!ses.cf;
   if(!(id in ses.first)){ses.first[id]=ok; if(ok){ses.ok++} else if(sel===null) ses.blank++; else ses.bad++;
+    if(ses.tipo!=="sim"){ses.combo=ok?(ses.combo||0)+1:0; ses.comboMax=Math.max(ses.comboMax||0,ses.combo); try{if(navigator.vibrate) navigator.vibrate(ok?12:[28,45,28])}catch(e){}}
     ses.pend={id,ok:sel===null?null:ok,ms:Date.now()-ses.t0}; if(ses.tipo==="sim") cerrarIntento()}
   draw()}
 function avanzar(){cerrarIntento(); const id=ses.cola.shift(), p=Q[id]; const ok=ses.sel===p.a; if(p.x) ses.ctxOpen=p.x;
   if(!ok&&ses.tipo!=="sim"&&ses.tipo!=="rdx"&&ses.tipo!=="prueba"&&ses.sel!==null) ses.cola.push(id); else ses.hechas++;
-  ses.sel=null; ses.done=false; ses.t0=Date.now();
+  ses.sel=null; ses.done=false; ses.verAlt=false; ses.nota=""; ses.t0=Date.now();
   if(!ses.cola.length){if(ses.lid&&ses.lid.startsWith("fi:")) fichaEjHecho(ses.lid.slice(3)); else if(ses.lid){S.hechas[ses.lid]=Math.max(S.hechas[ses.lid]||0,ses.ok)}
     if(ses.rdx&&S.ruta){S.ruta.dx=S.ruta.dx||{}; S.ruta.dx[ses.rdx]={t:Date.now(),ok:ses.ok,n:ses.total}; S.ruta.t=Date.now(); S.plan=null}
     if(ses.cam) camCerrar();
@@ -4180,6 +4321,7 @@ function fusionar(a,b){a=cargar(a); b=cargar(b);
   {const ks=new Set([...Object.keys(a.cam||{}),...Object.keys(b.cam||{})]); ks.forEach(k=>{const x=(a.cam||{})[k], y=(b.cam||{})[k]; if(!x||!y){const g=x||y; if(vivo(g.t)) o.cam[k]=g; return}
     const g=Object.assign({},(y.t||0)>(x.t||0)?x:y,(y.t||0)>(x.t||0)?y:x); g.k=Object.assign({},x.k||{},y.k||{}); if(x.s||y.s) g.s=1; if(x.ok||y.ok) g.ok=1; g.t=Math.max(x.t||0,y.t||0); if(vivo(g.t)) o.cam[k]=g})}
   new Set([...Object.keys(a.xpd||{}),...Object.keys(b.xpd||{})]).forEach(d=>{if(d>=(borrado?ymd(new Date(borrado)):"")) o.xpd[d]=Math.max((a.xpd||{})[d]||0,(b.xpd||{})[d]||0)});
+  {const ks=new Set([...Object.keys(a.notas||{}),...Object.keys(b.notas||{})]); ks.forEach(k=>{const x=(a.notas||{})[k], y=(b.notas||{})[k]; const g=!x?y:!y?x:((y.t||0)>(x.t||0)?y:x); if(g&&vivo(g.t)&&g.txt) o.notas[k]=g})}
   o.res=[...new Set([...(a.res||[]),...(b.res||[])])].filter(id=>!o.r[id]);
   // racha recalculada con los días combinados
   let r=0; const d=new Date(); if(!o.dias[ymd(d)]) d.setDate(d.getDate()-1); while(o.dias[ymd(d)]){r++; d.setDate(d.getDate()-1)}
@@ -4880,11 +5022,15 @@ function vFinRdx(){const n=ses.total, p=ses.ok/Math.max(1,n), r=recDx(p), sig=si
 // o tocando "Abrirla igual". Una unidad con repasos vencidos se "agrieta". Al final de cada sección, un cofre.
 // Estado: S.cam[unidad]={k:{lec,p1,p2,p3,ley},s,t} y S.cam["cf:curso:sección"]={ok,t}; XP en S.xp y S.xpd[día].
 // =====================================================================
-const LETRAS=["len","lit","psi","civ","hpe","hun","gfa","eco","fil"], CAMC=new Set(LETRAS);
-const CAM_N=8, LEY_N=10, LEY_SEG=90, SAL_N=6, COF_N=10;
-let camSel="", camT=null;
+const LETRAS=["len","lit","psi","civ","hpe","hun","gfa","eco","fil"];
+const HABIL=["hv","hlm"];   // matemática y ciencias entran cuando tengan preguntas generadas (hoy casi todas sus unidades tienen menos de 4)
+const CAMC=new Set([...HABIL,...LETRAS]);
+const CAM_N=8, CAM_CALC_N=6, LEY_N=10, LEY_CALC_N=6, LEY_SEG=90, LEY_CALC_SEG=120, SAL_N=6, COF_N=10, COF_CALC_N=6;
+let camSel="", camT=null, camArea="todo", camRecien="";
 const fmtSeg=s=>s>=60?Math.floor(s/60)+" min"+(s%60?" "+s%60+" s":""):s+" s";
 const camE=k=>(S.cam||{})[k]||null;
+const camLim=cid=>CALC.has(cid)?CAM_CALC_N:CAM_N;
+const leySegC=cid=>CALC.has(cid)?LEY_CALC_SEG:LEY_SEG;
 function camMarca(k,o){S.cam=S.cam||{}; S.cam[k]=Object.assign({},S.cam[k]||{},o,{t:Date.now()}); save()}
 const ordDif=ids=>ids.slice().sort((a,b)=>(DIF[a]||2)-(DIF[b]||2)||hash(a)-hash(b));
 const poolU=u=>ordDif(libres(u.ids));
@@ -4893,19 +5039,19 @@ const xpHoy=()=>(S.xpd||{})[hoy()]||0;
 const metaXP=()=>Math.min(90,Math.max(15,Math.round((S.cfg.min||45)*.75/5)*5));
 function ganarXP(n){if(!n) return; const d=hoy(); S.xp=(S.xp||0)+n; S.xpd=S.xpd||{}; S.xpd[d]=(S.xpd[d]||0)+n; save()}
 
-function coronas(u){const n=poolU(u).length, P=n?(n<=10?1:n<=20?2:3):0, out=[];
+function coronas(u){const n=poolU(u).length, calc=CALC.has(u.c), lim=camLim(u.c), lN=calc?LEY_CALC_N:LEY_N, lS=leySegC(u.c);
+  const P=n?(n<=10?1:n<=20?2:3):0, out=[];
   if(u.fic) out.push({k:"lec",n:"Aprende",d:"La lección de la unidad, paso a paso"});
   const NP=P===1?["Practica"]:P===2?["Practica: lo básico","Practica: lo difícil"]:["Practica: lo básico","Practica: intermedio","Practica: lo difícil"];
   for(let j=1;j<=P;j++){const a=Math.floor((j-1)*n/P), b=Math.floor(j*n/P);
-    out.push({k:"p"+j,n:NP[j-1],d:`${Math.min(CAM_N,b-a)} preguntas · corona con 60 % al primer intento`,j,P})}
-  if(n>=6) out.push({k:"ley",n:"Leyenda",d:`${Math.min(LEY_N,n)} preguntas mezcladas, ${fmtSeg(LEY_SEG)} por pregunta, las falladas no se repiten · corona con 70 % y a tiempo`});
+    out.push({k:"p"+j,n:NP[j-1],d:`${Math.min(lim,Math.max(1,b-a))} preguntas${j>=2?" (con repaso mezclado)":""} · corona con 60 % al primer intento`,j,P})}
+  if(n>=6) out.push({k:"ley",n:"Leyenda",d:`${Math.min(lN,n)} preguntas mezcladas, ${fmtSeg(lS)} por pregunta, sin repetir falladas · corona con 70 % y a tiempo`});
   return out}
 function coronaOk(u,c){const e=camE(u.id); if(c.k==="lec"){const l=lecU(u); if(l&&l.ok) return true} return !!(e&&e.k&&e.k[c.k])}
 function estCam(u){const cs=coronas(u), ok=cs.map(c=>coronaOk(u,c)), hechas=ok.filter(Boolean).length, e=camE(u.id), now=Date.now();
   const vistos=u.ids.filter(id=>S.r[id]&&S.r[id].n), venc=vistos.filter(id=>S.r[id].due<=now);
-  const grieta=hechas>0&&(venc.length>=3||(venc.length>=2&&venc.length/vistos.length>=.4));
+  const grieta=hechas>0&&(venc.length>=3||(venc.length>=2&&venc.length/vistos.length>=.4)||(vistos.length<=3&&venc.length>=1));
   return {cs,ok,hechas,total:cs.length,sig:cs.find((c,i)=>!ok[i])||null,venc,grieta,full:cs.length>0&&hechas===cs.length,ini:hechas>0||vistos.length>0||!!(e&&e.s)}}
-// una corona se puede hacer si ya está hecha (repetir), si es la siguiente o si es la primera práctica (la lección no obliga)
 function coronaLibre(e,c){const i=e.cs.indexOf(c); if(e.ok[i]||c===e.sig) return true;
   if(c.k==="p1"&&e.sig&&e.sig.k==="lec") return true;
   if(c.k!=="ley"&&c.k!=="lec"&&e.cs.slice(0,i).every((x,j)=>e.ok[j]||x.k==="lec")) return true;
@@ -4915,36 +5061,50 @@ function secciones(cid){const l=camU(cid); if(!l.length) return []; const ns=Mat
 function camEstado(cid){const l=camU(cid), es={}, ab=new Set(); let prevOk=true, prev=null;
   l.forEach((u,i)=>{const e=es[u.id]=estCam(u), x=estU(u); e.prev=prev; if(i===0||prevOk||e.ini) ab.add(u.id);
     prevOk=e.hechas>=Math.min(2,e.total)||x.ok||e.full; prev=u});
-  const act=[...l].reverse().find(u=>ab.has(u.id)&&!es[u.id].full)||null;
-  let hechas=0,total=0; l.forEach(u=>{hechas+=es[u.id].hechas; total+=es[u.id].total});
-  return {l,es,ab,act,hechas,total,secs:secciones(cid)}}
+  // "Sigue aquí": la primera unidad abierta que aún no llega a 2 coronas; si todas llegaron, la última abierta sin completar
+  const act=l.find(u=>ab.has(u.id)&&es[u.id].hechas<Math.min(2,es[u.id].total)&&!estU(u).ok)||[...l].reverse().find(u=>ab.has(u.id)&&!es[u.id].full)||null;
+  let hechas=0,total=0,grietas=0; l.forEach(u=>{hechas+=es[u.id].hechas; total+=es[u.id].total; if(ab.has(u.id)&&es[u.id].grieta) grietas++});
+  return {l,es,ab,act,hechas,total,grietas,secs:secciones(cid)}}
 const cofreListo=(st,sec)=>sec.every(u=>st.ab.has(u.id)&&(st.es[u.id].hechas>=Math.min(2,st.es[u.id].total)||estU(u).ok));
 
-// ---- preguntas de cada lección
-function camLeccion(u,c){const pool=poolU(u);
-  if(c.k==="ley"){const dif=shuffle(pool.filter(id=>(DIF[id]||2)>=3)), resto=shuffle(pool.filter(id=>(DIF[id]||2)<3)); return shuffle([...dif,...resto].slice(0,Math.min(LEY_N,pool.length)))}
+function camLeccion(u,c){const pool=poolU(u), calc=CALC.has(u.c), lim=camLim(u.c), lN=calc?LEY_CALC_N:LEY_N, mix=new Set();
+  if(c.k==="ley"){const dif=shuffle(pool.filter(id=>(DIF[id]||2)>=3)), resto=shuffle(pool.filter(id=>(DIF[id]||2)<3));
+    return {ids:shuffle([...dif,...resto].slice(0,Math.min(lN,pool.length))),mix}}
   const a=Math.floor((c.j-1)*pool.length/c.P), b=Math.floor(c.j*pool.length/c.P), ch=pool.slice(a,b);
   const nuevas=shuffle(ch.filter(id=>!S.r[id]||!S.r[id].n)), mal=shuffle(ch.filter(id=>S.r[id]&&S.r[id].n&&S.r[id].g===1)), resto=shuffle(ch.filter(id=>S.r[id]&&S.r[id].n&&S.r[id].g!==1));
-  return ordDif([...nuevas,...mal,...resto].slice(0,CAM_N))}
+  const base=ordDif([...nuevas,...mal,...resto].slice(0,lim));
+  if(c.j>=2&&base.length>=3){const st=camEstado(u.c), idx=st.l.indexOf(u);
+    const prevPool=[...new Set(st.l.slice(0,idx).filter(x=>st.ab.has(x.id)).flatMap(poolU))].filter(id=>!base.includes(id));
+    const prio=shuffle(prevPool.filter(id=>S.r[id]&&(S.r[id].g===1||S.r[id].due<=Date.now()))).concat(shuffle(prevPool.filter(id=>!S.r[id]||S.r[id].g!==1)));
+    const kMix=Math.min(2,prio.length,Math.max(1,base.length-3)), eleg=prio.slice(0,kMix);
+    if(eleg.length){const rec=base.slice(0,Math.max(3,lim-eleg.length)); eleg.forEach(id=>{rec.push(id); mix.add(id)}); return {ids:rec,mix}}}
+  return {ids:base,mix}}
 function camStart(uid,k){const u=UN[uid]; if(!u) return; const c=coronas(u).find(x=>x.k===k); if(!c) return; camSel=uid;
   if(k==="lec"){if(u.fic) abrirFicha(u.fic.tid,u.fic.b>=0?u.fic.b:undefined); return}
-  const ids=camLeccion(u,c); if(!ids.length) return; const ley=k==="ley";
+  const {ids,mix}=camLeccion(u,c); if(!ids.length) return; const ley=k==="ley";
   start(ley?"prueba":"leccion",ids,C[u.c].n+" · "+u.n+" · "+c.n); ses.cam={cid:u.c,uid,k,n:c.n};
-  if(ley){ses.lim=ids.length*LEY_SEG*1e3; ses.used=0; relojCam()} draw()}
+  if(mix.size) ses.mix=mix;
+  if(ley){ses.lim=ids.length*leySegC(u.c)*1e3; ses.used=0; relojCam()} draw()}
 function camSalto(uid){const u=UN[uid], pool=poolU(u); if(pool.length<4) return;
   const dif=shuffle(pool.filter(id=>(DIF[id]||2)>=2)), facil=shuffle(pool.filter(id=>(DIF[id]||2)<2));
   start("prueba",shuffle([...dif,...facil].slice(0,Math.min(SAL_N,pool.length))),"Prueba de salto · "+u.n); ses.cam={cid:u.c,uid,k:"salto",n:"Prueba de salto"}; draw()}
 function camCofre(cid,i){const sec=secciones(cid)[i]; if(!sec) return; const pool=[...new Set(sec.flatMap(poolU))]; if(!pool.length) return;
-  start("prueba",shuffle(pool).slice(0,COF_N),C[cid].n+" · Cofre de la sección "+(i+1)); ses.cam={cid,k:"cofre",sec:i,n:"Cofre"}; camSel="cf"+i; draw()}
-function camRepaso(uid){const u=UN[uid], e=estCam(u), ids=shuffle(e.venc).slice(0,10); if(!ids.length) return;
-  start("repaso",ids,"Repaso · "+u.n); ses.cam={cid:u.c,uid,k:"rep",n:"Repaso"}; draw()}
-// reloj de la Leyenda: corre solo mientras respondes (no mientras lees la explicación)
+  const n=CALC.has(cid)?COF_CALC_N:COF_N;
+  start("prueba",shuffle(pool).slice(0,Math.min(n,pool.length)),C[cid].n+" · Cofre de la sección "+(i+1));
+  ses.cam={cid,k:"cofre",sec:i,n:"Cofre"}; ses.ojo=true; camSel="cf"+i; draw()}
+function camRepaso(uid){const u=UN[uid], e=estCam(u), lim=CALC.has(u.c)?6:10, ids=shuffle(e.venc).slice(0,lim); if(!ids.length) return;
+  const h=CALC.has(u.c)?hermanas(ids):{out:ids,proxy:{}};
+  start("repaso",h.out,"Repaso · "+u.n,null,h.proxy); ses.cam={cid:u.c,uid,k:"rep",n:"Repaso"}; draw()}
+function camRepararTodo(cid){const st=camEstado(cid), lim=CALC.has(cid)?6:10;
+  const venc=[...new Set(st.l.filter(u=>st.ab.has(u.id)&&st.es[u.id].grieta).flatMap(u=>st.es[u.id].venc))];
+  const ids=shuffle(venc).slice(0,lim); if(!ids.length) return;
+  const h=CALC.has(cid)?hermanas(ids):{out:ids,proxy:{}};
+  start("repaso",h.out,"Reparar grietas · "+C[cid].n,null,h.proxy); ses.cam={cid,k:"rep",n:"Repaso"}; draw()}
 const restCam=()=>ses.lim-(ses.used||0)-(ses.done?0:Date.now()-ses.t0);
 const relojTxt=()=>{const r=restCam(); return (r<0?"−":"")+mmss(Math.abs(r))};
 function relojCam(){clearInterval(camT); camT=setInterval(()=>{if(!ses||!ses.lim||ses.fin){clearInterval(camT); return} const el=document.getElementById("cam-reloj"); if(!el) return;
   el.textContent=relojTxt(); el.classList.toggle("tarde",restCam()<0)},500)}
 
-// ---- al terminar una lección del camino
 function camCerrar(){const m=ses.cam, n=ses.total, p=ses.ok/Math.max(1,n), r={p,gano:false,xp:0,meta:60};
   if(m.k==="ley"){r.aTiempo=(ses.used||0)<=ses.lim; r.meta=70; r.gano=p>=.7&&r.aTiempo}
   else if(m.k==="salto"){r.meta=80; r.nec=Math.ceil(n*.8); r.gano=ses.ok>=r.nec}
@@ -4955,15 +5115,16 @@ function camCerrar(){const m=ses.cam, n=ses.total, p=ses.ok/Math.max(1,n), r={p,
   if(m.k==="cofre"){if(r.gano){r.nueva=!(camE("cf:"+m.cid+":"+m.sec)||{}).ok; camMarca("cf:"+m.cid+":"+m.sec,{ok:1})}}
   else if(m.k==="salto"){if(r.gano){const l=camU(m.cid), i=l.findIndex(u=>u.id===m.uid); l.slice(0,i+1).forEach(u=>{const e=camE(u.id); if(!e||!e.s) camMarca(u.id,{s:1})})}}
   else if(m.k!=="rep"&&r.gano){const k=Object.assign({},(camE(m.uid)||{}).k||{}); r.nueva=!k[m.k]; k[m.k]=1; camMarca(m.uid,{k})}
+  if(r.gano&&m.k!=="rep") camRecien=m.k==="cofre"?"cf"+m.sec:m.k==="salto"?"":m.uid;
   ganarXP(r.xp); ses.camR=r}
 function confeti(){if(QUIETO) return ""; const cs=["#cfa23c","#e6c66a","#c8243f","#f8f4ee"];
   return `<div class="burst" aria-hidden="true">${Array.from({length:22},(_,i)=>{const a=i/22*Math.PI*2, d=90+(i%5)*22;
     return `<i style="--c:${cs[i%4]};--x:${Math.round(Math.cos(a)*d)}px;--y:${Math.round(Math.sin(a)*d-40)}px;--r:${i*47}deg;--d:${(i%6)*40}ms"></i>`}).join("")}</div>`}
 function vFinCam(){const m=ses.cam, r=ses.camR, n=ses.total, u=m.uid?UN[m.uid]:null, pc=Math.round(r.p*100), xh=xpHoy(), mx=metaXP();
   let tit, sub, sigBtn="";
-  if(m.k==="rep"){tit="Unidad reparada"; sub=`${ses.ok} de ${n} al primer intento. Lo que fallaste vuelve en tus repasos.`}
+  if(m.k==="rep"){tit=u?"Unidad reparada":"Grietas reparadas"; sub=`${ses.ok} de ${n} al primer intento. Lo que fallaste vuelve en tus repasos.`}
   else if(m.k==="salto"){tit=r.gano?"Saltaste hasta aquí":"Todavía no"; sub=r.gano?`${ses.ok} de ${n}: se abrió ${esc(u.n)} y las unidades anteriores.`:`${ses.ok} de ${n}; hacían falta ${r.nec}. Sigue el camino desde la unidad abierta.`}
-  else if(m.k==="cofre"){tit=r.gano?"Cofre abierto":"El cofre sigue cerrado"; sub=r.gano?`${ses.ok} de ${n} (${pc} %). Esta sección quedó firme.`:`${ses.ok} de ${n} (${pc} %); el cofre pide 70 %. Repasa las unidades de la sección y vuelve.`}
+  else if(m.k==="cofre"){tit=r.gano?"Cofre abierto":"El cofre sigue cerrado"; sub=r.gano?`${ses.ok} de ${n} (${pc} %) en modo Ojo clínico. Esta sección quedó firme.`:`${ses.ok} de ${n} (${pc} %); el cofre pide 70 %. Repasa las unidades de la sección y vuelve.`}
   else {const e=estCam(u);
     tit=r.gano?(r.nueva?`Corona ${e.hechas} de ${e.total}`:"Corona repasada"):"Casi";
     sub=r.gano?`${ses.ok} de ${n} al primer intento${m.k==="ley"?" y a tiempo":""} en ${esc(u.n)}.`:`${pc} % al primer intento${m.k==="ley"&&!r.aTiempo?" y se acabó el tiempo":""}; esta corona pide ${r.meta} %${m.k==="ley"?" a tiempo":""}. Inténtalo otra vez: lo que fallaste vuelve en tus repasos.`;
@@ -4972,11 +5133,10 @@ function vFinCam(){const m=ses.cam, r=ses.camR, n=ses.total, u=m.uid?UN[m.uid]:n
   const coronaIc=r.gano&&m.k!=="rep"?(m.k==="cofre"?IC.cofre:IC.corona):IC.rayo;
   return `<section class="card wine fin-card cam-fin">${r.gano?confeti():""}<span class="cam-medal ${r.gano?"":"no"}">${coronaIc}</span><h1>${tit}</h1>
   <p class="small" style="color:var(--ink-2)">${sub}</p>
-  <div class="tiles" style="width:100%"><div class="tile"><b>+${r.xp} XP</b><span>${r.gano?"ganados":"por intentarlo"}</span></div><div class="tile"><b>${rachaViva()} ${plural(rachaViva(),"día","días")}</b><span>de racha</span></div></div>
+  <div class="tiles cam-tiles" style="width:100%"><div class="tile"><b>+<span data-n="${r.xp}">${r.xp}</span></b><span>XP ${r.gano?"ganados":"por intentarlo"}</span></div><div class="tile"><b>${ses.comboMax||0}</b><span>${plural(ses.comboMax||0,"seguida","seguidas")} sin fallar</span></div><div class="tile"><b>${rachaViva()}</b><span>${plural(rachaViva(),"día","días")} de racha</span></div></div>
   <div class="cam-meta" style="width:100%"><div class="row"><span class="grow small">Meta de hoy</span><b class="small">${Math.min(xh,mx)} / ${mx} XP${xh>=mx?" · cumplida":""}</b></div><div class="prog"><i style="width:${Math.min(100,xh/mx*100)}%"></i></div></div>
   ${sigBtn}<button class="btn ${sigBtn?"ghost":""} wide" data-act="cam-fin" data-c="${m.cid}">Volver al camino</button></section>`}
 
-// ---- íconos del camino
 const IC={
   corona:sv('<path d="M3 8l4.5 3.5L12 5l4.5 6.5L21 8l-2 11H5z" fill="currentColor"/>',1.6),
   coronaV:sv('<path d="M3 8l4.5 3.5L12 5l4.5 6.5L21 8l-2 11H5z"/>',1.8),
@@ -4990,48 +5150,53 @@ const IC={
   check:sv('<path d="M5 12l5 5L20 7"/>',3)};
 const ZZ=[0,1,2,1,0,-1,-2,-1];
 function anilloCam(k){const C2=2*Math.PI*43; return `<svg class="cam-ring" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43"/><circle class="v" cx="48" cy="48" r="43" stroke-dasharray="${C2}" stroke-dashoffset="${C2*(1-k)}"/></svg>`}
-function nodoCam(u,st,pos){const e=st.es[u.id], ab=st.ab.has(u.id), act=st.act===u, sel=camSel===u.id;
-  const cls=!ab?"lock":e.grieta?"grieta":e.full?"full":"";
+function nodoCam(u,st,pos){const e=st.es[u.id], ab=st.ab.has(u.id), act=st.act===u, sel=camSel===u.id, calc=CALC.has(u.c);
+  const cls=!ab?"lock":e.grieta?"grieta":e.full?"full":calc?"calc-n":"";
   const ic=!ab?IC.candado:e.grieta?IC.grieta:e.full?IC.corona:e.sig&&e.sig.k==="lec"?IC.libro:IC.play;
   const estado=!ab?"bloqueada":e.grieta?"para repasar":e.full?"completa":e.hechas?"en curso":"sin empezar";
-  return `<div class="cam-row ${act&&!sel?"tip":""}" style="--z:${ZZ[pos%8]}">${act&&!sel?`<span class="cam-tip">${e.ini?"Sigue aquí":"Empieza"}</span>`:""}
+  return `<div class="cam-row ${act&&!sel?"tip":""} ${camRecien===u.id?"recien":""}" style="--z:${ZZ[pos%8]};--i:${Math.min(pos,10)}">${act&&!sel?`<span class="cam-tip">${e.ini?"Sigue aquí":"Empieza"}</span>`:""}
     <button class="cam-n ${cls} ${act?"act":""} ${sel?"on":""}" data-act="cam-sel" data-id="${u.id}" aria-expanded="${sel}" aria-label="${esc(u.n)}: ${e.hechas} de ${e.total} coronas, ${estado}">${e.total?anilloCam(e.hechas/e.total):""}<span class="cam-ic">${ic}</span>${e.grieta&&ab?`<span class="cam-badge">${e.venc.length}</span>`:""}</button>
     <div class="cam-lb">${esc(u.n)}<span>${e.total?`${IC.corona} ${e.hechas}/${e.total}`:""}${u.pr?`&ensp;<i class="stars">${"★".repeat(u.pr)}</i>`:""}</span></div></div>
     ${sel?popCam(u,st):""}`}
-function popCam(u,st){const e=st.es[u.id], ab=st.ab.has(u.id), npos=st.l.indexOf(u)+1;
+function popCam(u,st){const e=st.es[u.id], ab=st.ab.has(u.id), npos=st.l.indexOf(u)+1, calc=CALC.has(u.c);
   let h=`<div class="card cam-pop" id="cam-pop"><div class="row"><div class="grow"><div class="kicker">Unidad ${npos} de ${st.l.length}${u.pr?` · <span title="${PRIO[u.pr]}">${"★".repeat(u.pr)}</span>`:""}</div><h3>${esc(u.n)}</h3></div><a class="btn sm" href="#u-${u.id}">Ver unidad</a></div>
     <p class="small muted">${esc(u.sub)}</p>`;
   if(!ab){const pv=e.prev, n=poolU(u).length;
     return h+`<p class="small">Se abre al llegar a 2 coronas en <b>${esc(pv?pv.n:"la anterior")}</b>.${n>=4?` Si ya sabes este tema, pasa la prueba de salto: ${Math.min(SAL_N,n)} preguntas, necesitas ${Math.ceil(Math.min(SAL_N,n)*.8)}.`:""}</p>
       <div class="row">${n>=4?`<button class="btn" data-act="cam-salto" data-u="${u.id}">Prueba de salto</button>`:""}<button class="btn ghost" data-act="cam-abrir" data-u="${u.id}">Abrirla igual</button></div></div>`}
-  if(e.grieta) h+=`<div class="cam-aviso"><span>${IC.grieta}</span><p class="small"><b>${e.venc.length} ${plural(e.venc.length,"pregunta")} para repasar.</b> Las estás olvidando: repásalas antes de seguir sumando coronas.</p><button class="btn" data-act="cam-rep" data-u="${u.id}">Repasar</button></div>`;
+  if(e.grieta) h+=`<div class="cam-aviso"><span>${IC.grieta}</span><p class="small"><b>${e.venc.length} ${plural(e.venc.length,"pregunta")} para repasar.</b> ${calc?"Practicarás el método con otra pregunta del tema para fijarlo.":"Las estás olvidando: repásalas antes de seguir sumando coronas."}</p><button class="btn" data-act="cam-rep" data-u="${u.id}">Repasar</button></div>`;
   h+=`<ol class="cam-cor">${e.cs.map((c,i)=>{const ok=e.ok[i], libre=coronaLibre(e,c), es=c===e.sig;
     return `<li class="${ok?"ok":""} ${es?"es":""}"><span class="ci">${ok?IC.corona:IC.coronaV}</span><div><b>${esc(c.n)}</b><small>${esc(c.d)}</small></div>${libre?`<button class="btn sm ${es&&!e.grieta?"gold":""}" data-act="cam-go" data-u="${u.id}" data-k="${c.k}" aria-label="${ok?"Repetir":"Empezar"}: ${esc(c.n)}">${ok?"Repetir":c.k==="lec"?"Abrir":"Empezar"}</button>`:`<span class="cam-lk" aria-label="Bloqueada">${IC.candado}</span>`}</li>`}).join("")}</ol>`;
-  if(e.full) h+=`<p class="small muted">Unidad completa. Sigue repasándola con tus tarjetas; si se agrieta, aparece aquí.</p>`;
+  if(e.full) h+=`<p class="small muted">Unidad completa. Sigue repasándola; si se agrieta, aparece aquí.</p>`;
   return h+`</div>`}
-function nodoCofre(cid,st,i,sec,pos){const k="cf:"+cid+":"+i, ok=!!(camE(k)||{}).ok, listo=cofreListo(st,sec), sel=camSel==="cf"+i;
-  return `<div class="cam-row" style="--z:${ZZ[pos%8]}"><button class="cam-n cofre ${ok?"full":listo?"":"lock"} ${sel?"on":""}" data-act="cam-sel" data-id="cf${i}" aria-expanded="${sel}" aria-label="Cofre de la sección ${i+1}: ${ok?"abierto":listo?"listo para abrir":"cerrado"}"><span class="cam-ic">${IC.cofre}</span></button>
+function nodoCofre(cid,st,i,sec,pos){const k="cf:"+cid+":"+i, ok=!!(camE(k)||{}).ok, listo=cofreListo(st,sec), sel=camSel==="cf"+i, cn=CALC.has(cid)?COF_CALC_N:COF_N;
+  return `<div class="cam-row ${camRecien==="cf"+i?"recien":""}" style="--z:${ZZ[pos%8]};--i:${Math.min(pos,10)}"><button class="cam-n cofre ${ok?"full":listo?"":"lock"} ${sel?"on":""}" data-act="cam-sel" data-id="cf${i}" aria-expanded="${sel}" aria-label="Cofre de la sección ${i+1}: ${ok?"abierto":listo?"listo para abrir":"cerrado"}"><span class="cam-ic">${IC.cofre}</span></button>
     <div class="cam-lb">Cofre<span>${ok?"abierto":listo?"listo":"cerrado"}</span></div></div>
-    ${sel?`<div class="card cam-pop" id="cam-pop"><div class="kicker">Sección ${i+1}</div><h3>${ok?"Cofre abierto":"Cofre de la sección"}</h3><p class="small">${COF_N} preguntas mezcladas de ${sec.length} unidades, sin repetir las falladas. Se abre con 70 % · +30 XP.${listo||ok?"":" Se activa cuando todas las unidades de la sección tengan 2 coronas."}</p>
+    ${sel?`<div class="card cam-pop" id="cam-pop"><div class="kicker">Sección ${i+1} · Modo Ojo clínico</div><h3>${ok?"Cofre abierto":"Cofre de la sección"}</h3><p class="small">${cn} preguntas mezcladas de ${sec.length} unidades <b>sin etiqueta de tema</b>, para entrenar tu ojo clínico. Se abre con 70 % · +30 XP.${listo||ok?"":" Se activa cuando todas las unidades de la sección tengan 2 coronas."}</p>
       <div class="row"><button class="btn ${listo||ok?"":"ghost"}" data-act="cam-cofre" data-c="${cid}" data-i="${i}">${ok?"Repetir":listo?"Abrir el cofre":"Intentar igual"}</button></div></div>`:""}`}
-function vCamino(cid){const c=C[cid], st=camEstado(cid), xh=xpHoy(), mx=metaXP(), rch=rachaViva(); let pos=0;
+function camGuia(sec){return `<details class="cam-guia"><summary>${IC.libro} Guía rápida de esta sección</summary><div class="cam-guia-body">${sec.map(u=>{const bs=bloquesU(u), claves=bs.flatMap(o=>o.b.claves).slice(0,2);
+  return `<div class="cam-guia-u"><b>${esc(u.n)}</b><small>${esc(u.sub)}</small>${claves.length?`<ul class="cam-guia-k">${claves.map(k=>`<li><b>${esc(k[0])}:</b> ${esc(k[1])}</li>`).join("")}</ul>`:""}</div>`}).join("")}</div></details>`}
+function vCamino(cid){setTimeout(()=>{camRecien=""},0);const c=C[cid], st=camEstado(cid), xh=xpHoy(), mx=metaXP(), rch=rachaViva(), calc=CALC.has(cid); let pos=0;
   let h=topbar()+`<a class="back" href="#c-${cid}">${I.back}${esc(c.n)}</a>
-  <div class="cam-top"><div class="chead">${icoC(cid,true)}<div><div class="kicker">Camino</div><h1>${esc(c.n)}</h1><p class="muted small">${st.l.length} unidades · ${st.hechas} de ${st.total} coronas</p></div></div>
+  <div class="cam-top"><div class="chead">${icoC(cid,true)}<div><div class="kicker">Camino · ${esc(c.g)}</div><h1>${esc(c.n)}</h1><p class="muted small">${st.l.length} unidades · ${st.hechas} de ${st.total} coronas${calc?" · Cuaderno primero":""}</p></div></div>
     <div class="cam-stats"><span class="chip" aria-label="Racha de ${rch} ${plural(rch,"día","días")}"><span class="cam-f">${IC.fuego}</span>${rch}</span>
       <span class="chip cam-xp" aria-label="${xh} de ${mx} XP hoy"><span class="cam-r">${IC.rayo}</span>${Math.min(xh,mx)}/${mx}<i style="--k:${Math.min(1,xh/mx)}"></i></span>
       <span class="chip" aria-label="${st.hechas} coronas"><span class="cam-c">${IC.corona}</span>${st.hechas}</span></div></div>
-  ${cvista(cid,"p")}`;
-  st.secs.forEach((sec,i)=>{const hs=sec.reduce((a,u)=>a+st.es[u.id].hechas,0), ts=sec.reduce((a,u)=>a+st.es[u.id].total,0);
-    h+=`<section class="cam-sec"><div class="cam-band"><div class="row"><div class="grow"><div class="kicker">Sección ${i+1} de ${st.secs.length}</div><h2>${esc(sec[0].n)}${sec.length>1?` <span class="muted">→ ${esc(sec[sec.length-1].n)}</span>`:""}</h2></div><span class="small muted">${hs}/${ts} ${IC.corona}</span></div></div>
+  ${cvista(cid,"p")}
+  ${st.grietas?`<div class="cam-repbar"><span class="cam-c">${IC.grieta}</span><div class="grow"><b>${st.grietas} ${plural(st.grietas,"unidad","unidades")} para reparar</b><span>Repasa antes de seguir avanzando para no perder lo ganado.</span></div><button class="btn sm gold" data-act="cam-rep-all" data-c="${cid}">Reparar ahora</button></div>`:""}`;
+  st.secs.forEach((sec,i)=>{const hs=sec.reduce((a,u)=>a+st.es[u.id].hechas,0), ts=sec.reduce((a,u)=>a+st.es[u.id].total,0), pct=ts?Math.round(hs/ts*100):0;
+    h+=`<section class="cam-sec"><div class="cam-band ${calc?"sec-calc":""}"><div class="row"><div class="grow"><div class="kicker">Sección ${i+1} de ${st.secs.length}</div><h2>${esc(sec[0].n)}${sec.length>1?` <span class="muted">→ ${esc(sec[sec.length-1].n)}</span>`:""}</h2></div><span class="small muted">${hs}/${ts} ${IC.corona}</span></div>
+      <div class="cam-band-p" aria-hidden="true"><i style="width:${pct}%"></i></div>${camGuia(sec)}</div>
       <div class="cam-path">${sec.map(u=>nodoCam(u,st,pos++)).join("")}${nodoCofre(cid,st,i,sec,pos++)}</div></section>`});
   if(!st.l.length) h+=`<section class="card"><p class="small muted">Este curso todavía no tiene unidades con preguntas.</p></section>`;
   return h+`<details class="card plegable"><summary><h2>Cómo funciona el camino</h2></summary><ul class="small cam-how">
-    <li><b>Coronas:</b> cada unidad tiene hasta 5. Aprende (la lección, si la tiene), Practica de lo más fácil a lo más difícil y Leyenda.</li>
-    <li><b>Para ganar una corona</b> necesitas 60 % al primer intento (Leyenda: 70 % y a tiempo). Las que fallas vuelven al final de la lección y en tus repasos.</li>
-    <li><b>La siguiente unidad</b> se abre con 2 coronas en la anterior. Si ya sabes un tema, usa la prueba de salto o ábrela igual: nada queda trabado.</li>
-    <li><b>Grieta:</b> cuando una unidad tiene preguntas que estás olvidando (repasos vencidos), se marca para repasar.</li>
-    <li><b>XP:</b> 10 por corona (+5 si fue perfecta), 20 la Leyenda, 30 un cofre, 3 por intentarlo. Tu meta diaria sale de tus minutos por día (${S.cfg.min||45} min → ${mx} XP).</li>
-    <li>Los niveles de dificultad son estimados por la app, no oficiales. Las preguntas de Puro DECO vienen con la clave de su tabla.</li></ul></details>`}
+    <li><b>Coronas:</b> cada unidad avanza de lo básico a lo difícil y cierra con Leyenda (con reloj: ${fmtSeg(leySegC(cid))} por pregunta en este curso).</li>
+    <li><b>Práctica mezclada:</b> a partir de la segunda corona práctica se inyectan preguntas de unidades anteriores para entrenar cómo distinguir métodos.</li>
+    <li><b>Cofre (Ojo clínico):</b> mezcla toda la sección sin decirte el tema, igual que el examen real.</li>
+    <li><b>Grietas:</b> cuando FSRS detecta que estás olvidando una unidad, aparece para reparar${calc?" con preguntas hermanas del mismo tema":""}.</li>
+    <li><b>Para ganar una corona</b> necesitas 60 % al primer intento (Leyenda: 70 % y a tiempo). La siguiente unidad se abre con 2 coronas; si ya sabes un tema, usa la prueba de salto o ábrela igual.</li>
+    <li><b>XP:</b> 10 por corona (+5 si fue perfecta), 20 la Leyenda, 30 un cofre, 3 por intentarlo. Meta diaria: ${mx} XP (sale de tus ${S.cfg.min||45} min por día).</li>
+    <li>Los niveles de dificultad los estima la app; no son oficiales. Las preguntas de Puro DECO traen la clave de su tabla.</li></ul></details>`}
 function camCard(cid){const st=camEstado(cid), u=st.act, e=u&&st.es[u.id];
   if(!st.l.length) return "";
   if(!u) return `<section class="card wine"><div class="kicker">Camino completo · ${st.hechas} coronas</div><h2>Terminaste el camino de ${esc(C[cid].n)}</h2><p class="small" style="color:var(--ink-2)">Repasa las unidades agrietadas y abre los cofres que falten.</p><a class="btn wide" href="#p-${cid}">Ver el camino</a></section>`;
@@ -5040,10 +5205,21 @@ function camCard(cid){const st=camEstado(cid), u=st.act, e=u&&st.es[u.id];
     <p class="small" style="color:var(--ink-2)">Siguiente: ${e.sig?esc(e.sig.n):"repasar"} · ${e.hechas} de ${e.total} coronas en esta unidad</p>
     <div class="prog"><i style="width:${st.total?st.hechas/st.total*100:0}%"></i></div>
     <a class="btn wide" href="#p-${cid}" data-act="cam-ir" data-id="${u.id}">Seguir el camino</a></section>`}
-function caminoLetras(){return `<section class="card"><div class="row"><div class="grow"><h2>Camino de letras</h2><p class="muted small">Unidades con coronas, de lo más fácil a lo más difícil · hoy ${Math.min(xpHoy(),metaXP())}/${metaXP()} XP</p></div></div>
-  <div class="cam-list">${LETRAS.filter(c=>C[c]).map(c=>{const st=camEstado(c), k=st.total?st.hechas/st.total:0;
-    return `<a href="#p-${c}">${icoC(c)}<span class="grow"><b>${esc(C[c].n)}</b><small>${st.act?"Sigue: "+esc(st.act.n):"Completo"}</small></span><span class="small cam-cc">${IC.corona} ${st.hechas}/${st.total}</span><span class="cam-mini" aria-hidden="true"><i style="width:${Math.round(k*100)}%"></i></span></a>`}).join("")}</div></section>`}
-
+function camUltimo(){let best=null; Object.entries(S.cam||{}).forEach(([k,v])=>{const c=k.startsWith("cf:")?k.split(":")[1]:k.split(".")[0]; if(CAMC.has(c)&&v&&(!best||(v.t||0)>best.t)) best={c,t:v.t||0}}); return best&&best.c}
+function camBarInicio(){const xh=xpHoy(), mx=metaXP(), rch=rachaViva(), pct=Math.min(100,Math.round(xh/mx*100)), lista=[...CAMC].filter(c=>C[c]);
+  const ult=camUltimo(), dest=lista.find(c=>camEstado(c).grietas)||ult||lista.find(c=>camEstado(c).act)||lista[0];
+  const st=camEstado(dest), cor=lista.reduce((a,c)=>a+camEstado(c).hechas,0);
+  return `<section class="card cam-bar"><div class="row"><h2 class="grow">Tu camino</h2>${xh>=mx?`<span class="cam-ok">${IC.check} Meta cumplida</span>`:""}</div>
+  <div class="cam-sts"><div><span class="cam-f">${IC.fuego}</span><b>${rch}</b><small>${plural(rch,"día","días")} de racha</small></div><div><span class="cam-r">${IC.rayo}</span><b>${Math.min(xh,mx)}/${mx}</b><small>XP hoy</small></div><div><span class="cam-c">${IC.corona}</span><b>${cor}</b><small>${plural(cor,"corona")}</small></div></div>
+  <div class="cam-band-p" role="img" aria-label="${pct} % de tu meta diaria de XP"><i style="width:${pct}%"></i></div>
+  <a class="btn wide ${xh<mx?"":"ghost"}" href="#p-${dest}">${st.grietas?"Reparar "+esc(C[dest].n):st.act?"Seguir: "+esc(C[dest].n):"Ver el camino de "+esc(C[dest].n)}</a></section>`}
+function caminoLetras(){const xh=xpHoy(), mx=metaXP();
+  const FIL={todo:["Todos ("+CAMC.size+")",[...CAMC]],hab:["Habilidades",HABIL],let:["Letras",LETRAS]};
+  const f=FIL[camArea]?camArea:"todo", ids=FIL[f][1].filter(c=>C[c]);
+  return `<section class="card"><div class="row"><div class="grow"><h2>Camino tipo Duolingo</h2><p class="muted small">Habilidades y letras, de lo más fácil a lo más difícil · hoy ${Math.min(xh,mx)}/${mx} XP. Matemática y ciencias entran cuando tengan más preguntas.</p></div></div>
+  <div class="cam-filtros"><div class="seg" role="group" aria-label="Filtrar cursos del camino">${Object.entries(FIL).map(([k,[n]])=>`<button data-act="cam-area" data-v="${k}" class="${f===k?"on":""}" aria-pressed="${f===k}">${n}</button>`).join("")}</div></div>
+  <div class="cam-list">${ids.map(c=>{const st=camEstado(c), k=st.total?st.hechas/st.total:0;
+    return `<a href="#p-${c}">${icoC(c)}<span class="grow"><b>${esc(C[c].n)}${st.grietas?`<span class="cam-gbadge">${st.grietas} ${plural(st.grietas,"grieta")}</span>`:""}</b><small>${st.act?"Sigue: "+esc(st.act.n):"Completo"}</small></span><span class="small cam-cc">${IC.corona} ${st.hechas}/${st.total}</span><span class="cam-mini" aria-hidden="true"><i style="width:${Math.round(k*100)}%"></i></span></a>`}).join("")}</div></section>`}
 let lastKey="";
 function view(){const h=(location.hash||"#inicio").slice(1); if(h==="repaso") return "tarjetas"; if(h==="ruta") return "cursos";
   if(h.startsWith("c-")&&C[h.slice(2)]) return h; if(h.startsWith("p-")&&CAMC.has(h.slice(2))&&C[h.slice(2)]) return h; if(h.startsWith("f-")&&FT[h.slice(2)]) return h; if(h.startsWith("u-")&&UN[h.slice(2)]) return h; if((h.startsWith("m-")||h.startsWith("t-"))&&UC[h.slice(2)]) return h; if(h==="biblioteca"||h==="historial"||h==="ajustes"||h==="errores"||h==="miruta") return h; return VISTAS.some(v=>v[0]===h)?h:"inicio"}
@@ -5063,6 +5239,10 @@ function draw(){const app=$("#app"), nav=$("#nav"), side=$("#side"); const enSes
   else {nav.style.display=""; side.style.display=""; const v=view(); key=v+(v.startsWith("f-")&&fz?"|"+fz.b+"|"+fz.paso:""); navs(v.startsWith("c-")||v.startsWith("p-")||v.startsWith("f-")||v.startsWith("u-")||v.startsWith("m-")||v.startsWith("t-")||v==="biblioteca"?"cursos":v==="historial"?"progreso":v==="errores"?"tarjetas":v==="miruta"?"inicio":v);
     app.innerHTML=v.startsWith("p-")?vCamino(v.slice(2)):v.startsWith("f-")?vFicha(v.slice(2)):v.startsWith("u-")?vUnidad(v.slice(2)):v.startsWith("m-")?vMapa(v.slice(2)):v.startsWith("t-")?vTeoria(v.slice(2)):v==="biblioteca"?vBiblio():v==="historial"?vHistorial():v==="ajustes"?vAjustes():v==="errores"?vErrores():v==="miruta"?vMiRuta():v.startsWith("c-")?vCurso(v.slice(2)):{inicio:vInicio,tarjetas:vTarjetas,cursos:vCursos,progreso:vProgreso,banco:vBanco}[v]()}
   document.body.classList.toggle("enficha",!enSes&&String(key).startsWith("f-"));
+  if(ses&&!ses.fin&&!dg&&!fl){const qk=ses.cola[0]+":"+ses.hechas, fk=qk+(ses.done?":d":"");
+    const anim=c=>{app.classList.remove(c); void app.offsetWidth; app.classList.add(c); clearTimeout(app["_"+c]); app["_"+c]=setTimeout(()=>app.classList.remove(c),650)};
+    if(ses.qv!==qk){ses.qv=qk; anim("q-in")} if(ses.done&&ses.fv!==fk){ses.fv=fk; anim("fb-in")}
+    const pb=$(".lesson-top .prog>i"); if(pb){const w=pb.style.width; if(ses.pw&&ses.pw!==w&&!QUIETO){pb.style.transition="none"; pb.style.width=ses.pw; void pb.offsetWidth; pb.style.transition=""; pb.style.width=w} ses.pw=w}}
   const nueva=key!==lastKey; app.classList.toggle("enter",nueva&&key!=="ses"&&key!=="fl"); if(nueva) contar();
   if(nueva&&String(key).startsWith("p-")){const t=$("#cam-pop")||$(".cam-n.act"); if(t) setTimeout(()=>t.scrollIntoView({block:"center",behavior:QUIETO?"auto":"smooth"}),60)}
   lastKey=key}
@@ -5110,8 +5290,16 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-act]");
   if(a==="cfg-fecha"){const el=$("#cfg-fecha"); if(el&&/^\d{4}-\d{2}-\d{2}$/.test(el.value)){S.cfg.fecha=el.value; S.cfg.t=Date.now(); S.plan=null; save(); draw()} return}
   if(a.startsWith("fi-")||a==="ficha"){accionFicha(a,b); return}
   if(a==="cf"){ses.cf=b.dataset.v; draw(); return}
-  if(a==="er"){ses.er=ses.er===b.dataset.v?"":b.dataset.v; draw(); return}
+  if(a==="er"){const ni=document.getElementById("err-nota"); if(ni) ses.nota=ni.value; ses.er=ses.er===b.dataset.v?"":b.dataset.v; draw(); return}
   if(a==="repmin"){repMin=+b.dataset.m; draw(); return}
+  if(a==="cam-area"){camArea=b.dataset.v; draw(); return}
+  if(a==="cam-rep-all"){camRepararTodo(b.dataset.c); return}
+  if(a==="ver-alt"){if(ses){ses.verAlt=true; draw()} return}
+  if(a==="ciego-off"){S.cfg.ciego="no"; S.cfg.t=Date.now(); save(); if(ses){ses.verAlt=true} draw(); return}
+  if(a==="cfg-ciego"){S.cfg.ciego=b.dataset.v; S.cfg.t=Date.now(); save(); draw(); return}
+  if(a==="err-seg"){const ids=erroresSeguros().slice(0,10); if(ids.length) start("repaso",ids,"Falsas certezas"); return}
+  if(a==="err-notas"){const ids=notasIds().slice(0,10); if(ids.length) start("repaso",ids,"Mis reglas guardadas"); return}
+  if(a==="nota-del"){guardarNota(b.dataset.id,""); draw(); return}
   if(a==="cam-sel"){camSel=camSel===b.dataset.id?"":b.dataset.id; draw(); const t=$("#cam-pop"); if(t) t.scrollIntoView({block:"nearest",behavior:QUIETO?"auto":"smooth"}); return}
   if(a==="cam-ir"){camSel=b.dataset.id; return}
   if(a==="cam-go"){camStart(b.dataset.u,b.dataset.k); return}
@@ -5159,7 +5347,9 @@ document.addEventListener("keydown",ev=>{if(fl&&ev.target.closest&&ev.target.clo
     if(k.length===1&&("ABCDE".includes(k)||"12345".includes(k))){const o=S.diag.ord[id]["ABCDE12345".indexOf(k)%5]; if(o!==undefined){dg.sel=o; draw()}}
     else if(ev.key==="Enter"&&dg.sel!==undefined&&dg.sel!==null){ev.preventDefault(); diagSiguiente(1)}
     return}
-  if(!ses||ses.fin) return; const k=ev.key.toUpperCase();
+  if(!ses||ses.fin) return;
+  if(!ses.done&&usaCiego(Q[ses.cola[0]])&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault(); ses.verAlt=true; draw(); return}
+  const k=ev.key.toUpperCase();
   if(!ses.done&&k.length===1&&("ABCDE".includes(k)||"12345".includes(k))){const o=orden(ses.cola[0])["ABCDE12345".indexOf(k)%5]; if(o!==undefined){ses.sel=o; draw()}}
   else if(ev.key==="Enter"){ev.preventDefault(); if(ses.done) avanzar(); else if(ses.sel!==null) responder(ses.sel)}});
 window.addEventListener("hashchange",()=>{if(!ses&&!fl&&!dg){draw(); window.scrollTo(0,0)}});
