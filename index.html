@@ -955,6 +955,44 @@ details.cam-guia>summary svg{width:18px;height:18px}
 .cam-tiles{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 .cam-tiles .tile span{font-size:var(--fs-xs);line-height:1.25}
 @media (prefers-reduced-motion:reduce){#app.q-in>*,#app.fb-in .dock.res,#app.enter .cam-row,.cam-row.recien .cam-n,.cam-row.recien .cam-lb span,.combo-top{animation:none!important}}
+
+/* ---------- Inicio = camino (8 dic 2026) ---------- */
+.home-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.home-curso{display:flex;align-items:center;gap:10px;flex:1 1 200px;min-width:0;min-height:56px;padding:6px 12px 6px 6px;border-radius:var(--r-m);border:1px solid var(--line-2);background:var(--surface);color:var(--ink);text-align:left}
+.home-curso small{display:block;font-size:var(--fs-xs);color:var(--accent);font-weight:700}
+.home-curso b{display:block;font-family:var(--serif);font-size:var(--fs-lg);line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home-curso .grow{min-width:0}
+.home-chev{display:inline-flex;transform:rotate(90deg);color:var(--muted)}
+.home-curso[aria-expanded="true"] .home-chev{transform:rotate(-90deg)}
+.home-stats{display:flex;gap:6px;flex:none}
+.home-stats>span{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 10px;border-radius:var(--r-full);background:var(--surface);border:1px solid var(--line);font-weight:800;font-size:var(--fs-sm);font-variant-numeric:tabular-nums;position:relative;overflow:hidden}
+.home-stats svg{width:18px;height:18px}
+.home-xp i{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(var(--k))}
+@media (max-width:420px){.home-stats{width:100%;justify-content:space-between}.home-stats>span{flex:1;justify-content:center}}
+.home-sel{animation:popsub .25s var(--ease)}
+.home-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.home-c{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:88px;padding:10px 12px;border-radius:var(--r-s);border:1.5px solid var(--line-2);background:var(--surface-2);color:var(--ink);text-align:left;box-shadow:0 3px 0 rgba(var(--fg),.10)}
+.home-c:active{transform:translateY(3px);box-shadow:none}
+.home-c.on{border-color:var(--gold);background:rgba(var(--acc),.12)}
+.home-c b{font-size:var(--fs-sm);line-height:1.2}
+.home-c small{font-size:var(--fs-xs);color:var(--muted)}.home-c small svg{width:13px;height:13px;vertical-align:-2px;color:var(--gold)}
+.home-hola{margin:0}
+.hoy-toca{gap:10px;border-color:rgba(var(--acc),.35)}
+.hoy-toca>b{font-size:var(--fs-md);line-height:1.3}
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.plan-det>summary{cursor:pointer;list-style:none;min-height:44px;display:inline-flex;align-items:center;font-size:var(--fs-sm);font-weight:700;color:var(--accent)}
+.plan-det>summary::-webkit-details-marker{display:none}
+.plan-det[open]>summary{margin-bottom:6px}
+.plan-det .row{margin-top:8px}
+@media (min-width:900px){body.v-inicio .shell{max-width:720px}}
+.home-chev svg{width:20px;height:20px}
+.hoy-fila{display:flex;align-items:center;gap:12px}
+.hoy-fila .kicker{display:block;margin-bottom:2px}
+.hoy-fila b{font-size:var(--fs-sm);line-height:1.35}
+.hoy-fila .btn{flex:none}
+.hoy-toca{padding-top:14px;padding-bottom:6px;gap:4px}
+.cam-band h2.clamp2{font-size:var(--fs-md);line-height:1.3}
+html{overflow-x:clip}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -5232,7 +5270,7 @@ const I={
  sync:sv('<path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/>'),
  reloj:'<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#e6c66a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>'
 };
-const VISTAS=[["inicio","Inicio"],["tarjetas","Tarjetas"],["cursos","Cursos"],["progreso","Progreso"],["banco","Banco"]];
+const VISTAS=[["inicio","Inicio"],["tarjetas","Tarjetas"],["cursos","Cursos"],["progreso","Progreso"]];   // Banco se abre desde Progreso (8 dic)
 
 // ---- estado (misma clave de siempre: no se pierde el progreso). v2 agrega log, cfg y FSRS sin borrar nada.
 const BASE=()=>({xp:0,racha:0,dia:"",r:{},hechas:{},hist:[],dias:{},metaDia:20,log:[],cfg:{fecha:"",min:45,t:0},diags:[],diag:null,diagT:0,res:[],plan:null,borrado:0,fi:{},un:{},ruta:null,cam:{},xpd:{},notas:{},v:2});
@@ -5476,53 +5514,34 @@ function conteoEstados(){const c=[0,0,0,0,0]; Object.values(TM).forEach(t=>c[niv
 function minSel(){return `<div class="seg" role="group" aria-label="Minutos disponibles hoy">${[20,30,45,60,90,120].map(m=>`<button data-act="min" data-m="${m}" class="${(S.cfg.min||45)===m?"on":""}">${m} min</button>`).join("")}</div>`}
 
 // ---- vistas
-function vInicio(){const e=estimado(), pl=plan(), mins=minutosHoy(), dx=diasAlExamen(), meta=S.cfg.min||45;
-  const its=pl.it.map(x=>({...x,done:x.k==="nota"?false:hechoHoy(x)})), ix=its.findIndex(s=>s.act&&!s.done);
-  const sig=ix<0?null:its[ix];
-  const cta=ix<0?`<button class="btn wide" data-act="flash" data-deck="mezcla">Repasar una mezcla extra</button>`
-    :`<button class="btn wide" ${attrs(sig)}>${ix===0?"Empezar":"Seguir"}</button>`;
-  const falta=Math.max(0,META-e.pts);
-  const cont=(()=>{let best=null; Object.entries(S.fi||{}).forEach(([k,v])=>{if(v&&!v.ok&&v.p>0&&(!best||v.t>best.v.t)) best={k,v}}); if(!best) return "";
-    for(const f of Object.values(FT)){const i=f.bloques.findIndex(x=>x.key===best.k); if(i<0) continue; const bl=f.bloques[i];
-      if(sig&&sig.act==="ficha"&&sig.id===f.tid) return "";
-      return `<section class="card cont"><div class="row"><div class="grow"><div class="kicker">Continuar</div><b>${esc(bl.t)}</b><div class="muted small">${esc(f.n)} · paso ${Math.min(best.v.p+1,7)} de 7</div></div><button class="btn sm" data-act="ficha" data-id="${f.tid}" data-b="${i}">Seguir</button></div></section>`}
-    return ""})();
-  const cursos=DATA.cursos.map(c=>{const x=nivel(idsCurso(c.id)), p=x.nF?Math.round(x.hab*100):null, k=p===null?0:p/100;
-    return `<a class="cr" href="#p-${c.id}" title="${esc(c.n)}"><span class="cr-r lvl l${x.l}"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle class="f" cx="18" cy="18" r="15" stroke-dasharray="94.25" stroke-dashoffset="${(94.25*(1-k)).toFixed(1)}"/></svg><b>${p===null?"—":p}</b></span><span class="cr-n">${esc(c.n)}</span></a>`}).join("");
-  const ud=(S.diags||[]).slice(-1)[0];
-  const diag=diagEnCurso()?diagCard().replace(/class="btn( gold)?(?= |")/g,'class="btn ghost')
-    :`<section class="card cont"><div class="row"><div class="grow"><div class="kicker">Simulacro diagnóstico</div><span class="small muted">${ud?`Último: <b>${fmt(ptsD(ud))}</b> de ${fmt(MAXP)} (${esc(ud.f)})`:"90 preguntas como el examen, en 3 bloques de 1 hora"}</span></div><a class="btn sm" href="#progreso">Ver</a></div></section>`;
+let homeSel=false;
+function camCurso(){const c=S.cfg&&S.cfg.cc; return c&&CAMC.has(c)&&C[c]?c:(camUltimo()||HABIL.find(x=>C[x])||[...CAMC][0])}
+function vInicio(){const pl=plan(), its=pl.it.map(x=>({...x,done:x.k==="nota"?false:hechoHoy(x)})), ix=its.findIndex(s=>s.act&&!s.done), sig=ix<0?null:its[ix];
+  const cid=camCurso(), c=C[cid], st=camEstado(cid), xh=xpHoy(), mx=metaXP(), rch=rachaViva(), dx=diasAlExamen(), mins=minutosHoy(), meta=S.cfg.min||45;
+  const nAct=its.filter(s=>s.act).length, hechos=its.filter(s=>s.act&&s.done).length;
+  const lista=[...HABIL,...LETRAS].filter(x=>C[x]&&CAMC.has(x));
+  const selector=homeSel?`<div class="card home-sel" id="home-sel"><div class="row"><h2 class="grow">Elige tu camino</h2><button class="x" data-act="home-cursos" aria-label="Cerrar">${I.x}</button></div>
+    <div class="home-grid">${lista.map(x=>{const s=camEstado(x); return `<button class="home-c ${x===cid?"on":""}" data-act="home-c" data-c="${x}" aria-pressed="${x===cid}">${icoC(x)}<b>${esc(C[x].n)}</b><small>${IC.corona} ${s.hechas}/${s.total}${s.grietas?` · ${s.grietas} ${plural(s.grietas,"grieta")}`:""}</small></button>`}).join("")}</div>
+    <p class="small muted">Matemática y ciencias se practican desde <a href="#cursos">Cursos</a>; su camino llega cuando tengan más preguntas.</p></div>`:"";
+  const hoy=sig?`<section class="card hoy-toca"><div class="hoy-fila"><div class="grow"><span class="kicker">Hoy toca · ${hechos+1} de ${nAct} · ≈${minsItem(sig)} min</span><b class="clamp2">${esc(sig.t)}</b></div><button class="btn sm" ${attrs(sig)}>${!hechos?"Empezar":"Seguir"}</button></div>
+      ${planDet(its,ix,meta)}</section>`
+    :`<section class="card hoy-toca ok"><div class="row"><span class="cam-ok grow">${IC.check} Plan de hoy cumplido</span><span class="muted small">${mins} min</span></div><p class="small muted">Sigue el camino si te queda tiempo.</p>${planDet(its,ix,meta)}</section>`;
   return topbar()+`
-  <header class="hoy"><p class="muted small">${esc(fecha())} · ${dx>0?`faltan <b>${dx} ${plural(dx,"día")}</b> para el examen${S.cfg.fecha?"":" (fecha estimada)"}`:"día del examen"}</p>
-    <h1 class="hello">${saludo()}, ${esc(NOMBRE)}</h1></header>
-  <div class="ini">
-  <div class="ini-a">
-    <section class="card wine next" aria-labelledby="sig-t">
-      <div class="row"><span class="kicker grow">${ix<0?"Plan de hoy cumplido":"Tu siguiente paso"}</span>${sig?`<span class="muted small">≈${minsItem(sig)} min</span>`:""}</div>
-      ${sig?`<h2 id="sig-t">${esc(sig.t)}</h2><p class="small" style="color:var(--ink-2)">${esc(sig.s)}</p>`:`<h2 id="sig-t">Hiciste todo lo de hoy</h2><p class="small" style="color:var(--ink-2)">Si te queda tiempo, una mezcla de tarjetas refuerza lo que ya viste.</p>`}
-      ${cta}
-    </section>
-    ${camBarInicio()}
-    ${cont}
-    <section class="card">
-      <div class="row"><h2 class="grow">Plan de hoy</h2><span class="muted small">${mins} de ${meta} min</span></div>
-      <div class="track thin" role="img" aria-label="${mins} de ${meta} minutos estudiados hoy"><div class="fill" style="width:${Math.min(100,mins/meta*100)}%"></div></div>
-      <ol class="steps">${its.map((s,i)=>s.k==="nota"?`<li class="step"><span class="ck">!</span><div class="grow"><b>${esc(s.t)}</b><small>${esc(s.s)}</small></div></li>`:`<li class="step ${s.done?"done":i===ix?"now":""}"><span class="ck">${s.done?"✓":i+1}</span><div class="grow"><b class="clamp1" title="${esc(s.t)}">${esc(s.t)}</b></div>${s.done||i===ix?"":`<button class="go" ${attrs(s)} aria-label="Ir a: ${esc(s.t)}">${I.chev}</button>`}</li>`).join("")}</ol>
-      <details class="minsel"><summary>${meta} min para hoy · cambiar</summary>${minSel()}</details>
-      <button class="btn ghost sm" data-act="replan">Reorganizar el plan</button>
-    </section>
+  <div class="home-top">
+    <button class="home-curso" data-act="home-cursos" aria-expanded="${homeSel}" aria-label="Cambiar de camino: ahora ${esc(c.n)}">${icoC(cid)}<span class="grow"><small>Tu camino</small><b>${esc(c.n)}</b></span><span class="home-chev" aria-hidden="true">${I.chev}</span></button>
+    <div class="home-stats">
+      <span title="Racha" aria-label="${rch} ${plural(rch,"día","días")} de racha"><span class="cam-f">${IC.fuego}</span>${rch}</span>
+      <span class="home-xp" title="XP de hoy" aria-label="${xh} de ${mx} XP hoy"><span class="cam-r">${IC.rayo}</span>${Math.min(xh,mx)}/${mx}<i style="--k:${Math.min(1,xh/mx)}"></i></span>
+      <span title="Coronas" aria-label="${st.hechas} coronas en ${esc(c.n)}"><span class="cam-c">${IC.corona}</span>${st.hechas}</span>
+    </div>
   </div>
-  <div class="ini-b">
-    ${rutaCardInicio()}
-    <section class="card"><div class="row"><h2 class="grow">Puntaje estimado</h2><a class="small" href="#progreso">Ver progreso</a></div>
-      ${scoreBand()}
-      <p class="small muted">${e.ok?(falta?`Te faltan <b>${fmt(falta)} puntos</b>: unas ${Math.ceil(falta/20)} correctas más. Cuenta solo tus primeros intentos; repetir preguntas no lo sube.`:"Estás sobre la meta con lo que mediste. Confírmalo con un simulacro diagnóstico."):(e.cub?`Datos de ${e.cub} de 90 preguntas; con 30 aparece.`:"Aparece al responder preguntas nuevas de 3 cursos.")}</p>
-    </section>
-    ${diag}
-  </div>
-  </div>
-  <section class="card"><div class="row"><h2 class="grow">Camino por curso</h2><a class="small" href="#cursos">Ver todos</a></div>
-    <div class="cursos-row" aria-label="Acierto en preguntas nuevas por curso">${cursos}</div></section>`}
+  ${selector}
+  ${hoy}
+  ${camCuerpo(cid)}`}
+function planDet(its,ix,meta){return `<details class="plan-det"><summary>Ver el plan de hoy (${Math.min(minutosHoy(),meta)} de ${meta} min)</summary>
+  <ol class="steps">${its.map((s,i)=>s.k==="nota"?`<li class="step"><span class="ck">!</span><div class="grow"><b>${esc(s.t)}</b><small>${esc(s.s)}</small></div></li>`:`<li class="step ${s.done?"done":i===ix?"now":""}"><span class="ck">${s.done?"✓":i+1}</span><div class="grow"><b class="clamp1" title="${esc(s.t)}">${esc(s.t)}</b></div>${s.done?"":`<button class="go" ${attrs(s)} aria-label="Ir a: ${esc(s.t)}">${I.chev}</button>`}</li>`).join("")}</ol>
+  <details class="minsel"><summary>${meta} min para hoy · cambiar</summary>${minSel()}</details>
+  <div class="row"><button class="btn ghost sm" data-act="replan">Reorganizar el plan</button><a class="btn ghost sm" href="#progreso">Puntaje y simulacros</a></div></details>`}
 function attrs(s){return s.act==="rdx"?`data-act="rdx" data-id="${s.id}"`:s.act==="ficha"?`data-act="ficha" data-id="${s.id}"`:s.act==="temaq"?`data-act="temaq" data-id="${s.id}"`:s.act==="flash"?`data-act="flash" data-deck="${s.deck}"`:s.act==="dg-go"?`data-act="dg-go" data-b="${s.b}"`:`data-act="${s.act}"`}
 
 let repMin=5;
@@ -5574,7 +5593,6 @@ function vCursos(){let h=head("Cursos","Tus 18 cursos",`<p class="muted" style="
   const pr=prioridades(3);
   h+=`<section class="card wine"><h2>Lo que más vale estudiar ahora</h2><p class="small" style="color:var(--ink-2)">Preguntas que vienen por examen × lo que te falta dominar.</p><div class="tlist">${pr.map(o=>{const u=(UC[o.t.c]||[]).find(v=>o.t.ids.some(i=>v.ids.includes(i))), x=nivel(o.t.ids);
       return `<a href="${u?"#u-"+u.id:"#c-"+o.t.c}"><span><small>${esc(C[o.t.c].n)}</small><b>${esc(o.t.n)}</b><small>Vino en ${o.t.veces} de ${NEX} exámenes · ${o.t.ids.length} preguntas</small></span><span class="lvl l${x.l}">${NIVELES[x.l]}</span>${I.chev}</a>`}).join("")}</div></section>
-  ${caminoLetras()}
   <div class="crslist">`;
   DATA.cursos.forEach(c=>{const ids=idsCurso(c.id), x=nivel(ids), u=sigUnidad(c.id), lista=UC[c.id]||[], listas=lista.filter(v=>estU(v).ok).length;
     if(c.g!==g){g=c.g; h+=`<div class="group-label">${esc(g)}</div>`}
@@ -5632,6 +5650,7 @@ function vProgreso(){let g="";const e=estimado(), sem=semanas(), errs={}; S.log.
   <section class="card"><h2>Últimas sesiones</h2>${S.hist.length?S.hist.slice(-8).reverse().map(x=>`<div class="crow"><span class="n">${esc(x.t)} <small>· ${x.d}</small></span><div class="bar"><i class="hi" style="width:${Math.round(x.ok/Math.max(1,x.n)*100)}%"></i></div><span class="pct">${x.ok}/${x.n}</span></div>`).join(""):`<p class="muted">Todavía no hay sesiones. Empieza por tu plan de hoy en Inicio.</p>`}</section>
   <section class="card"><div class="row"><div class="grow"><h2>Mi ruta</h2><p class="muted small">Rampa de hábito, mapa de partida y fases hasta el examen.</p></div><a class="btn ghost sm" href="#miruta">Abrir</a></div></section>
   <section class="card"><div class="row"><div class="grow"><h2>Ajustes</h2><p class="muted small">Fecha del examen, minutos por día, actitudinales, apariencia, sincronización y respaldo.</p></div><a class="btn ghost sm" href="#ajustes">Abrir</a></div></section>`;
+  h+=`<section class="card"><div class="row"><div class="grow"><h2>Exámenes cargados</h2><p class="muted small">Qué exámenes y bancos tiene la app y de dónde salen sus claves.</p></div><a class="btn ghost sm" href="#banco">Ver banco</a></div></section>`;
   return h}
 
 function vAjustes(){const tp=temaPref(), cm=ciegoModo();
@@ -6657,7 +6676,7 @@ const LETRAS=["len","lit","psi","civ","hpe","hun","gfa","eco","fil"];
 const HABIL=["hv","hlm"];   // matemática y ciencias entran cuando tengan preguntas generadas (hoy casi todas sus unidades tienen menos de 4)
 const CAMC=new Set([...HABIL,...LETRAS]);
 const CAM_N=8, CAM_CALC_N=6, LEY_N=10, LEY_CALC_N=6, LEY_SEG=90, LEY_CALC_SEG=120, SAL_N=6, COF_N=10, COF_CALC_N=6;
-let camSel="", camT=null, camArea="todo", camRecien="";
+let camSel="", camT=null, camArea="todo", camRecien="", camDesde="";
 const fmtSeg=s=>s>=60?Math.floor(s/60)+" min"+(s%60?" "+s%60+" s":""):s+" s";
 const camE=k=>(S.cam||{})[k]||null;
 const camLim=cid=>CALC.has(cid)?CAM_CALC_N:CAM_N;
@@ -6710,23 +6729,23 @@ function camLeccion(u,c){const pool=poolU(u), calc=CALC.has(u.c), lim=camLim(u.c
     const kMix=Math.min(2,prio.length,Math.max(1,base.length-3)), eleg=prio.slice(0,kMix);
     if(eleg.length){const rec=base.slice(0,Math.max(3,lim-eleg.length)); eleg.forEach(id=>{rec.push(id); mix.add(id)}); return {ids:rec,mix}}}
   return {ids:base,mix}}
-function camStart(uid,k){const u=UN[uid]; if(!u) return; const c=coronas(u).find(x=>x.k===k); if(!c) return; camSel=uid;
+function camStart(uid,k){const u=UN[uid]; if(!u) return; camDesde=view(); const c=coronas(u).find(x=>x.k===k); if(!c) return; camSel=uid;
   if(k==="lec"){if(u.fic) abrirFicha(u.fic.tid,u.fic.b>=0?u.fic.b:undefined); return}
   const {ids,mix}=camLeccion(u,c); if(!ids.length) return; const ley=k==="ley";
   start(ley?"prueba":"leccion",ids,C[u.c].n+" · "+u.n+" · "+c.n); ses.cam={cid:u.c,uid,k,n:c.n};
   if(mix.size) ses.mix=mix;
   if(ley){ses.lim=ids.length*leySegC(u.c)*1e3; ses.used=0; relojCam()} draw()}
-function camSalto(uid){const u=UN[uid], pool=poolU(u); if(pool.length<4) return;
+function camSalto(uid){camDesde=view(); const u=UN[uid], pool=poolU(u); if(pool.length<4) return;
   const dif=shuffle(pool.filter(id=>(DIF[id]||2)>=2)), facil=shuffle(pool.filter(id=>(DIF[id]||2)<2));
   start("prueba",shuffle([...dif,...facil].slice(0,Math.min(SAL_N,pool.length))),"Prueba de salto · "+u.n); ses.cam={cid:u.c,uid,k:"salto",n:"Prueba de salto"}; draw()}
-function camCofre(cid,i){const sec=secciones(cid)[i]; if(!sec) return; const pool=[...new Set(sec.flatMap(poolU))]; if(!pool.length) return;
+function camCofre(cid,i){camDesde=view(); const sec=secciones(cid)[i]; if(!sec) return; const pool=[...new Set(sec.flatMap(poolU))]; if(!pool.length) return;
   const n=CALC.has(cid)?COF_CALC_N:COF_N;
   start("prueba",shuffle(pool).slice(0,Math.min(n,pool.length)),C[cid].n+" · Cofre de la sección "+(i+1));
   ses.cam={cid,k:"cofre",sec:i,n:"Cofre"}; ses.ojo=true; camSel="cf"+i; draw()}
-function camRepaso(uid){const u=UN[uid], e=estCam(u), lim=CALC.has(u.c)?6:10, ids=shuffle(e.venc).slice(0,lim); if(!ids.length) return;
+function camRepaso(uid){camDesde=view(); const u=UN[uid], e=estCam(u), lim=CALC.has(u.c)?6:10, ids=shuffle(e.venc).slice(0,lim); if(!ids.length) return;
   const h=CALC.has(u.c)?hermanas(ids):{out:ids,proxy:{}};
   start("repaso",h.out,"Repaso · "+u.n,null,h.proxy); ses.cam={cid:u.c,uid,k:"rep",n:"Repaso"}; draw()}
-function camRepararTodo(cid){const st=camEstado(cid), lim=CALC.has(cid)?6:10;
+function camRepararTodo(cid){camDesde=view(); const st=camEstado(cid), lim=CALC.has(cid)?6:10;
   const venc=[...new Set(st.l.filter(u=>st.ab.has(u.id)&&st.es[u.id].grieta).flatMap(u=>st.es[u.id].venc))];
   const ids=shuffle(venc).slice(0,lim); if(!ids.length) return;
   const h=CALC.has(cid)?hermanas(ids):{out:ids,proxy:{}};
@@ -6807,16 +6826,18 @@ function nodoCofre(cid,st,i,sec,pos){const k="cf:"+cid+":"+i, ok=!!(camE(k)||{})
       <div class="row"><button class="btn ${listo||ok?"":"ghost"}" data-act="cam-cofre" data-c="${cid}" data-i="${i}">${ok?"Repetir":listo?"Abrir el cofre":"Intentar igual"}</button></div></div>`:""}`}
 function camGuia(sec){return `<details class="cam-guia"><summary>${IC.libro} Guía rápida de esta sección</summary><div class="cam-guia-body">${sec.map(u=>{const bs=bloquesU(u), claves=bs.flatMap(o=>o.b.claves).slice(0,2);
   return `<div class="cam-guia-u"><b>${esc(u.n)}</b><small>${esc(u.sub)}</small>${claves.length?`<ul class="cam-guia-k">${claves.map(k=>`<li><b>${esc(k[0])}:</b> ${esc(k[1])}</li>`).join("")}</ul>`:""}</div>`}).join("")}</div></details>`}
-function vCamino(cid){setTimeout(()=>{camRecien=""},0);const c=C[cid], st=camEstado(cid), xh=xpHoy(), mx=metaXP(), rch=rachaViva(), calc=CALC.has(cid); let pos=0;
+function vCamino(cid){if(S.cfg.cc!==cid){S.cfg.cc=cid; S.cfg.t=Date.now(); save()}const c=C[cid], st=camEstado(cid), xh=xpHoy(), mx=metaXP(), rch=rachaViva(), calc=CALC.has(cid); let pos=0;
   let h=topbar()+`<a class="back" href="#c-${cid}">${I.back}${esc(c.n)}</a>
   <div class="cam-top"><div class="chead">${icoC(cid,true)}<div><div class="kicker">Camino · ${esc(c.g)}</div><h1>${esc(c.n)}</h1><p class="muted small">${st.l.length} unidades · ${st.hechas} de ${st.total} coronas${calc?" · Cuaderno primero":""}</p></div></div>
     <div class="cam-stats"><span class="chip" aria-label="Racha de ${rch} ${plural(rch,"día","días")}"><span class="cam-f">${IC.fuego}</span>${rch}</span>
       <span class="chip cam-xp" aria-label="${xh} de ${mx} XP hoy"><span class="cam-r">${IC.rayo}</span>${Math.min(xh,mx)}/${mx}<i style="--k:${Math.min(1,xh/mx)}"></i></span>
       <span class="chip" aria-label="${st.hechas} coronas"><span class="cam-c">${IC.corona}</span>${st.hechas}</span></div></div>
-  ${cvista(cid,"p")}
-  ${st.grietas?`<div class="cam-repbar"><span class="cam-c">${IC.grieta}</span><div class="grow"><b>${st.grietas} ${plural(st.grietas,"unidad","unidades")} para reparar</b><span>Repasa antes de seguir avanzando para no perder lo ganado.</span></div><button class="btn sm gold" data-act="cam-rep-all" data-c="${cid}">Reparar ahora</button></div>`:""}`;
+  ${cvista(cid,"p")}`;
+  return h+camCuerpo(cid)}
+function camCuerpo(cid){setTimeout(()=>{camRecien=""},0); const st=camEstado(cid), xh=xpHoy(), mx=metaXP(), calc=CALC.has(cid); let pos=0;
+  let h=`  ${st.grietas?`<div class="cam-repbar"><span class="cam-c">${IC.grieta}</span><div class="grow"><b>${st.grietas} ${plural(st.grietas,"unidad","unidades")} para reparar</b><span>Repasa antes de seguir avanzando para no perder lo ganado.</span></div><button class="btn sm gold" data-act="cam-rep-all" data-c="${cid}">Reparar ahora</button></div>`:""}`;
   st.secs.forEach((sec,i)=>{const hs=sec.reduce((a,u)=>a+st.es[u.id].hechas,0), ts=sec.reduce((a,u)=>a+st.es[u.id].total,0), pct=ts?Math.round(hs/ts*100):0;
-    h+=`<section class="cam-sec"><div class="cam-band ${calc?"sec-calc":""}"><div class="row"><div class="grow"><div class="kicker">Sección ${i+1} de ${st.secs.length}</div><h2>${esc(sec[0].n)}${sec.length>1?` <span class="muted">→ ${esc(sec[sec.length-1].n)}</span>`:""}</h2></div><span class="small muted">${hs}/${ts} ${IC.corona}</span></div>
+    h+=`<section class="cam-sec"><div class="cam-band ${calc?"sec-calc":""}"><div class="row"><div class="grow"><div class="kicker">Sección ${i+1} de ${st.secs.length} · ${hs}/${ts} coronas</div><h2 class="clamp2">${sec.map(u=>esc(u.n)).join(" · ")}</h2></div></div>
       <div class="cam-band-p" aria-hidden="true"><i style="width:${pct}%"></i></div>${camGuia(sec)}</div>
       <div class="cam-path">${sec.map(u=>nodoCam(u,st,pos++)).join("")}${nodoCofre(cid,st,i,sec,pos++)}</div></section>`});
   if(!st.l.length) h+=`<section class="card"><p class="small muted">Este curso todavía no tiene unidades con preguntas.</p></section>`;
@@ -6853,7 +6874,7 @@ function caminoLetras(){const xh=xpHoy(), mx=metaXP();
     return `<a href="#p-${c}">${icoC(c)}<span class="grow"><b>${esc(C[c].n)}${st.grietas?`<span class="cam-gbadge">${st.grietas} ${plural(st.grietas,"grieta")}</span>`:""}</b><small>${st.act?"Sigue: "+esc(st.act.n):"Completo"}</small></span><span class="small cam-cc">${IC.corona} ${st.hechas}/${st.total}</span><span class="cam-mini" aria-hidden="true"><i style="width:${Math.round(k*100)}%"></i></span></a>`}).join("")}</div></section>`}
 let lastKey="";
 function view(){const h=(location.hash||"#inicio").slice(1); if(h==="repaso") return "tarjetas"; if(h==="ruta") return "cursos";
-  if(h.startsWith("c-")&&C[h.slice(2)]) return h; if(h.startsWith("p-")&&CAMC.has(h.slice(2))&&C[h.slice(2)]) return h; if(h.startsWith("f-")&&FT[h.slice(2)]) return h; if(h.startsWith("u-")&&UN[h.slice(2)]) return h; if((h.startsWith("m-")||h.startsWith("t-"))&&UC[h.slice(2)]) return h; if(h==="biblioteca"||h==="historial"||h==="ajustes"||h==="errores"||h==="miruta") return h; return VISTAS.some(v=>v[0]===h)?h:"inicio"}
+  if(h.startsWith("c-")&&C[h.slice(2)]) return h; if(h.startsWith("p-")&&CAMC.has(h.slice(2))&&C[h.slice(2)]) return h; if(h.startsWith("f-")&&FT[h.slice(2)]) return h; if(h.startsWith("u-")&&UN[h.slice(2)]) return h; if((h.startsWith("m-")||h.startsWith("t-"))&&UC[h.slice(2)]) return h; if(h==="biblioteca"||h==="historial"||h==="ajustes"||h==="errores"||h==="miruta"||h==="banco") return h; return VISTAS.some(v=>v[0]===h)?h:"inicio"}
 function navs(v){const pend=pendientes().length, e=estimado();
   $("#side").innerHTML=`<a class="brand" href="#inicio"><img src="${ESCUDO}" alt="Ruta 1250"><div><b>Ruta 1250</b><span>Área C · Computación</span></div></a>
   <nav>${VISTAS.map(([k,t])=>`<a href="#${k}" class="${k===v?"on":""}">${I[k]}${k==="tarjetas"?"Repasos":t}${k==="tarjetas"&&pend?`<span class="badge">${pend}</span>`:""}</a>`).join("")}<a href="#ajustes" class="${v==="ajustes"?"on":""}">${I.ajustes}Ajustes</a></nav>
@@ -6867,7 +6888,7 @@ function draw(){const app=$("#app"), nav=$("#nav"), side=$("#side"); const enSes
     if(dg){key=dg.res?"dgfin":dg.fin?"dgentre":"dg"; app.innerHTML=dg.res?vDiagFin():dg.fin?vDiagEntre():vDiag()}
     else if(ses){key=ses.fin?"fin":"ses"; app.innerHTML=ses.fin?vFin():vSesion()}
     else {key=fl.fin?"ffin":"fl"; app.innerHTML=fl.fin?vFlashFin():vFlash(); fl.anim=false}}
-  else {nav.style.display=""; side.style.display=""; const v=view(); key=v+(v.startsWith("f-")&&fz?"|"+fz.b+"|"+fz.paso:""); navs(v.startsWith("c-")||v.startsWith("p-")||v.startsWith("f-")||v.startsWith("u-")||v.startsWith("m-")||v.startsWith("t-")||v==="biblioteca"?"cursos":v==="historial"?"progreso":v==="errores"?"tarjetas":v==="miruta"?"inicio":v);
+  else {nav.style.display=""; side.style.display=""; const v=view(); key=v+(v.startsWith("f-")&&fz?"|"+fz.b+"|"+fz.paso:""); navs(v.startsWith("c-")||v.startsWith("p-")||v.startsWith("f-")||v.startsWith("u-")||v.startsWith("m-")||v.startsWith("t-")||v==="biblioteca"?"cursos":v==="historial"||v==="banco"?"progreso":v==="errores"?"tarjetas":v==="miruta"?"inicio":v);
     app.innerHTML=v.startsWith("p-")?vCamino(v.slice(2)):v.startsWith("f-")?vFicha(v.slice(2)):v.startsWith("u-")?vUnidad(v.slice(2)):v.startsWith("m-")?vMapa(v.slice(2)):v.startsWith("t-")?vTeoria(v.slice(2)):v==="biblioteca"?vBiblio():v==="historial"?vHistorial():v==="ajustes"?vAjustes():v==="errores"?vErrores():v==="miruta"?vMiRuta():v.startsWith("c-")?vCurso(v.slice(2)):{inicio:vInicio,tarjetas:vTarjetas,cursos:vCursos,progreso:vProgreso,banco:vBanco}[v]()}
   document.body.classList.toggle("enficha",!enSes&&String(key).startsWith("f-"));
   if(ses&&!ses.fin&&!dg&&!fl){const qk=ses.cola[0]+":"+ses.hechas, fk=qk+(ses.done?":d":"");
@@ -6875,7 +6896,7 @@ function draw(){const app=$("#app"), nav=$("#nav"), side=$("#side"); const enSes
     if(ses.qv!==qk){ses.qv=qk; anim("q-in")} if(ses.done&&ses.fv!==fk){ses.fv=fk; anim("fb-in")}
     const pb=$(".lesson-top .prog>i"); if(pb){const w=pb.style.width; if(ses.pw&&ses.pw!==w&&!QUIETO){pb.style.transition="none"; pb.style.width=ses.pw; void pb.offsetWidth; pb.style.transition=""; pb.style.width=w} ses.pw=w}}
   const nueva=key!==lastKey; app.classList.toggle("enter",nueva&&key!=="ses"&&key!=="fl"); if(nueva) contar();
-  if(nueva&&String(key).startsWith("p-")){const t=$("#cam-pop")||$(".cam-n.act"); if(t) setTimeout(()=>t.scrollIntoView({block:"center",behavior:QUIETO?"auto":"smooth"}),60)}
+  if(nueva&&(String(key).startsWith("p-")||(key==="inicio"&&$(".cam-row.recien")))){const t=$("#cam-pop")||$(".cam-row.recien")||$(".cam-n.act"); if(t) setTimeout(()=>t.scrollIntoView({block:"center",behavior:QUIETO?"auto":"smooth"}),60)}
   lastKey=key}
 function salir(){if(dg){guardarTiempo(); clearInterval(reloj); dg=null; cpMsg=""}
   if(ses&&!ses.fin) cerrarIntento(); ses=null; fl=null; draw(); window.scrollTo(0,0)}
@@ -6923,6 +6944,8 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-act]");
   if(a==="cf"){ses.cf=b.dataset.v; draw(); return}
   if(a==="er"){const ni=document.getElementById("err-nota"); if(ni) ses.nota=ni.value; ses.er=ses.er===b.dataset.v?"":b.dataset.v; draw(); return}
   if(a==="repmin"){repMin=+b.dataset.m; draw(); return}
+  if(a==="home-cursos"){homeSel=!homeSel; draw(); if(homeSel){const s=$("#home-sel"); if(s) s.scrollIntoView({block:"nearest",behavior:QUIETO?"auto":"smooth"})} return}
+  if(a==="home-c"){S.cfg.cc=b.dataset.c; S.cfg.t=Date.now(); save(); homeSel=false; camSel=""; draw(); return}
   if(a==="cam-area"){camArea=b.dataset.v; draw(); return}
   if(a==="cam-rep-all"){camRepararTodo(b.dataset.c); return}
   if(a==="ver-alt"){if(ses){ses.verAlt=true; draw()} return}
@@ -6938,7 +6961,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-act]");
   if(a==="cam-abrir"){camMarca(b.dataset.u,{s:1}); draw(); return}
   if(a==="cam-rep"){camRepaso(b.dataset.u); return}
   if(a==="cam-cofre"){camCofre(b.dataset.c,+b.dataset.i); return}
-  if(a==="cam-fin"){const c=b.dataset.c; ses=null; fl=null; clearInterval(camT); if(location.hash!=="#p-"+c) location.hash="#p-"+c; else {lastKey=""; draw()} return}
+  if(a==="cam-fin"){const c=b.dataset.c, dest=camDesde==="inicio"?"#inicio":"#p-"+c; ses=null; fl=null; clearInterval(camT); if(location.hash!==dest&&!(dest==="#inicio"&&!location.hash)) location.hash=dest; else {lastKey=""; draw()} return}
   if(a==="cfil"){cfil=b.dataset.v; draw(); return}
   if(a==="mvista"){mvista[b.dataset.id]=b.dataset.v==="ruta"?"ruta":"dep"; draw(); return}
   if(a==="modo"){S.cfg.modo=b.dataset.v==="explorar"?"explorar":"ruta"; S.cfg.t=Date.now(); save(); draw(); return}
