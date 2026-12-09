@@ -10,8 +10,9 @@ const SRC = __dirname;
 const RAIZ = path.join(SRC, "..");
 const leer = f => fs.readFileSync(path.join(SRC, f), "utf8");
 
-// Mismo orden que siempre: data, banco, escudo, figuras, temas y al final el banco Puro DECO.
-const PARTES = ["data.js", "banco.js", "escudo.js", "figuras.js", "temas.js", "deco/banco-deco.js"];
+// Mismo orden que siempre: data, banco, escudo, figuras, temas, el banco Puro DECO y al final la matemática generada.
+const PARTES = ["data.js", "banco.js", "escudo.js", "figuras.js", "temas.js", "deco/banco-deco.js",
+  "gen/base.js", "gen/ari.js", "gen/alg.js", "gen/geo.js", "gen/tri.js", "gen/armar.js"];   // gen/: matemática generada (9 dic)
 const tpl = leer("template.html");
 if (!tpl.includes("/*DATA*/")) throw new Error("template.html no tiene la marca /*DATA*/");
 const html = tpl.replace("/*DATA*/", () => PARTES.map(leer).join("\n"));

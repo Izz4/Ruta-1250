@@ -3678,7 +3678,7 @@ const TC={}, TM={};
 DECOS.forEach(p=>{const tm=(TC[p.c]||[]).find(t=>t.n===p.tn); if(tm){tm.ids.push(p.id); p.tm=tm.id; Q[p.id]=p}});
 const idsCurso=cid=>DATA.preguntas.filter(p=>p.c===cid).map(p=>p.id);
 const idsDeco=cid=>DECOS.filter(p=>p.c===cid&&Q[p.id]).map(p=>p.id);
-const idsCursoT=cid=>idsCurso(cid).concat(idsDeco(cid));
+const idsCursoT=cid=>idsCurso(cid).concat(idsDeco(cid),typeof idsGen==="function"?idsGen(cid):[]);
 
 // ---- reserva: preguntas que solo salen en el simulacro diagnóstico, para que siempre mida con preguntas nunca vistas.
 // Dos simulacros completos (2 × preguntas del curso en el examen). Orden fijo por hash para que sea igual en todos los dispositivos.
@@ -3888,10 +3888,10 @@ function camCurso(){const c=S.cfg&&S.cfg.cc; return c&&CAMC.has(c)&&C[c]?c:(camU
 function vInicio(){const pl=plan(), its=pl.it.map(x=>({...x,done:x.k==="nota"?false:hechoHoy(x)})), ix=its.findIndex(s=>s.act&&!s.done), sig=ix<0?null:its[ix];
   const cid=camCurso(), c=C[cid], st=camEstado(cid), xh=xpHoy(), mx=metaXP(), rch=rachaViva(), dx=diasAlExamen(), mins=minutosHoy(), meta=S.cfg.min||45;
   const nAct=its.filter(s=>s.act).length, hechos=its.filter(s=>s.act&&s.done).length;
-  const lista=[...HABIL,...LETRAS].filter(x=>C[x]&&CAMC.has(x));
+  const lista=[...HABIL,...MATE,...LETRAS].filter(x=>C[x]&&CAMC.has(x));
   const selector=homeSel?`<div class="card home-sel" id="home-sel"><div class="row"><h2 class="grow">Elige tu camino</h2><button class="x" data-act="home-cursos" aria-label="Cerrar">${I.x}</button></div>
     <div class="home-grid">${lista.map(x=>{const s=camEstado(x); return `<button class="home-c ${x===cid?"on":""}" data-act="home-c" data-c="${x}" aria-pressed="${x===cid}">${icoC(x)}<b>${esc(C[x].n)}</b><small>${IC.corona} ${s.hechas}/${s.total}${s.grietas?` · ${s.grietas} ${plural(s.grietas,"grieta")}`:""}</small></button>`}).join("")}</div>
-    <p class="small muted">Matemática y ciencias se practican desde <a href="#cursos">Cursos</a>; su camino llega cuando tengan más preguntas.</p></div>`:"";
+    <p class="small muted">Física, Química y Biología se practican desde <a href="#cursos">Cursos</a>; su camino llega cuando tengan más preguntas.</p></div>`:"";
   const hoy=sig?`<section class="card hoy-toca"><div class="hoy-fila"><div class="grow"><span class="kicker">Hoy toca · ${hechos+1} de ${nAct} · ≈${minsItem(sig)} min</span><b class="clamp2">${esc(sig.t)}</b></div><button class="btn sm" ${attrs(sig)}>${!hechos?"Empezar":"Seguir"}</button></div>
       ${planDet(its,ix,meta)}</section>`
     :`<section class="card hoy-toca ok"><div class="row"><span class="cam-ok grow">${IC.check} Plan de hoy cumplido</span><span class="muted small">${mins} min</span></div><p class="small muted">Sigue el camino si te queda tiempo.</p>${planDet(its,ix,meta)}</section>`;
@@ -4512,6 +4512,20 @@ const PRIO=["Cae poco en admisión","★ Cae a veces en admisión","★★ Cae c
     if(u.fi){const [k,bid]=u.fi.split("#"), [c,n]=k.split(":"), tm=(TC[c]||[]).find(t=>t.n===n), f=tm&&FT[tm.id];
       if(f) u.fic={tid:tm.id,b:bid?f.bloques.findIndex(x=>x.id===bid):-1}}})})();
 DECOS.forEach(p=>{if(Q[p.id]&&UN[p.u]) UN[p.u].ids.push(p.id)});
+// preguntas de matemática generadas por plantilla (src/gen/): números al azar con semilla fija, respuesta y resolución calculadas.
+// Entran a unidades, temas, Camino, práctica y repasos; no al diagnóstico, la reserva, el estimado ni el mapa de partida.
+const GENS=(typeof GENM!=="undefined")?GENM.filter(p=>C[p.c]&&UN[p.u]):[];
+(function(){const tmDe={};
+  const tmU=u=>{if(tmDe[u.id]!==undefined) return tmDe[u.id]; const cnt={};
+    u.ids.forEach(id=>{const t=Q[id]&&!Q[id].deco&&Q[id].tm; if(t) cnt[t]=(cnt[t]||0)+1});
+    let best=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];
+    if(!best){const tm=(TC[u.c]||[]).find(t=>t.ts.some(e=>u.re.test(e.replace(/\*$/,"").toLowerCase()))); best=tm?tm.id:((TC[u.c]||[])[0]||{}).id}
+    return tmDe[u.id]=best||null};
+  GENS.forEach(p=>{const u=UN[p.u]; p.ex="Ruta 1250"; p.n="generada"; p.gen=1;
+    p.deco="práctica generada por Ruta 1250";
+    p.nota="Pregunta de práctica generada por Ruta 1250: la misma plantilla sale con otros números, y la respuesta y la resolución se calculan solas. No es de un examen de admisión.";
+    Q[p.id]=p; u.ids.push(p.id); const t=tmU(u); if(t&&TM[t]){TM[t].ids.push(p.id); p.tm=t}})})();
+const idsGen=cid=>GENS.filter(p=>p.c===cid).map(p=>p.id);
 const unHecha=id=>!!(S.un&&S.un[id]&&S.un[id].v);
 function lecU(u){if(!u.fic) return null; const f=FT[u.fic.tid];
   if(u.fic.b>=0){const b=f.bloques[u.fic.b]; return {ok:estB(b).ok,p:estB(b).p||0,t:b.t,f}}
@@ -4880,9 +4894,10 @@ function rasgoDif(p){const q=p.q||"", e=p.e||"", o=(p.o||[]).join(" "), calc=CAL
     const pasos=(e.match(/→|=|;|\. /g)||[]).length; s+=Math.min(1.5,pasos*.08)}
   return s}
 function calcularDif(){const por={};
-  Object.values(Q).forEach(p=>{if(p.fx) return; (por[p.c]=por[p.c]||[]).push([p.id,rasgoDif(p)])});
+  Object.values(Q).forEach(p=>{if(p.fx||p.gen) return; (por[p.c]=por[p.c]||[]).push([p.id,rasgoDif(p)])});
   Object.values(por).forEach(arr=>{arr.sort((a,b)=>a[1]-b[1]); const n=arr.length;
-    arr.forEach(([id],i)=>{DIF[id]=Math.min(4,1+Math.floor(i*4/n))})})}
+    arr.forEach(([id],i)=>{DIF[id]=Math.min(4,1+Math.floor(i*4/n))})});
+  GENS.forEach(p=>{DIF[p.id]=p.d})}   // las generadas traen su nivel desde la plantilla
 calcularDif();
 // nivel de una unidad: cuántos escalones de prerrequisitos tiene debajo + dificultad media de sus preguntas
 const DIFU={};
@@ -5042,8 +5057,9 @@ function vFinRdx(){const n=ses.total, p=ses.ok/Math.max(1,n), r=recDx(p), sig=si
 // Estado: S.cam[unidad]={k:{lec,p1,p2,p3,ley},s,t} y S.cam["cf:curso:sección"]={ok,t}; XP en S.xp y S.xpd[día].
 // =====================================================================
 const LETRAS=["len","lit","psi","civ","hpe","hun","gfa","eco","fil"];
-const HABIL=["hv","hlm"];   // matemática y ciencias entran cuando tengan preguntas generadas (hoy casi todas sus unidades tienen menos de 4)
-const CAMC=new Set([...HABIL,...LETRAS]);
+const HABIL=["hv","hlm"];
+const MATE=["ari","alg","geo","tri"];   // 9 dic: entran con preguntas generadas por plantilla (src/gen/). Ciencias aún no.
+const CAMC=new Set([...HABIL,...MATE,...LETRAS]);
 const CAM_N=8, CAM_CALC_N=6, LEY_N=10, LEY_CALC_N=6, LEY_SEG=90, LEY_CALC_SEG=120, SAL_N=6, COF_N=10, COF_CALC_N=6;
 let camSel="", camT=null, camArea="todo", camRecien="", camDesde="";
 const fmtSeg=s=>s>=60?Math.floor(s/60)+" min"+(s%60?" "+s%60+" s":""):s+" s";
@@ -5235,9 +5251,9 @@ function camBarInicio(){const xh=xpHoy(), mx=metaXP(), rch=rachaViva(), pct=Math
   <div class="cam-band-p" role="img" aria-label="${pct} % de tu meta diaria de XP"><i style="width:${pct}%"></i></div>
   <a class="btn wide ${xh<mx?"":"ghost"}" href="#p-${dest}">${st.grietas?"Reparar "+esc(C[dest].n):st.act?"Seguir: "+esc(C[dest].n):"Ver el camino de "+esc(C[dest].n)}</a></section>`}
 function caminoLetras(){const xh=xpHoy(), mx=metaXP();
-  const FIL={todo:["Todos ("+CAMC.size+")",[...CAMC]],hab:["Habilidades",HABIL],let:["Letras",LETRAS]};
+  const FIL={todo:["Todos ("+CAMC.size+")",[...HABIL,...MATE,...LETRAS]],hab:["Habilidades",HABIL],mat:["Matemática",MATE],let:["Letras",LETRAS]};
   const f=FIL[camArea]?camArea:"todo", ids=FIL[f][1].filter(c=>C[c]);
-  return `<section class="card"><div class="row"><div class="grow"><h2>Camino tipo Duolingo</h2><p class="muted small">Habilidades y letras, de lo más fácil a lo más difícil · hoy ${Math.min(xh,mx)}/${mx} XP. Matemática y ciencias entran cuando tengan más preguntas.</p></div></div>
+  return `<section class="card"><div class="row"><div class="grow"><h2>Camino tipo Duolingo</h2><p class="muted small">Habilidades, matemática y letras, de lo más fácil a lo más difícil · hoy ${Math.min(xh,mx)}/${mx} XP. Física, Química y Biología entran cuando tengan más preguntas.</p></div></div>
   <div class="cam-filtros"><div class="seg" role="group" aria-label="Filtrar cursos del camino">${Object.entries(FIL).map(([k,[n]])=>`<button data-act="cam-area" data-v="${k}" class="${f===k?"on":""}" aria-pressed="${f===k}">${n}</button>`).join("")}</div></div>
   <div class="cam-list">${ids.map(c=>{const st=camEstado(c), k=st.total?st.hechas/st.total:0;
     return `<a href="#p-${c}">${icoC(c)}<span class="grow"><b>${esc(C[c].n)}${st.grietas?`<span class="cam-gbadge">${st.grietas} ${plural(st.grietas,"grieta")}</span>`:""}</b><small>${st.act?"Sigue: "+esc(st.act.n):"Completo"}</small></span><span class="small cam-cc">${IC.corona} ${st.hechas}/${st.total}</span><span class="cam-mini" aria-hidden="true"><i style="width:${Math.round(k*100)}%"></i></span></a>`}).join("")}</div></section>`}
