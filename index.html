@@ -993,6 +993,91 @@ details.cam-guia>summary svg{width:18px;height:18px}
 .hoy-toca{padding-top:14px;padding-bottom:6px;gap:4px}
 .cam-band h2.clamp2{font-size:var(--fs-md);line-height:1.3}
 html{overflow-x:clip}
+
+/* ---- lección simplificada e interactivos (9 dic) */
+.fhead h1{font-family:var(--serif);font-size:var(--fs-xl);line-height:1.15;margin:0}
+.fhead p{margin:4px 0 0}
+.fprog{display:flex;flex-direction:column;gap:6px}
+.fprog .fpaso{margin:0}
+.fsegs{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.fseg{background:none;border:0;padding:16px 0;min-height:44px;cursor:pointer;display:flex;align-items:center}
+.fseg i{display:block;width:100%;height:6px;border-radius:3px;background:rgba(var(--fg),.14);transition:background var(--t-med)}
+.fseg.done i{background:var(--ok)} .fseg.on i{background:var(--gold);height:8px}
+.fseg[disabled]{opacity:.4;cursor:default}
+.lec{display:flex;flex-direction:column;gap:12px;padding:4px 2px}
+.lec-k{font-size:var(--fs-xs);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:6px 0 0}
+.lec-big{font-size:var(--fs-lg);line-height:1.5;font-weight:500;margin:0;padding-left:14px;border-left:4px solid var(--gold)}
+.lec-obj,.lec-rec{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:var(--fs-md);line-height:1.5}
+.lec-p{font-size:var(--fs-read);line-height:1.6;margin:0}
+.lec-dots{display:flex;align-items:center;gap:6px;font-size:var(--fs-xs);color:var(--muted);font-weight:600}
+.lec-dots i{width:8px;height:8px;border-radius:50%;background:rgba(var(--fg),.18)} .lec-dots i.ya{background:var(--ok)} .lec-dots i.on{background:var(--gold);width:20px;border-radius:4px}
+.lec-dots span{margin-left:6px}
+.lec-ilus{background:rgba(var(--fg),.04);border-radius:var(--r-m);padding:10px;display:flex;justify-content:center}
+.lec-ilus svg{max-width:360px;width:100%;height:auto}
+.lec.recordar{border-top:1px solid var(--line);padding-top:14px}
+.lec-err summary,.fey-d summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--ink-2)}
+.fey-d{border-top:1px solid var(--line);padding-top:4px} .fey-d .fey{display:flex;flex-direction:column;gap:8px}
+.vz{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);padding:16px;display:flex;flex-direction:column;gap:12px}
+.vz-head h3{margin:4px 0 2px;font-size:var(--fs-md)} .vz-head p{margin:0}
+.vz-tag{display:inline-block;font-size:var(--fs-xs);font-weight:700;color:var(--on-gold);background:var(--gold);border-radius:var(--r-full);padding:3px 10px}
+.vz-ctl,.vz-out{display:flex;flex-direction:column;gap:10px}
+.vz.abajo .vz-ctl{display:contents} .vz.abajo .vz-head{order:-2} .vz.abajo .vz-ctl>*{order:-1} .vz.abajo .vz-ctl>.vz-r{order:3}
+.vz-h{font-weight:600;margin:0}
+.vz-row,.vz-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.vz-b{min-height:44px;min-width:44px;padding:8px 14px;border-radius:var(--r-full);border:1.5px solid var(--line-2);background:rgba(var(--fg),.05);color:var(--ink);font:600 var(--fs-sm) var(--sans);cursor:pointer}
+.vz-b.on{border-color:var(--gold);background:rgba(var(--acc),.16);color:var(--ink)}
+.vz-b:focus-visible,.vz-slot:focus-visible,.vz-jar:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.vz-step{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:var(--fs-sm)} .vz-step span{min-width:72px}
+.vz-r{display:flex;flex-direction:column;gap:2px;font-size:var(--fs-sm);color:var(--ink-2)} .vz-r b{color:var(--ink)}
+.vz-r input{width:100%;min-height:44px;accent-color:var(--gold)}
+.vz-svg{width:100%;max-width:420px;height:auto;align-self:center;display:block}
+.vz-gr{stroke:rgba(var(--fg),.1);stroke-width:1} .vz-ax{stroke:rgba(var(--fg),.45);stroke-width:1.5}
+.vz-c1{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round} .vz-c2{fill:none;stroke:#4fa3e0;stroke-width:3;stroke-linecap:round} .vz-c3{fill:none;stroke:#3fbf8f;stroke-width:3;stroke-linecap:round}
+.vz-dash{stroke:rgba(var(--fg),.5);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.vz-pt{fill:var(--gold);stroke:var(--surface);stroke-width:2} .vz-ptok{fill:#3fbf8f;stroke:var(--surface);stroke-width:2}
+.vz-ang{fill:none;stroke:var(--ink-2);stroke-width:1.5}
+.vz-t,.vz-ts,.vz-tb,.vz-tok,.vz-tno{font-family:var(--sans);fill:var(--ink)} .vz-t{font-size:14px} .vz-ts{font-size:12px;fill:var(--ink-2)} .vz-tb{font-size:15px;font-weight:700} .vz-tok{fill:var(--ok-t);font-size:16px;font-weight:700} .vz-tno{fill:var(--bad-t);font-size:14px;font-weight:700}
+.vz-p{fill:rgba(var(--fg),.1);stroke:var(--line-2)} .vz-pa{fill:var(--gold);stroke:none} .vz-pa+.vz-tb,.vz-pa+text{fill:var(--on-gold)}
+.vz-mesa{fill:rgba(var(--fg),.05);stroke:var(--line-2);stroke-width:2}
+.vz-cel{fill:rgba(var(--fg),.03);stroke:var(--line-2)} .vz-celh{fill:rgba(var(--acc),.14);stroke:var(--line-2)}
+.vz-cel2{fill:var(--gold);opacity:.85}
+.vz-arr{fill:none;stroke:var(--ink-2);stroke-width:1.5} .vz-mk{fill:var(--ink-2)}
+.vz-hh{stroke:var(--ink);stroke-width:6;stroke-linecap:round} .vz-mm{stroke:var(--gold);stroke-width:4;stroke-linecap:round}
+.vz-plato{fill:rgba(var(--acc),.18);stroke:var(--gold);stroke-width:2}
+.vz-fig{fill:rgba(var(--acc),.3);stroke:var(--gold);stroke-width:2.5;stroke-linejoin:round}
+.vz-read{display:flex;flex-wrap:wrap;gap:6px 14px;font-weight:600;font-size:var(--fs-sm)} .vz-read.col{flex-direction:column}
+.vz-read .c1{color:var(--accent)} .vz-read .c2{color:#4fa3e0} .vz-read .c3{color:var(--ok-t)}
+:root[data-tema="claro"] .vz-read .c2{color:#1d64a3} :root[data-tema="claro"] .vz-c2{stroke:#1d64a3} :root[data-tema="claro"] .vz-c3{stroke:#0f7a55}
+.vz-nota{font-size:var(--fs-sm);color:var(--ink-2);margin:0;line-height:1.5}
+.vz-msg{min-height:24px;font-size:var(--fs-sm);line-height:1.5}
+.vz-win{color:var(--ok-t)}
+.vz-dos{display:flex;flex-wrap:wrap;gap:14px;align-items:center} .vz-dos .vz-svg{max-width:240px}
+.vz-pasos{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px;font-weight:600}
+/* fila del ordenamiento */
+.vz-fila{display:flex;flex-direction:column;gap:4px} .vz-ext{display:flex;justify-content:space-between;font-size:var(--fs-xs);color:var(--muted);font-weight:600}
+.vz-slots{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
+.vz-fila.vert .vz-slots{grid-auto-flow:row} .vz-fila.vert .vz-ext{order:-1;flex-direction:column-reverse;gap:var(--g,0)}
+.vz-slot{min-height:56px;border-radius:var(--r-s);border:2px dashed var(--line-2);background:rgba(var(--fg),.03);color:var(--ink);font:600 var(--fs-sm) var(--sans);cursor:pointer;padding:4px}
+.vz-slot i,.vz-slot small{font-style:normal;color:var(--muted)} .vz-fila.vert .vz-slot{min-height:48px;text-align:left;padding:4px 14px} .vz-slot.full{border-style:solid;border-color:var(--gold);background:rgba(var(--acc),.16)} .vz-slot.vac{border-color:var(--gold)}
+.vz-pistas{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:var(--fs-sm)}
+.vz-pistas li{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border-radius:var(--r-s);transition:background var(--t-med)}
+.vz-pistas li>span:first-child{font-weight:700;width:16px;flex:none}
+.vz-pistas li.ok{background:var(--ok-bg)} .vz-pistas li.ok>span:first-child{color:var(--ok-t)} .vz-pistas li.bad{background:var(--bad-bg)} .vz-pistas li.bad>span:first-child{color:var(--bad-t)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* bolas, barras y jarras */
+.vz-urna,.vz-tray{display:flex;flex-wrap:wrap;gap:6px;min-height:28px;padding:10px;border-radius:var(--r-m);background:rgba(var(--fg),.05)}
+.vz-ball{width:24px;height:24px;border-radius:50%;display:inline-block;box-shadow:inset -3px -3px 0 rgba(0,0,0,.2)}
+.vz-br{background:#b8323d} .vz-bb{background:#2a6aa6} .vz-bv{background:#237a55}
+.vz-ball.nuevo{animation:vzcae .4s var(--ease)} @keyframes vzcae{from{transform:translateY(-24px);opacity:0}}
+.vz-barra{display:flex;height:64px;border-radius:var(--r-s);overflow:hidden;gap:2px}
+.vz-barra i{display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;font-style:normal;font-size:var(--fs-sm);min-width:0;transition:flex .3s var(--ease)} .vz-barra i b{font-size:var(--fs-xs);opacity:.85}
+.vz-jarras{display:flex;gap:14px;justify-content:center;align-items:flex-end}
+.vz-jar{background:none;border:2px solid transparent;border-radius:var(--r-m);padding:8px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;color:var(--ink);font:600 var(--fs-sm) var(--sans)}
+.vz-jar.on{border-color:var(--gold);background:rgba(var(--acc),.1)}
+.vz-vaso{position:relative;width:64px;border:2.5px solid var(--ink-2);border-top:0;border-radius:0 0 10px 10px;display:flex;align-items:flex-end;overflow:hidden}
+.vz-agua{display:block;width:100%;background:#3b82c4;opacity:.85;transition:height .5s var(--ease)}
+.vz-vaso em{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:var(--fs-lg);font-weight:700;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.vz-agua,.vz-barra i,.fseg i{transition:none}.vz-ball.nuevo{animation:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -7391,7 +7476,7 @@ function vUnidad(id){const u=UN[id], c=C[u.c], lista=UC[u.c], e=estU(u), x=e.x, 
 function abrirFicha(tid,b){const f=FT[tid]; if(!f) return; const a=avanceFicha(f); b=b===undefined?(a.sig<0?0:a.sig):b;
   const e=estB(f.bloques[b]); fz={tid,b,paso:e.ok?6:Math.min(e.p||0,6),rev:0,gi:0,g:null,ev:null};
   if(location.hash!=="#f-"+tid) location.hash="#f-"+tid; else draw(); window.scrollTo(0,0)}
-function irPaso(p){const f=FT[fz.tid], b=f.bloques[fz.b]; fz.paso=Math.max(0,Math.min(6,p)); fz.rev=0;
+function irPaso(p){const f=FT[fz.tid], b=f.bloques[fz.b]; fz.paso=Math.max(0,Math.min(6,p)); fz.rev=0; fz.idea=0;
   if(fz.paso===3){fz.gi=0; fz.g=null} if(fz.paso===5) fz.ev=null;
   if(fz.paso>estB(b).p) marcarB(b,{p:fz.paso}); draw(); window.scrollTo(0,0)}
 function ctxTexto(p){const tx=p.x?DATA.textos[p.x]:null; return tx?`<details class="ctx"><summary>${esc(tx.titulo)}: ábrelo para leer</summary>${figura(tx.f)}<p>${esc(tx.cuerpo)}</p></details>`:""}
@@ -7402,21 +7487,24 @@ function origen(f){const lee=f.lee||[];
 // técnica Feynman: el alumno escribe su explicación y la compara con las ideas clave
 const FKEY="r1250-fe"; let FE={}; try{FE=JSON.parse(localStorage.getItem(FKEY)||"{}")}catch(e){}
 function vFeynman(b){const t=FE[b.key]||"", rev=fz&&fz.fey;
-  return `<section class="card fey"><h3>Explícalo con tus palabras</h3>
+  return `<details class="fey-d" ${t||rev?"open":""}><summary>Opcional: explícalo con tus palabras</summary><div class="fey">
   <p class="small muted">Escribe en 2 o 3 líneas qué es y para qué sirve, como si se lo explicaras a un amigo. No copies: si te trabas, ahí está lo que falta entender.</p>
   <textarea id="fey" rows="4" placeholder="Para mí, esto significa que…">${esc(t)}</textarea>
   <div class="row"><button class="btn ghost sm" data-act="fi-fey">Revisar mi explicación</button></div>
-  ${rev?`<div class="pistas"><p><b>¿Tu explicación menciona estas ideas?</b> Marca las que sí.</p>${b.claves.map((x,i)=>`<label class="chk"><input type="checkbox"> ${esc(x[0])}</label>`).join("")}<p class="small">Las que no marcaste son las que debes mirar con más cuidado en la explicación (paso 2). Si dijiste algo que contradice una de ellas, ahí hay una confusión.</p></div>`:""}</section>`}
+  ${rev?`<div class="pistas"><p><b>¿Tu explicación menciona estas ideas?</b> Marca las que sí.</p>${b.claves.map((x,i)=>`<label class="chk"><input type="checkbox"> ${esc(x[0])}</label>`).join("")}<p class="small">Las que no marcaste son las que debes mirar con más cuidado en la explicación (paso 2). Si dijiste algo que contradice una de ellas, ahí hay una confusión.</p></div>`:""}</div></details>`}
 function pasoFicha(f,b){const st=estB(b);
   const sig=(txt="Siguiente")=>`<div class="dock"><button class="btn" data-act="fi-next">${txt}</button></div>`;
   switch(fz.paso){
-  case 0: return `<section class="card wine fstep"><div class="kicker">1 · Concepto fundamental</div><p class="big-c">${esc(b.concepto)}</p></section>
-    ${b.obj?`<section class="card"><h3>Al terminar este bloque podrás…</h3><ul class="obj">${b.obj.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""}
-    ${vFeynman(b)}${sig("Ya lo entendí · ver la explicación")}`;
-  case 1: return `<section class="card fstep"><div class="kicker">2 · Explicación sencilla</div>${b.explica.map(x=>`<p>${esc(x)}</p>`).join("")}</section>
-    ${b.tabla?vTabla(b.tabla):""}<section class="card"><h3>Lo que debes recordar</h3><div class="tlist">${b.claves.map(x=>`<div class="kv"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div><p class="muted small">Al final del bloque estas ideas pasan a tus tarjetas de repaso.</p></section>
-    ${b.errores?`<section class="card"><h3>Errores frecuentes</h3><ul class="errs">${b.errores.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`:""}
-    ${origen(f)}${sig()}`;
+  case 0: return `<section class="lec"><p class="lec-k">La idea en una frase</p><p class="lec-big">${esc(b.concepto)}</p>
+    ${b.obj?`<p class="lec-k">Al terminar vas a poder</p><ul class="lec-obj">${b.obj.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</section>
+    ${vizCard(f,b)}${vFeynman(b)}${sig("Entendido · ver la explicación")}`;
+  case 1: {const n=b.explica.length, todo=fz.todo||n<=2, i=Math.min(fz.idea||0,n-1), fin=todo||i>=n-1, il=ILUS[vizKey(f,b)]||[];
+    const idea=k=>`${il[k]?`<div class="lec-ilus">${il[k]}</div>`:""}<p class="lec-p">${esc(b.explica[k])}</p>`;
+    return `<section class="lec">${todo?b.explica.map((_,k)=>idea(k)).join(""):`<div class="lec-dots" role="img" aria-label="Idea ${i+1} de ${n}">${b.explica.map((_,k)=>`<i class="${k<i?"ya":k===i?"on":""}"></i>`).join("")}<span>Idea ${i+1} de ${n}</span></div>${idea(i)}`}
+      ${!todo?`<div class="vz-row">${i?`<button class="btn ghost sm" data-act="fi-idea" data-d="-1">← Anterior</button>`:""}<button class="btn ghost sm" data-act="fi-todo">Ver todo junto</button></div>`:n>2?`<div class="vz-row"><button class="btn ghost sm" data-act="fi-todo">Ver una idea a la vez</button></div>`:""}</section>
+    ${fin?`${b.tabla?vTabla(b.tabla):""}<section class="lec recordar"><p class="lec-k">Lo que debes recordar</p><ul class="lec-rec">${b.claves.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])}</li>`).join("")}</ul><p class="muted small">Estas ideas pasan a tus tarjetas de repaso.</p>
+      ${b.errores?`<details class="lec-err"><summary>Errores que debes evitar · ${b.errores.length}</summary><ul class="errs">${b.errores.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:""}</section>${origen(f)}${sig("Ver un ejemplo resuelto")}`
+      :`<div class="dock"><button class="btn" data-act="fi-idea" data-d="1">Siguiente idea</button></div>`}`}
   case 2: {const p=Q[b.ejemplo.id], n=b.ejemplo.pasos.length, r=fz.rev;
     return `${recuerdo(b)}<section class="card fstep"><div class="kicker">3 · Ejemplo resuelto · pregunta real del ${esc(p.ex)}</div>${ctxTexto(p)}${enun(p)}${opcionesFijas(p,i=>r>=n&&i===p.a?"ok":"",null,true)}
     <ol class="pasos">${b.ejemplo.pasos.slice(0,r).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
@@ -7479,12 +7567,11 @@ function vFicha(tid){const f=FT[tid]; if(!f) return vCurso(tid.split("-")[0]);
   if(!fz||fz.tid!==tid){const a=avanceFicha(f), b=a.sig<0?0:a.sig, e=estB(f.bloques[b]); fz={tid,b,paso:e.ok?6:Math.min(e.p||0,6),rev:0,gi:0,g:null,ev:null}}
   const b=f.bloques[fz.b], tm=TM[tid], abierto=bloqueAbierto(f,fz.b), av=avanceFicha(f);
   const tabs=f.bloques.map((x,i)=>{const e=estB(x), lock=!bloqueAbierto(f,i); return `<button class="fbq ${i===fz.b?"on":""} ${e.ok?"ok":""}" data-act="fi-bloque" data-b="${i}" ${lock?`title="Aprueba primero el bloque anterior"`:""}><span>${e.ok?"✓":lock?"🔒":i+1}</span>${esc(x.t)}</button>`}).join("");
-  const step=PASOS.map((x,i)=>`<button class="fst ${i===fz.paso?"on":""} ${i<Math.max(estB(b).p||0,fz.paso)||estB(b).ok?"done":""}" data-act="fi-paso" data-p="${i}" ${abierto?"":"disabled"} aria-label="Paso ${i+1}: ${x}"><i>${i+1}</i><span>${x}</span></button>`).join("");
+  const step=PASOS.map((x,i)=>`<button class="fseg ${i===fz.paso?"on":""} ${i<Math.max(estB(b).p||0,fz.paso)||estB(b).ok?"done":""}" data-act="fi-paso" data-p="${i}" ${abierto?"":"disabled"} aria-label="Paso ${i+1}: ${x}" ${i===fz.paso?`aria-current="step"`:""}><i></i></button>`).join("");
   return topbar()+`<a class="back" href="#c-${f.c}">${I.back}${esc(C[f.c].n)}</a>
-  <div class="pagehead"><div class="grow"><div class="kicker">Aprende paso a paso · ${av.ok} de ${av.n} bloques aprobados</div><h1>${esc(tm.n)}</h1>
-  <p class="muted small fmeta" style="margin-top:6px">Viene ≈${dec(tm.porEx)} ${plural(Math.round(tm.porEx)===1?1:2,"pregunta")} por examen (vino en ${tm.veces} de ${NEX}). ${esc(f.fuente)}</p></div>${chips()}</div>
-  <div class="fbqs" role="tablist">${tabs}</div>
-  ${abierto?`<nav class="fsteps" aria-label="Pasos del bloque">${step}</nav><p class="fpaso">Paso ${fz.paso+1} de 7 · <b>${esc(PASOS[fz.paso])}</b></p>${pasoFicha(f,b)}`
+  <div class="fhead"><h1>${esc(tm.n)}</h1>${f.bloques.length>1?`<p class="small muted">Parte ${fz.b+1} de ${f.bloques.length} · ${av.ok} ${plural(av.ok,"aprobada","aprobadas")}</p>`:""}</div>
+  ${f.bloques.length>1?`<div class="fbqs" role="tablist">${tabs}</div>`:""}
+  ${abierto?`<div class="fprog"><p class="fpaso">Paso ${fz.paso+1} de 7 · <b>${esc(PASOS[fz.paso])}</b></p><nav class="fsegs" aria-label="Pasos del bloque">${step}</nav></div>${pasoFicha(f,b)}`
    :`<section class="card"><h2>${esc(b.t)}</h2><p>Primero aprueba la evaluación de «${esc(f.bloques[fz.b-1].t)}»: los fundamentos van antes.</p>
      <div class="row"><button class="btn" data-act="fi-bloque" data-b="${fz.b-1}">Ir al bloque anterior</button><button class="btn ghost" data-act="fi-saber">Ya lo sé: hacer su evaluación</button></div></section>`}`}
 function bloquePorKey(k){for(const f of Object.values(FT)) for(const b of f.bloques) if(b.key===k) return b; return null}
@@ -7497,6 +7584,8 @@ function accionFicha(a,el){
   if(a==="fi-paso"){irPaso(+el.dataset.p); return}
   if(a==="fi-next"){irPaso(fz.paso+1); return}
   if(a==="fi-rev"){fz.rev++; draw(); return}
+  if(a==="fi-idea"){fz.idea=Math.max(0,(fz.idea||0)+ +el.dataset.d); draw(); const s=document.querySelector(".lec"); if(s) s.scrollIntoView({block:"start",behavior:QUIETO?"auto":"smooth"}); return}
+  if(a==="fi-todo"){fz.todo=!fz.todo; draw(); return}
   if(a==="fi-recver"){fz.rec=b.key; draw(); return}
   if(a==="fi-fey"){const t=(document.getElementById("fey")||{}).value||""; FE[b.key]=t.slice(0,2000); try{localStorage.setItem(FKEY,JSON.stringify(FE))}catch(e){} fz.fey=!!t.trim(); draw(); return}
   if(a==="fi-gpick"){fz.g.sel=+el.dataset.i; draw(); return}
@@ -7514,6 +7603,257 @@ function accionFicha(a,el){
   if(a==="fi-evretry"){fz.ev=null; draw(); window.scrollTo(0,0); return}
   if(a==="fi-cards"){marcarB(b,{p:6}); startFlash("fx:"+b.key); return}
 }
+
+// ---- Interactivos de las lecciones («Pruébalo»): mini simuladores tipo Khan Academy para matemática y HLM (9 dic 2026)
+// VIZ["curso:bloque"] = {t título, d instrucción, ini() estado, ctl(s) controles, out(s) dibujo, act(s,el) clic, inp(s,el) deslizador, post?(s,root)}
+// Al hacer clic se redibujan controles y dibujo; al mover un deslizador solo el dibujo (así no se pierde el foco).
+// ILUS["curso:bloque"] = [svg por cada párrafo de la explicación] (null si no lleva).
+const VIZ={}, ILUS={}, VZS={};
+const vzGcd=(a,b)=>b?vzGcd(b,a%b):a;
+const vzN=x=>{const r=Math.round(x*100)/100; return (r<0?"−":"")+String(Math.abs(r)).replace(".",",")};
+const vzBtn=(v,txt,on,extra="")=>`<button class="vz-b ${on?"on":""}" data-vz="${v}" ${extra} aria-pressed="${!!on}">${txt}</button>`;
+const vzRange=(v,lab,val,min,max,step=1,fmt=vzN)=>`<label class="vz-r"><span>${lab} <b id="vzv-${v}">${fmt(val)}</b></span><input type="range" data-vzi="${v}" min="${min}" max="${max}" step="${step}" value="${val}" aria-label="${lab}"></label>`;
+// lienzo de coordenadas: x∈[x0,x1], y∈[y0,y1] → SVG de ancho W
+function vzPlano(x0,x1,y0,y1,W=320,H=260){const sx=W/(x1-x0), sy=H/(y1-y0), X=x=>(x-x0)*sx, Y=y=>H-(y-y0)*sy; let g="";
+  for(let x=Math.ceil(x0);x<=x1;x++) g+=`<line x1="${X(x)}" y1="0" x2="${X(x)}" y2="${H}" class="${x===0?"vz-ax":"vz-gr"}"/>`;
+  for(let y=Math.ceil(y0);y<=y1;y++) g+=`<line x1="0" y1="${Y(y)}" x2="${W}" y2="${Y(y)}" class="${y===0?"vz-ax":"vz-gr"}"/>`;
+  const curva=(f,cls="vz-c1",a=x0,b=x1)=>{let d="", n=160; for(let i=0;i<=n;i++){const x=a+(b-a)*i/n, y=f(x); if(!isFinite(y)||y<y0-50||y>y1+50){d+=" ";continue} d+=(d.endsWith(" ")||!d?"M":"L")+X(x).toFixed(1)+","+Y(y).toFixed(1)}
+    return `<path d="${d.replace(/ +/g," ").trim().replace(/ L/g," M").replace(/^ /,"")}" class="${cls}"/>`};
+  return {W,H,X,Y,g,curva}}
+const vzSvg=(W,H,cuerpo,lab)=>`<svg class="vz-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(lab)}">${cuerpo}</svg>`;
+
+// ===== HLM · Orden de información: ordenar en la fila con pistas que se revisan solas
+const PUZ=[
+  {t:"Cinco amigos en una banca",ej:"izq.",ej2:"der.",n:["Ana","Beto","Carla","Dino","Eva"],c:[
+    ["Carla está en un extremo.",p=>p.Carla===0||p.Carla===4,["Carla"]],
+    ["Eva está en el asiento del centro.",p=>p.Eva===2,["Eva"]],
+    ["Ana está junto a Carla.",p=>Math.abs(p.Ana-p.Carla)===1,["Ana","Carla"]],
+    ["Beto está a la derecha de Dino (no necesariamente junto).",p=>p.Beto>p.Dino,["Beto","Dino"]],
+    ["Dino no está junto a Eva.",p=>Math.abs(p.Dino-p.Eva)!==1,["Dino","Eva"]]],tip:"Empieza por el dato fijo: Eva va al centro. Luego Carla en un extremo y Ana a su lado."},
+  {t:"De la más baja a la más alta",ej:"más baja",ej2:"más alta",n:["Rosa","Saúl","Tito","Uma"],c:[
+    ["Uma es la más baja.",p=>p.Uma===0,["Uma"]],
+    ["Tito es más alto que Rosa.",p=>p.Tito>p.Rosa,["Tito","Rosa"]],
+    ["Saúl es más bajo que Rosa.",p=>p.Saúl<p.Rosa,["Saúl","Rosa"]]],tip:"Uma va primero (dato fijo). Después ordena Saúl < Rosa < Tito."},
+  {t:"Un edificio de 5 pisos",ej:"piso 1",ej2:"piso 5",n:["Lía","Max","Nora","Omar","Pía"],c:[
+    ["Max vive en el piso 3.",p=>p.Max===2,["Max"]],
+    ["Nora vive más arriba que Max, pero no en el último piso.",p=>p.Nora>p.Max&&p.Nora!==4,["Nora","Max"]],
+    ["Omar vive justo debajo de Lía.",p=>p.Lía===p.Omar+1,["Omar","Lía"]],
+    ["Pía no vive en el piso 1.",p=>p.Pía!==0,["Pía"]]],tip:"Max en el 3 y Nora en el 4. Quedan los pisos 1, 2 y 5: Omar y Lía tienen que ir juntos."}];
+VIZ["hlm:ded"]={t:"Ordena con las pistas",d:"Toca un nombre y luego un lugar. Cada pista se pone en verde cuando se cumple.",
+  ini:()=>({k:0,pos:{},sel:null,tip:0}),
+  ctl:s=>{const z=PUZ[s.k], libres=z.n.filter(n=>s.pos[n]===undefined);
+    return `<p class="vz-h">${esc(z.t)}</p><div class="vz-chips" role="group" aria-label="Nombres por ubicar">${libres.length?libres.map(n=>vzBtn("pick:"+n,esc(n),s.sel===n,`data-v="${esc(n)}"`)).join(""):`<span class="muted small">Todos ubicados.</span>`}</div>`},
+  out:s=>{const z=PUZ[s.k], en=[]; Object.entries(s.pos).forEach(([n,i])=>en[i]=n);
+    const p={}; Object.entries(s.pos).forEach(([n,i])=>{p[n]=i}); const todos=z.n.every(n=>p[n]!==undefined);
+    const est=z.c.map(([t,f,ns])=>ns.every(n=>p[n]!==undefined)?(f(p)?1:-1):0), ok=todos&&est.every(e=>e===1);
+    const v=s.k===2;   // edificio: vertical, de abajo hacia arriba
+    const slots=z.n.map((_,i)=>`<button class="vz-slot ${en[i]?"full":""} ${s.sel&&!en[i]?"vac":""}" data-vz="slot:${i}" aria-label="Lugar ${i+1}${en[i]?": "+esc(en[i]):" vacío"}">${v?`<small>Piso ${i+1}</small> `:""}${en[i]?`<b>${esc(en[i])}</b>`:v?"":`<i>${i+1}</i>`}</button>`);
+    return `<div class="vz-fila ${v?"vert":""}"><div class="vz-slots">${(v?slots.reverse():slots).join("")}</div>${v?"":`<div class="vz-ext"><span>← ${z.ej}</span><span>${z.ej2} →</span></div>`}</div>
+    <ul class="vz-pistas">${z.c.map(([t],i)=>`<li class="${est[i]>0?"ok":est[i]<0?"bad":""}"><span aria-hidden="true">${est[i]>0?"✓":est[i]<0?"✗":"·"}</span>${esc(t)}<span class="sr">${est[i]>0?" (se cumple)":est[i]<0?" (no se cumple)":""}</span></li>`).join("")}</ul>
+    <div class="vz-msg" aria-live="polite">${ok?`<b class="vz-win">¡Resuelto! Todas las pistas se cumplen.</b>`:s.tip?`<span>${esc(z.tip)}</span>`:""}</div>
+    <div class="vz-row">${vzBtn("tip","Pista",false)}${vzBtn("reset","Empezar de nuevo",false)}${vzBtn("next","Otro reto ("+(s.k+1)+" de "+PUZ.length+")",false)}</div>`},
+  act:(s,el)=>{const v=el.dataset.vz;
+    if(v.startsWith("pick:")) s.sel=s.sel===el.dataset.v?null:el.dataset.v;
+    else if(v.startsWith("slot:")){const i=+v.slice(5), quien=Object.keys(s.pos).find(n=>s.pos[n]===i);
+      if(quien) delete s.pos[quien]; if(s.sel){s.pos[s.sel]=i; s.sel=null}}
+    else if(v==="tip") s.tip=1; else if(v==="reset"){s.pos={}; s.sel=null; s.tip=0} else if(v==="next"){s.k=(s.k+1)%PUZ.length; s.pos={}; s.sel=null; s.tip=0}}};
+// ilustraciones de las 6 ideas de la explicación
+(function(){const T=(x,y,t,c="vz-t")=>`<text x="${x}" y="${y}" class="${c}" text-anchor="middle">${t}</text>`;
+  const per=(x,y,t,on)=>`<circle cx="${x}" cy="${y}" r="15" class="${on?"vz-pa":"vz-p"}"/>${T(x,y+5,t,on?"vz-tb":"vz-t")}`;
+  const lin=vzSvg(320,110,`<line x1="20" y1="60" x2="300" y2="60" class="vz-ax"/>${T(48,95,"← izquierda","vz-ts")}${T(268,95,"derecha →","vz-ts")}`+
+    per(60,60,"A",1)+per(160,60,"C")+per(250,60,"B",1)+`<path d="M62 40 Q155 22 248 40" class="vz-arr" marker-end="url(#vzm)"/>`+T(155,16,"A está a la izquierda de B (no juntos)","vz-ts")+
+    `<defs><marker id="vzm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="vz-mk"/></marker></defs>`,"Línea: A a la izquierda de B, con C entre ellos");
+  const circ=vzSvg(320,190,`<circle cx="160" cy="95" r="62" class="vz-mesa"/>`+[0,1,2,3,4,5].map(i=>{const a=-Math.PI/2+i*Math.PI/3, x=160+85*Math.cos(a), y=95+85*Math.sin(a); return per(x,y,"ABCDEF"[i],i===0||i===3)}).join("")+
+    T(160,100,"frente a frente","vz-ts")+`<line x1="160" y1="27" x2="160" y2="163" class="vz-dash"/>`,"Mesa circular de 6: A y D están frente a frente");
+  const tab=vzSvg(320,130,[["","Médico","Chofer","Profe"],["Alva","✗","✓","✗"],["Beto","✗","✗","✓"],["Ciro","✓","✗","✗"]].map((r,i)=>r.map((c,j)=>`<rect x="${20+j*72}" y="${8+i*28}" width="72" height="28" class="${i&&j?"vz-cel":"vz-celh"}"/>${T(56+j*72,27+i*28,c,c==="✓"?"vz-tok":c==="✗"?"vz-tno":"vz-t")}`).join("")).join(""),"Tabla de doble entrada con marcas de sí y no");
+  const dist=vzSvg(320,100,per(70,50,"Alva",0).replace('r="15"','r="26"')+per(250,50,"Médico",0).replace('r="15"','r="30"')+`<line x1="100" y1="50" x2="218" y2="50" class="vz-dash"/>`+T(160,40,"≠  personas distintas","vz-ts")+T(160,82,"«Alva fue a casa del médico»","vz-ts"),"Alva y el médico son personas distintas");
+  const vf=vzSvg(320,110,`<rect x="20" y="20" width="280" height="40" rx="10" class="vz-celh"/>${T(160,46,"«Todos somos mentirosos»")}`+T(90,92,"Si fuera veraz…","vz-ts")+T(230,92,"…ella también mentiría: ✗","vz-tno"),"Quien dice todos somos mentirosos no puede ser veraz");
+  const arb=vzSvg(320,156,`<line x1="160" y1="44" x2="160" y2="58" class="vz-ax"/><line x1="160" y1="102" x2="160" y2="103" class="vz-ax"/>`+per(160,24,"Yo",1).replace('r="15"','r="20"')+per(160,80,"hija",0).replace('r="15"','r="22"')+per(160,128,"nieta",1).replace('r="15"','r="25"')+T(255,26,"generación 1","vz-ts")+T(255,86,"generación 2","vz-ts")+T(255,132,"generación 3","vz-ts")+T(60,86,"«la hija de","vz-ts")+T(60,104,"mi hija»","vz-ts"),"Árbol: la hija de mi hija es mi nieta");
+  ILUS["hlm:ded"]=[lin,circ,tab,dist,vf,arb]})();
+
+// ===== HLM · Puntos cardinales: rumbo N θ° E con sus componentes
+VIZ["hlm:dep"]={t:"Rumbos y componentes",d:"Mueve el ángulo y la distancia. Mira cuánto avanzas al norte y cuánto al este.",
+  ini:()=>({th:37,L:10,r:"NE"}),
+  ctl:s=>`<div class="vz-row" role="group" aria-label="Tipo de rumbo">${["NE","NO","SE","SO"].map(r=>vzBtn("r:"+r,r[0]+" θ° "+r[1].replace("O","O"),s.r===r)).join("")}</div>${vzRange("th","Ángulo θ",s.th,0,90,1,v=>v+"°")}${vzRange("L","Distancia L",s.L,1,20)}`,
+  out:s=>{const sy=s.r[0]==="N"?1:-1, sx=s.r[1]==="E"?1:-1, a=s.th*Math.PI/180, n=s.L*Math.cos(a), e=s.L*Math.sin(a);
+    const W=300,H=260,cx=150,cy=130,k=110/20, x=cx+sx*e*k, y=cy-sy*n*k;
+    const g=`<line x1="${cx}" y1="14" x2="${cx}" y2="${H-14}" class="vz-gr"/><line x1="14" y1="${cy}" x2="${W-14}" y2="${cy}" class="vz-gr"/>
+      <text x="${cx}" y="12" class="vz-tb" text-anchor="middle">N</text><text x="${cx}" y="${H-2}" class="vz-tb" text-anchor="middle">S</text><text x="${W-6}" y="${cy+5}" class="vz-tb" text-anchor="end">E</text><text x="6" y="${cy+5}" class="vz-tb">O</text>
+      <line x1="${cx}" y1="${cy}" x2="${cx}" y2="${y}" class="vz-c2"/><line x1="${cx}" y1="${y}" x2="${x}" y2="${y}" class="vz-c3"/>
+      <line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" class="vz-c1"/><circle cx="${x}" cy="${y}" r="6" class="vz-pt"/>
+      <path d="M${cx} ${cy-sy*30} A30 30 0 0 ${sx*sy>0?1:0} ${cx+sx*30*Math.sin(a)} ${cy-sy*30*Math.cos(a)}" class="vz-ang"/>`;
+    return vzSvg(W,H,g,`Rumbo ${s.r[0]} ${s.th}° ${s.r[1]}, distancia ${s.L}`)+
+    `<div class="vz-read" aria-live="polite"><span class="c2">${s.r[0]==="N"?"Norte":"Sur"}: L·cos θ = ${vzN(n)}</span><span class="c3">${s.r[1]==="E"?"Este":"Oeste"}: L·sen θ = ${vzN(e)}</span></div>
+    <p class="vz-nota">θ se mide <b>desde el ${s.r[0]==="N"?"norte":"sur"}</b> girando hacia el ${s.r[1]==="E"?"este":"oeste"}. ${s.th===37||s.th===53?"Con 37° y 53° salen los lados 3, 4 y 5.":"Prueba con θ = 37° y L = 10: sale 8 y 6."}</p>`},
+  act:(s,el)=>{const v=el.dataset.vz; if(v.startsWith("r:")) s.r=v.slice(2)},
+  inp:(s,el)=>{s[el.dataset.vzi]=+el.value}};
+
+// ===== HLM · Certezas: sacar en el peor de los casos
+const COLV=[["rojas","vz-br"],["azules","vz-bb"],["verdes","vz-bv"]];
+function peorCaso(s){const c=s.c, seq=[];
+  if(s.m==="k"){const k=s.k; c.forEach((n,i)=>{for(let j=0;j<Math.min(n,k-1);j++) seq.push(i)}); const i=c.findIndex(n=>n>=k); if(i<0) return null; seq.push(i)}
+  else if(s.m==="roja"){c.forEach((n,i)=>{if(i) for(let j=0;j<n;j++) seq.push(i)}); if(!c[0]) return null; seq.push(0)}
+  else {const mx=c.indexOf(Math.max(...c)); for(let j=0;j<c[mx];j++) seq.push(mx); const o=c.findIndex((n,i)=>i!==mx&&n>0); if(o<0) return null; seq.push(o)}
+  return seq}
+VIZ["hlm:cert"]={t:"Saca bolas en el peor de los casos",d:"Elige qué quieres asegurar y saca una por una. La mala suerte siempre te da la que menos te sirve.",
+  ini:()=>({c:[5,4,3],m:"k",k:2,i:0}),
+  ctl:s=>`<div class="vz-row" role="group" aria-label="Qué quieres asegurar">${vzBtn("m:k2","2 del mismo color",s.m==="k"&&s.k===2)}${vzBtn("m:k3","3 del mismo color",s.m==="k"&&s.k===3)}${vzBtn("m:roja","Una roja",s.m==="roja")}${vzBtn("m:dist","2 de distinto color",s.m==="dist")}</div>
+    <div class="vz-row">${COLV.map(([n],i)=>`<span class="vz-step"><span>${s.c[i]} ${n}</span>${vzBtn("menos:"+i,"−",false,`aria-label="Una ${n.slice(0,-1)} menos"`)}${vzBtn("mas:"+i,"+",false,`aria-label="Una ${n.slice(0,-1)} más"`)}</span>`).join("")}</div>`,
+  out:s=>{const seq=peorCaso(s), tot=seq?seq.length:0, sac=seq?seq.slice(0,s.i):[];
+    const urna=[]; COLV.forEach(([,cl],i)=>{const quedan=s.c[i]-sac.filter(x=>x===i).length; for(let j=0;j<quedan;j++) urna.push(cl)});
+    return `<div class="vz-urna" aria-label="Quedan ${urna.length} bolas en la urna">${urna.map(cl=>`<i class="vz-ball ${cl}"></i>`).join("")}</div>
+    <p class="small muted">Sacadas:</p><div class="vz-tray">${sac.map((x,j)=>`<i class="vz-ball ${COLV[x][1]} ${j===s.i-1?"nuevo":""}"></i>`).join("")||`<span class="muted small">ninguna</span>`}</div>
+    <div class="vz-msg" aria-live="polite">${!seq?"Con estas bolas no se puede lograr. Cambia las cantidades.":s.i>=tot?`<b class="vz-win">Certeza con ${tot} bolas.</b> ${s.m==="k"?`Peor caso: ${s.k-1} de cada color (las que alcancen) y una más.`:s.m==="roja"?"Peor caso: todas las que no son rojas y luego una roja.":"Peor caso: todas las del color más abundante y una más."}`:`Llevas ${s.i}. ¿Ya estás seguro? Piensa antes de sacar otra.`}</div>
+    <div class="vz-row">${seq&&s.i<tot?vzBtn("una","Sacar una",false)+vzBtn("todas","Hasta tener certeza",false):""}${vzBtn("reset","Devolver a la urna",false)}</div>`},
+  act:(s,el)=>{const v=el.dataset.vz; const seq=peorCaso(s)||[];
+    if(v.startsWith("m:")){const m=v.slice(2); if(m[0]==="k"){s.m="k"; s.k=+m[1]} else s.m=m; s.i=0}
+    else if(v.startsWith("mas:")){const i=+v.slice(4); if(s.c[i]<9) s.c[i]++; s.i=0} else if(v.startsWith("menos:")){const i=+v.slice(6); if(s.c[i]>0) s.c[i]--; s.i=0}
+    else if(v==="una") s.i=Math.min(seq.length,s.i+1); else if(v==="todas") s.i=seq.length; else if(v==="reset") s.i=0}};
+
+// ===== HLM · Cronometría: el reloj y las campanadas
+VIZ["hlm:crono"]={t:"El reloj y las campanadas",d:"Mueve la hora y mira el ángulo entre las agujas. En «Campanadas», cuenta los intervalos.",
+  ini:()=>({m:"reloj",t:3*60+20,n:6,seg:10}),
+  ctl:s=>`<div class="vz-row" role="group" aria-label="Modo">${vzBtn("m:reloj","Reloj",s.m==="reloj")}${vzBtn("m:camp","Campanadas",s.m==="camp")}</div>`+
+    (s.m==="reloj"?vzRange("t","Hora",s.t,0,719,5,v=>`${Math.floor(v/60)||12}:${String(v%60).padStart(2,"0")}`):vzRange("n","Campanadas",s.n,2,12)+vzRange("seg","Segundos entre campanadas",s.seg,1,10)),
+  out:s=>{if(s.m==="camp"){const n=s.n, W=320;
+      const dots=[...Array(n)].map((_,i)=>{const x=20+i*(W-40)/(n-1); return `<circle cx="${x}" cy="40" r="9" class="vz-pa"/>`+(i?`<text x="${x-(W-40)/(n-1)/2}" y="72" class="vz-ts" text-anchor="middle">${s.seg}s</text>`:"")}).join("");
+      return vzSvg(W,86,`<line x1="20" y1="40" x2="${W-20}" y2="40" class="vz-ax"/>${dots}`,`${n} campanadas con ${n-1} intervalos`)+
+        `<div class="vz-read" aria-live="polite"><span class="c1">${n} campanadas → ${n-1} intervalos</span><span class="c2">Tiempo total = ${n-1} × ${s.seg} = ${(n-1)*s.seg} s</span></div><p class="vz-nota">El error típico es multiplicar por ${n}: el tiempo corre <b>entre</b> campanadas.</p>`}
+    const H=Math.floor(s.t/60), M=s.t%60, aH=(30*H+M/2)*Math.PI/180, aM=6*M*Math.PI/180, c=130, r=100;
+    let th=Math.abs(30*H-5.5*M); if(th>360) th-=360; const men=th>180?360-th:th;
+    const marcas=[...Array(12)].map((_,i)=>{const a=i*Math.PI/6; return `<line x1="${c+88*Math.sin(a)}" y1="${c-88*Math.cos(a)}" x2="${c+98*Math.sin(a)}" y2="${c-98*Math.cos(a)}" class="vz-ax"/><text x="${c+74*Math.sin(a)}" y="${c-74*Math.cos(a)+5}" class="vz-ts" text-anchor="middle">${i||12}</text>`}).join("");
+    const g=`<circle cx="${c}" cy="${c}" r="${r}" class="vz-mesa"/>${marcas}<line x1="${c}" y1="${c}" x2="${c+52*Math.sin(aH)}" y2="${c-52*Math.cos(aH)}" class="vz-hh"/><line x1="${c}" y1="${c}" x2="${c+82*Math.sin(aM)}" y2="${c-82*Math.cos(aM)}" class="vz-mm"/><circle cx="${c}" cy="${c}" r="5" class="vz-pt"/>`;
+    return `<div class="vz-dos">${vzSvg(260,260,g,`Reloj a las ${H||12}:${String(M).padStart(2,"0")}`)}<div class="vz-read col" aria-live="polite"><span class="c1">θ = |30H − 11M/2|</span><span>= |30·${H||12} − 11·${M}/2| ${H===0?"(las 12 cuentan como 0)":""}</span><span class="c2">= ${vzN(Math.abs(30*H-5.5*M))}°</span>${th>180?`<span class="c3">Como pasa de 180°, el ángulo menor es 360° − ${vzN(th)}° = ${vzN(men)}°</span>`:""}</div></div>`}};
+VIZ["hlm:crono"].act=(s,el)=>{const v=el.dataset.vz; if(v.startsWith("m:")) s.m=v.slice(2)};
+VIZ["hlm:crono"].inp=(s,el)=>{s[el.dataset.vzi]=+el.value};
+
+// ===== HLM · Trasvases: jarras sin marcas
+const JARR=[{cap:[8,5,3],ini:[8,0,0],meta:4},{cap:[10,7,3],ini:[10,0,0],meta:5},{cap:[12,9,5],ini:[12,0,0],meta:6}];
+function minJarras(z){const key=a=>a.join(","), vis=new Set([key(z.ini)]); let fr=[z.ini], d=0;
+  while(fr.length&&d<40){if(fr.some(a=>a.includes(z.meta))) return d; const nx=[]; fr.forEach(a=>{for(let i=0;i<3;i++) for(let j=0;j<3;j++){if(i===j) continue; const m=Math.min(a[i],z.cap[j]-a[j]); if(!m) continue; const b=a.slice(); b[i]-=m; b[j]+=m; const k=key(b); if(!vis.has(k)){vis.add(k); nx.push(b)}}}); fr=nx; d++}
+  return null}
+VIZ["hlm:tras"]={t:"Trasvases con jarras",d:"No tienen marcas: solo puedes vaciar una jarra en otra hasta que una se vacíe o la otra se llene.",
+  ini:()=>({k:0,a:JARR[0].ini.slice(),prev:JARR[0].ini.slice(),mov:0,sel:null}),
+  ctl:s=>{const z=JARR[s.k]; return `<p class="vz-h">Consigue exactamente ${z.meta} litros en alguna jarra (capacidades ${z.cap.join(", ")} L).</p>`},
+  out:s=>{const z=JARR[s.k], meta=s.a.includes(z.meta), mn=minJarras(z);
+    return `<div class="vz-jarras">${z.cap.map((c,i)=>`<button class="vz-jar ${s.sel===i?"on":""}" data-vz="j:${i}" aria-label="Jarra de ${c} litros con ${s.a[i]} litros${s.sel===i?", seleccionada":""}"><span class="vz-vaso" style="height:${40+c*12}px"><i class="vz-agua" data-h="${s.a[i]/c*100}" style="height:${s.prev[i]/c*100}%"></i><em>${s.a[i]}</em></span><small>${c} L</small></button>`).join("")}</div>
+    <div class="vz-msg" aria-live="polite">${meta?`<b class="vz-win">¡Lo lograste en ${s.mov} ${s.mov===1?"movimiento":"movimientos"}!</b> ${mn!==null&&s.mov>mn?`Se puede en ${mn}.`:"Es lo mínimo posible."}`:s.sel!==null?`Ahora toca la jarra donde vas a vaciar la de ${z.cap[s.sel]} L.`:`Toca la jarra que vas a vaciar. Movimientos: ${s.mov}.`}</div>
+    <div class="vz-row">${vzBtn("reset","Empezar de nuevo",false)}${vzBtn("next","Otro reto",false)}</div>`},
+  act:(s,el)=>{const v=el.dataset.vz, z=JARR[s.k]; s.prev=s.a.slice();
+    if(v.startsWith("j:")){const i=+v.slice(2); if(s.sel===null){if(s.a[i]) s.sel=i} else if(s.sel===i) s.sel=null; else {const m=Math.min(s.a[s.sel],z.cap[i]-s.a[i]); if(m){s.a[s.sel]-=m; s.a[i]+=m; s.mov++} s.sel=null}}
+    else if(v==="reset"){s.a=z.ini.slice(); s.prev=s.a.slice(); s.mov=0; s.sel=null}
+    else if(v==="next"){s.k=(s.k+1)%JARR.length; s.a=JARR[s.k].ini.slice(); s.prev=s.a.slice(); s.mov=0; s.sel=null}},
+  post:(s,root)=>requestAnimationFrame(()=>root.querySelectorAll(".vz-agua").forEach(e=>e.style.height=e.dataset.h+"%"))};
+
+// ===== Aritmética · Reparto proporcional
+VIZ["ari:razon"]={t:"Reparte en partes proporcionales",d:"Cambia los números y el total. Cada parte vale k veces su número.",
+  ini:()=>({p:[2,3,5],S:500,inv:false}),
+  ctl:s=>`<div class="vz-row" role="group" aria-label="Tipo de reparto">${vzBtn("inv:0","Directo",!s.inv)}${vzBtn("inv:1","Inverso",s.inv)}</div>
+    <div class="vz-row">${s.p.map((x,i)=>`<span class="vz-step"><span>${"ABC"[i]}: ${x}</span>${vzBtn("menos:"+i,"−",false,`aria-label="Bajar ${"ABC"[i]}"`)}${vzBtn("mas:"+i,"+",false,`aria-label="Subir ${"ABC"[i]}"`)}</span>`).join("")}</div>${vzRange("S","Total a repartir",s.S,60,1200,60)}`,
+  out:s=>{const w=s.inv?s.p.map(x=>1/x):s.p, sw=w.reduce((a,b)=>a+b,0), partes=w.map(x=>s.S*x/sw), cl=["vz-br","vz-bb","vz-bv"];
+    const L=s.p.reduce((a,b)=>a*b/vzGcd(a,b),1), wi=s.inv?s.p.map(x=>L/x):s.p, swi=wi.reduce((a,b)=>a+b,0);
+    return `<div class="vz-barra" role="img" aria-label="Partes: ${partes.map(vzN).join(", ")}">${partes.map((x,i)=>`<i class="${cl[i]}" style="flex:${w[i]}"><b>${"ABC"[i]}</b><span>${vzN(x)}</span></i>`).join("")}</div>
+    <div class="vz-read" aria-live="polite">${s.inv?`<span class="c3">Inverso a ${s.p.join(", ")} = directo a ${s.p.map(x=>"1/"+x).join(", ")} → por ${L}: ${wi.join(", ")}</span>`:""}<span class="c1">k = ${s.S} ÷ ${swi} = ${vzN(s.S/swi)}</span><span class="c2">Partes: ${wi.map((x,i)=>`${"ABC"[i]} = ${x}·k = ${vzN(partes[i])}`).join(" · ")}</span></div>
+    <p class="vz-nota">${s.inv?"En el inverso, al número más grande le toca la parte más chica.":"Al número más grande le toca la parte más grande."}</p>`},
+  act:(s,el)=>{const v=el.dataset.vz; if(v.startsWith("inv:")) s.inv=v==="inv:1"; else if(v.startsWith("mas:")){const i=+v.slice(4); if(s.p[i]<9) s.p[i]++} else if(v.startsWith("menos:")){const i=+v.slice(6); if(s.p[i]>1) s.p[i]--}},
+  inp:(s,el)=>{s.S=+el.value}};
+
+// ===== Aritmética · Magnitudes inversas: obreros × días = constante
+VIZ["ari:magn"]={t:"Obreros y días",d:"La obra necesita 24 jornadas de trabajo. Cambia el número de obreros y mira cuántos días toma.",
+  ini:()=>({n:4,dir:false}),
+  ctl:s=>`<div class="vz-row" role="group" aria-label="Tipo de proporción">${vzBtn("d:0","Inversa (obreros y días)",!s.dir)}${vzBtn("d:1","Directa (cuadernos y precio)",s.dir)}</div>${s.dir?vzRange("n","Cuadernos",s.n,1,12):vzRange("n","Obreros",s.n,1,12)}`,
+  out:s=>{if(s.dir){const p=3, W=320,H=200, pl=vzPlano(0,12,0,36,W,H);
+      return vzSvg(W,H,pl.g+`<line x1="${pl.X(0)}" y1="${pl.Y(0)}" x2="${pl.X(12)}" y2="${pl.Y(36)}" class="vz-c1"/><circle cx="${pl.X(s.n)}" cy="${pl.Y(p*s.n)}" r="6" class="vz-pt"/>`,`${s.n} cuadernos cuestan ${p*s.n} soles`)+
+      `<div class="vz-read" aria-live="polite"><span class="c1">${s.n} cuadernos → S/ ${p*s.n}</span><span class="c2">Precio ÷ cuadernos = ${p} siempre (cociente constante)</span></div><p class="vz-nota">Directa: si una se duplica, la otra también. Su gráfica es una recta que pasa por el origen.</p>`}
+    const d=24/s.n, cel=Math.min(22,280/Math.max(d,1)); let g="";
+    for(let i=0;i<s.n;i++) for(let j=0;j<Math.ceil(d);j++){const fr=Math.min(1,d-j); g+=`<rect x="${10+j*cel}" y="${10+i*20}" width="${cel*fr-2}" height="18" rx="3" class="vz-cel2"/>`}
+    return vzSvg(320,Math.max(60,20+s.n*20),g,`${s.n} obreros tardan ${vzN(d)} días`)+
+    `<div class="vz-read" aria-live="polite"><span class="c1">${s.n} ${s.n===1?"obrero":"obreros"} → ${vzN(d)} días</span><span class="c2">Obreros × días = ${s.n} × ${vzN(d)} = 24 (producto constante)</span></div><p class="vz-nota">Cada fila es un obrero y cada cuadrito un día. El área no cambia: más filas, filas más cortas.</p>`},
+  act:(s,el)=>{const v=el.dataset.vz; if(v.startsWith("d:")) s.dir=v==="d:1"}, inp:(s,el)=>{s.n=+el.value}};
+
+// ===== Álgebra · Ecuación como balanza
+const ECUS=[[3,4,19],[2,7,15],[5,-3,12],[4,6,-2],[-2,9,3]];
+VIZ["alg:ecu"]={t:"La ecuación es una balanza",d:"Mueve x hasta que los dos platos pesen lo mismo. Luego mira los pasos.",
+  ini:()=>({k:0,x:0,pasos:false}),
+  ctl:s=>`${vzRange("x","x",s.x,-6,8,1)}`,
+  out:s=>{const [a,b,c]=ECUS[s.k], izq=a*s.x+b, dif=izq-c, ang=Math.max(-14,Math.min(14,-dif*1.5)), sol=(c-b)/a;
+    const ec=`${a===1?"":a===-1?"−":a}x ${b<0?"−":"+"} ${Math.abs(b)} = ${vzN(c)}`;
+    const g=`<polygon points="150,170 135,200 165,200" class="vz-pa"/><g transform="rotate(${ang} 150 160)" style="transition:transform .3s"><line x1="40" y1="160" x2="260" y2="160" class="vz-hh"/>
+      <rect x="20" y="112" width="80" height="48" rx="8" class="vz-plato"/><text x="60" y="142" class="vz-tb" text-anchor="middle">${vzN(izq)}</text>
+      <rect x="200" y="112" width="80" height="48" rx="8" class="vz-plato"/><text x="240" y="142" class="vz-tb" text-anchor="middle">${vzN(c)}</text></g>
+      <text x="60" y="40" class="vz-ts" text-anchor="middle">${a===1?"":a===-1?"−":a}x ${b<0?"−":"+"} ${Math.abs(b)}</text><text x="240" y="40" class="vz-ts" text-anchor="middle">${vzN(c)}</text>`;
+    return `<p class="vz-h">${ec}</p>`+vzSvg(300,210,g,`Balanza: izquierda ${vzN(izq)}, derecha ${vzN(c)}`)+
+    `<div class="vz-msg" aria-live="polite">${dif===0?`<b class="vz-win">¡Equilibrio! x = ${s.x}</b>`:`Con x = ${s.x}: izquierda ${a}·(${s.x}) ${b<0?"−":"+"} ${Math.abs(b)} = ${vzN(izq)}; derecha ${vzN(c)}. ${dif>0?"Pesa más la izquierda: baja x.":"Pesa más la derecha: sube x."}`}</div>
+    ${s.pasos?`<ol class="vz-pasos"><li>${ec}</li><li>${b>0?"Quita":"Suma"} ${Math.abs(b)} a los dos lados: ${a}x = ${vzN(c-b)}</li><li>Divide los dos lados entre ${a}: x = ${vzN(sol)}</li></ol>`:""}
+    <div class="vz-row">${vzBtn("pasos",s.pasos?"Ocultar pasos":"Ver los pasos",s.pasos)}${vzBtn("next","Otra ecuación",false)}</div>`},
+  act:(s,el)=>{const v=el.dataset.vz; if(v==="pasos") s.pasos=!s.pasos; if(v==="next"){s.k=(s.k+1)%ECUS.length; s.x=0; s.pasos=false; const r=document.querySelector('[data-vzi="x"]'); if(r) r.value=0}},
+  inp:(s,el)=>{s.x=+el.value}};
+
+// ===== Álgebra · Sistemas: el punto que está en las dos rectas
+const SISS=[[[1,1,6],[1,-1,2]],[[2,1,7],[1,-1,-1]],[[1,2,4],[3,-1,5]],[[2,-1,1],[1,1,5]]];
+VIZ["alg:sis"]={t:"Busca el punto de las dos rectas",d:"Mueve el punto (x; y). La solución del sistema es el punto que cumple las dos ecuaciones a la vez.",
+  ini:()=>({k:0,x:0,y:0}),
+  ctl:s=>vzRange("x","x",s.x,-2,6)+vzRange("y","y",s.y,-2,6),
+  out:s=>{const sis=SISS[s.k], pl=vzPlano(-2,7,-3,8,300,300), lin=([a,b,c])=>b?x=>(c-a*x)/b:null, eq=([a,b,c])=>`${a===1?"":a}x ${b<0?"−":"+"} ${Math.abs(b)===1?"":Math.abs(b)}y = ${c}`;
+    const ok=sis.map(([a,b,c])=>a*s.x+b*s.y===c);
+    return vzSvg(pl.W,pl.H,pl.g+pl.curva(lin(sis[0]),"vz-c1")+pl.curva(lin(sis[1]),"vz-c2")+`<circle cx="${pl.X(s.x)}" cy="${pl.Y(s.y)}" r="7" class="${ok[0]&&ok[1]?"vz-ptok":"vz-pt"}"/>`,`Punto (${s.x}; ${s.y}) y dos rectas`)+
+    `<div class="vz-read" aria-live="polite">${sis.map((e,i)=>`<span class="c${i+1}">${eq(e)} → ${e[0]*s.x+e[1]*s.y} ${ok[i]?"✓":"✗"}</span>`).join("")}</div>
+    <div class="vz-msg">${ok[0]&&ok[1]?`<b class="vz-win">¡Esa es la solución! x = ${s.x}, y = ${s.y}</b>`:ok[0]||ok[1]?"Estás sobre una recta: muévete por ella hasta cruzar la otra.":"Acércate a donde se cruzan las rectas."}</div>
+    <div class="vz-row">${vzBtn("next","Otro sistema",false)}</div>`},
+  act:(s,el)=>{if(el.dataset.vz==="next"){s.k=(s.k+1)%SISS.length; s.x=0; s.y=0; document.querySelectorAll('[data-vzi]').forEach(r=>{r.value=0; const b=document.getElementById("vzv-"+r.dataset.vzi); if(b) b.textContent="0"})}},
+  inp:(s,el)=>{s[el.dataset.vzi]=+el.value}};
+
+// ===== Álgebra · Funciones: parábola en forma de vértice
+VIZ["alg:fun"]={t:"Mueve la parábola",d:"f(x) = a(x − h)² + k. Cambia a, h y k y mira el vértice, el dominio y el rango.",
+  ini:()=>({a:1,h:1,k:-2}),
+  ctl:s=>vzRange("a","a",s.a,-3,3,.5)+vzRange("h","h",s.h,-4,4)+vzRange("k","k",s.k,-4,4),
+  out:s=>{const a=s.a||.5, pl=vzPlano(-6,6,-6,6,300,300), f=x=>a*(x-s.h)**2+s.k;
+    const fx=`f(x) = ${a===1?"":a===-1?"−":vzN(a)}(x ${s.h<0?"+":"−"} ${Math.abs(s.h)})² ${s.k<0?"−":"+"} ${Math.abs(s.k)}`;
+    return vzSvg(pl.W,pl.H,pl.g+pl.curva(f,"vz-c1")+`<circle cx="${pl.X(s.h)}" cy="${pl.Y(s.k)}" r="6" class="vz-pt"/>`,`Parábola con vértice en (${s.h}; ${s.k})`)+
+    `<div class="vz-read" aria-live="polite"><span class="c1">${fx}</span><span class="c2">Vértice (${s.h}; ${s.k})</span><span class="c3">Dominio: ℝ · Rango: ${a>0?`[${s.k}; +∞⟩`:`⟨−∞; ${s.k}]`}</span></div>
+    <p class="vz-nota">${a>0?"Con a > 0 abre hacia arriba: el vértice es el punto más bajo (mínimo).":"Con a < 0 abre hacia abajo: el vértice es el punto más alto (máximo)."} h la mueve a los lados y k arriba o abajo.</p>`},
+  inp:(s,el)=>{s[el.dataset.vzi]=+el.value||(el.dataset.vzi==="a"?.5:0)}};
+
+// ===== Álgebra · Exponencial y logaritmo
+VIZ["alg:log"]={t:"Potencia y logaritmo",d:"El logaritmo responde: ¿a qué exponente hay que elevar la base? Mueve x y cambia la base.",
+  ini:()=>({b:2,x:3,inv:false}),
+  ctl:s=>`<div class="vz-row" role="group" aria-label="Base">${[2,3,10,.5].map(b=>vzBtn("b:"+b,"base "+vzN(b),s.b===b)).join("")}</div>${vzRange("x","Exponente x",s.x,-3,4,1)}`,
+  out:s=>{const y=s.b**s.x, pl=vzPlano(-4,8,-4,8,300,300), f=x=>s.b**x;
+    const bs=vzN(s.b), sub=String(bs).replace(/\d/g,d=>"₀₁₂₃₄₅₆₇₈₉"[d]).replace(",","‚");
+    return vzSvg(pl.W,pl.H,pl.g+`<line x1="${pl.X(-4)}" y1="${pl.Y(-4)}" x2="${pl.X(8)}" y2="${pl.Y(8)}" class="vz-dash"/>`+pl.curva(f,"vz-c1")+pl.curva(x=>Math.log(x)/Math.log(s.b),"vz-c2",.01,8)+(y<=8?`<circle cx="${pl.X(s.x)}" cy="${pl.Y(y)}" r="6" class="vz-pt"/>`+(y>0&&y<=8&&s.x>=-4?`<circle cx="${pl.X(y)}" cy="${pl.Y(s.x)}" r="6" class="vz-ptok"/>`:""):""),`Curvas de ${bs} elevado a x y su logaritmo`)+
+    `<div class="vz-read" aria-live="polite"><span class="c1">${bs}${String(s.x).replace("-","⁻").replace(/\d/g,d=>"⁰¹²³⁴⁵⁶⁷⁸⁹"[d])} = ${vzN(y)}</span><span class="c2">log${sub} ${vzN(y)} = ${s.x}</span></div>
+    <p class="vz-nota">Son la misma frase dicha al revés. Las dos curvas son reflejo una de la otra en la línea punteada y = x.</p>`},
+  act:(s,el)=>{const v=el.dataset.vz; if(v.startsWith("b:")) s.b=+v.slice(2)}, inp:(s,el)=>{s.x=+el.value}};
+
+// ===== Geometría · Áreas: el vértice se mueve y el área no cambia
+VIZ["geo:areas"]={t:"Base, altura y área",d:"Mueve la punta del triángulo de lado a lado: con la misma base y la misma altura, el área no cambia.",
+  ini:()=>({f:"tri",b:6,h:4,p:2,b2:3}),
+  ctl:s=>`<div class="vz-row" role="group" aria-label="Figura">${vzBtn("f:tri","Triángulo",s.f==="tri")}${vzBtn("f:par","Paralelogramo",s.f==="par")}${vzBtn("f:tra","Trapecio",s.f==="tra")}</div>${vzRange("b",s.f==="tra"?"Base mayor B":"Base b",s.b,2,9)}${s.f==="tra"?vzRange("b2","Base menor b",s.b2,1,8):""}${vzRange("h","Altura h",s.h,1,6)}${s.f!=="tra"?vzRange("p",s.f==="tri"?"Punta (de lado a lado)":"Inclinación",s.p,-3,9):""}`,
+  out:s=>{const u=26, ox=30, oy=200, X=x=>ox+x*u, Y=y=>oy-y*u; let pts, A, form, grid="";
+    for(let i=0;i<=11;i++) grid+=`<line x1="${X(i)}" y1="${Y(0)}" x2="${X(i)}" y2="${Y(7)}" class="vz-gr"/>`; for(let j=0;j<=7;j++) grid+=`<line x1="${X(0)}" y1="${Y(j)}" x2="${X(11)}" y2="${Y(j)}" class="vz-gr"/>`;
+    const sh=Math.max(-3,Math.min(s.p,9-s.b));
+    if(s.f==="tri"){const px=Math.max(-1,Math.min(s.p,10)); pts=[[0,0],[s.b,0],[px,s.h]]; A=s.b*s.h/2; form=`A = b·h/2 = ${s.b}·${s.h}/2 = ${vzN(A)}`}
+    else if(s.f==="par"){pts=[[0,0],[s.b,0],[s.b+sh/2,s.h],[sh/2,s.h]]; A=s.b*s.h; form=`A = b·h = ${s.b}·${s.h} = ${A}`}
+    else {const b2=Math.min(s.b2,s.b), d=(s.b-b2)/2; pts=[[0,0],[s.b,0],[s.b-d,s.h],[d,s.h]]; A=(s.b+b2)*s.h/2; form=`A = (B + b)·h/2 = (${s.b} + ${b2})·${s.h}/2 = ${vzN(A)}`}
+    const pl=pts.map(([x,y])=>X(x+1)+","+Y(y)).join(" "), top=pts.find(p=>p[1]===s.h);
+    const g=grid+`<polygon points="${pl}" class="vz-fig"/><line x1="${X(top[0]+1)}" y1="${Y(s.h)}" x2="${X(top[0]+1)}" y2="${Y(0)}" class="vz-dash"/><text x="${X(top[0]+1)+6}" y="${Y(s.h/2)}" class="vz-ts">h = ${s.h}</text><text x="${X(1+s.b/2)}" y="${Y(0)+18}" class="vz-ts" text-anchor="middle">${s.f==="tra"?"B":"b"} = ${s.b}</text>`;
+    return vzSvg(320,226,g,`${s.f==="tri"?"Triángulo":s.f==="par"?"Paralelogramo":"Trapecio"} de área ${vzN(A)}`)+`<div class="vz-read" aria-live="polite"><span class="c1">${form}</span></div>
+    <p class="vz-nota">${s.f==="tri"?"La altura es la distancia vertical hasta la punta, aunque la punta quede fuera de la base.":s.f==="par"?"Un paralelogramo inclinado tiene la misma área que el rectángulo de igual base y altura.":"El trapecio es el promedio de las dos bases por la altura."} Cuenta los cuadritos para comprobarlo.</p>`},
+  act:(s,el)=>{const v=el.dataset.vz; if(v.startsWith("f:")) s.f=v.slice(2)}, inp:(s,el)=>{s[el.dataset.vzi]=+el.value}};
+
+// ---- montaje
+const vizKey=(f,b)=>f.c+":"+b.id;
+function vizCard(f,b){const k=vizKey(f,b), w=VIZ[k]; if(!w) return ""; const s=VZS[k]||(VZS[k]=w.ini());
+  return `<section class="vz" data-vzk="${k}" aria-label="Interactivo: ${esc(w.t)}"><div class="vz-head"><span class="vz-tag">Pruébalo</span><h3>${esc(w.t)}</h3><p class="small muted">${esc(w.d)}</p></div>
+    <div class="vz-ctl">${w.ctl?w.ctl(s):""}</div><div class="vz-out">${w.out(s)}</div></section>`.replace('class="vz"',`class="vz ${w.inp?"abajo":""}"`)}
+function vizPost(root){(root||document).querySelectorAll(".vz[data-vzk]").forEach(r=>{const w=VIZ[r.dataset.vzk]; if(w&&w.post) w.post(VZS[r.dataset.vzk],r)})}
+function vizRedraw(r,soloOut){const k=r.dataset.vzk, w=VIZ[k], s=VZS[k]; if(!soloOut&&w.ctl) r.querySelector(".vz-ctl").innerHTML=w.ctl(s); r.querySelector(".vz-out").innerHTML=w.out(s); if(w.post) w.post(s,r)}
+document.addEventListener("click",ev=>{const el=ev.target.closest("[data-vz]"); if(!el) return; const r=el.closest(".vz[data-vzk]"); if(!r) return;
+  const w=VIZ[r.dataset.vzk]; if(!w||!w.act) return; const foco=el.dataset.vz; w.act(VZS[r.dataset.vzk],el); vizRedraw(r);
+  const nf=r.querySelector(`[data-vz="${CSS.escape(foco)}"]`); if(nf) nf.focus({preventScroll:true})});
+document.addEventListener("input",ev=>{const el=ev.target; if(!el.dataset||!el.dataset.vzi) return; const r=el.closest(".vz[data-vzk]"); if(!r) return;
+  const w=VIZ[r.dataset.vzk]; if(!w||!w.inp) return; w.inp(VZS[r.dataset.vzk],el); const b=document.getElementById("vzv-"+el.dataset.vzi);
+  if(b){const v=+el.value; b.textContent=el.dataset.vzi==="t"?`${Math.floor(v/60)||12}:${String(v%60).padStart(2,"0")}`:el.dataset.vzi==="th"?v+"°":vzN(v)} vizRedraw(r,true)});
 
 // ---- tabla de una lección (comparaciones, cronologías, clasificaciones)
 const vTabla=t=>`<section class="card"><h3>${esc(t.t)}</h3><div class="tblw"><table class="tb"><thead><tr>${t.cab.map(x=>`<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${t.filas.map(r=>`<tr>${r.map((x,i)=>i?`<td>${esc(x)}</td>`:`<th scope="row">${esc(x)}</th>`).join("")}</tr>`).join("")}</tbody></table></div></section>`;
@@ -8093,7 +8433,7 @@ function draw(){const app=$("#app"), nav=$("#nav"), side=$("#side"); const enSes
     else if(ses){key=ses.fin?"fin":"ses"; app.innerHTML=ses.fin?vFin():vSesion()}
     else {key=fl.fin?"ffin":"fl"; app.innerHTML=fl.fin?vFlashFin():vFlash(); fl.anim=false}}
   else {nav.style.display=""; side.style.display=""; const v=view(); key=v+(v.startsWith("f-")&&fz?"|"+fz.b+"|"+fz.paso:""); navs(v.startsWith("c-")||v.startsWith("p-")||v.startsWith("f-")||v.startsWith("u-")||v.startsWith("m-")||v.startsWith("t-")||v==="biblioteca"?"cursos":v==="historial"||v==="banco"?"progreso":v==="errores"?"tarjetas":v==="miruta"?"inicio":v);
-    app.innerHTML=v.startsWith("p-")?vCamino(v.slice(2)):v.startsWith("f-")?vFicha(v.slice(2)):v.startsWith("u-")?vUnidad(v.slice(2)):v.startsWith("m-")?vMapa(v.slice(2)):v.startsWith("t-")?vTeoria(v.slice(2)):v==="biblioteca"?vBiblio():v==="historial"?vHistorial():v==="ajustes"?vAjustes():v==="errores"?vErrores():v==="miruta"?vMiRuta():v.startsWith("c-")?vCurso(v.slice(2)):{inicio:vInicio,tarjetas:vTarjetas,cursos:vCursos,progreso:vProgreso,banco:vBanco}[v]()}
+    app.innerHTML=v.startsWith("p-")?vCamino(v.slice(2)):v.startsWith("f-")?vFicha(v.slice(2)):v.startsWith("u-")?vUnidad(v.slice(2)):v.startsWith("m-")?vMapa(v.slice(2)):v.startsWith("t-")?vTeoria(v.slice(2)):v==="biblioteca"?vBiblio():v==="historial"?vHistorial():v==="ajustes"?vAjustes():v==="errores"?vErrores():v==="miruta"?vMiRuta():v.startsWith("c-")?vCurso(v.slice(2)):{inicio:vInicio,tarjetas:vTarjetas,cursos:vCursos,progreso:vProgreso,banco:vBanco}[v](); if(v.startsWith("f-")) vizPost(app)}
   document.body.classList.toggle("enficha",!enSes&&String(key).startsWith("f-"));
   if(ses&&!ses.fin&&!dg&&!fl){const qk=ses.cola[0]+":"+ses.hechas, fk=qk+(ses.done?":d":"");
     const anim=c=>{app.classList.remove(c); void app.offsetWidth; app.classList.add(c); clearTimeout(app["_"+c]); app["_"+c]=setTimeout(()=>app.classList.remove(c),650)};
